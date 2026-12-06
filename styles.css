@@ -1,26 +1,8 @@
 /* CommerceLab styles.
-   THEMES: each theme is one block of colour variables (light + dark). Pick with <body data-theme="…">; dark mode adds
-   class "dark". Everything below the theme blocks uses only these variables. */
+   Theme: Ledger (account-book paper, ink blue, red and green ink). Light colours on :root, dark mode on body.dark.
+   Everything below the colour blocks uses only these variables. */
 
-/* ── Theme: Graphite (from the logo: graphite body, silver keys) ── */
-[data-theme="graphite"]{
-  --bg:#F1F1F2;--bg2:#E7E7EA;--card:#FFFFFF;--card2:#F6F6F7;--border:#E3E3E7;--border2:#CDCDD3;
-  --text:#121214;--text2:#4A4A52;--text3:#85858F;
-  --accent:#1C1C1F;--accentBg:#EBEBEE;--onAccent:#FFFFFF;--accentText:#1C1C1F;
-  --hero1:#2B2B2F;--hero2:#121214;--heroText:#F4F4F5;--heroSub:#A3A3AC;--heroLine:rgba(255,255,255,.12);
-  --success:#15803D;--successBg:#E7F5EC;--danger:#C62828;--dangerBg:#FBEAEA;--warn:#B45309;--warnBg:#FCF1E3;--info:#3F4A5C;--infoBg:#E9ECF1;
-  --navBg:rgba(255,255,255,.92);--hdrBg:rgba(241,241,242,.9);--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
-}
-[data-theme="graphite"].dark{
-  --bg:#0C0C0D;--bg2:#161618;--card:#151517;--card2:#1C1C1F;--border:#252528;--border2:#34343A;
-  --text:#ECECEE;--text2:#B2B2BA;--text3:#7A7A84;
-  --accent:#E4E4E7;--accentBg:#232326;--onAccent:#111113;--accentText:#E4E4E7;
-  --hero1:#262629;--hero2:#18181A;--heroText:#F4F4F5;--heroSub:#9C9CA5;--heroLine:rgba(255,255,255,.08);
-  --success:#4ADE80;--successBg:#10241A;--danger:#F87171;--dangerBg:#2A1414;--warn:#FBBF24;--warnBg:#2A2010;--info:#A5B4CB;--infoBg:#1B2029;
-  --navBg:rgba(14,14,15,.92);--hdrBg:rgba(12,12,13,.9);--shadow:0 1px 2px rgba(0,0,0,.4);
-}
-/* ── Theme: Ledger (account-book paper, ink blue, red and green ink) ── */
-[data-theme="ledger"]{
+:root{
   --bg:#F4EFE3;--bg2:#EAE3D2;--card:#FFFCF4;--card2:#F8F3E7;--border:#E4DAC4;--border2:#D3C6A8;
   --text:#1C2433;--text2:#4B5468;--text3:#8D8774;
   --accent:#1E3A5F;--accentBg:#E5EAF1;--onAccent:#FFFFFF;--accentText:#1E3A5F;
@@ -29,7 +11,7 @@
   --navBg:rgba(255,252,244,.94);--hdrBg:rgba(244,239,227,.92);--shadow:0 1px 2px rgba(60,45,10,.06),0 4px 14px rgba(60,45,10,.05);
   --rule:repeating-linear-gradient(transparent 0 27px,rgba(30,58,95,.07) 27px 28px);
 }
-[data-theme="ledger"].dark{
+.dark{
   /* Night ledger: dark ink page, lifted navy cards, clear borders, so every layer stays visible. */
   --bg:#0A0E15;--bg2:#26324A;--card:#151D2B;--card2:#1D2738;--border:#2B374D;--border2:#435270;
   --text:#F2EDE1;--text2:#C6C0B1;--text3:#9C978A;
@@ -39,42 +21,8 @@
   --navBg:rgba(19,26,39,.97);--hdrBg:rgba(10,14,21,.94);--shadow:0 1px 2px rgba(0,0,0,.55),0 6px 18px rgba(0,0,0,.35);
   --rule:repeating-linear-gradient(transparent 0 27px,rgba(180,204,238,.07) 27px 28px);
 }
-[data-theme="ledger"].dark .card,[data-theme="ledger"].dark .hero{box-shadow:var(--shadow)}
-[data-theme="ledger"].dark .bottom-nav{border-top-color:var(--border2)}
-/* ── Theme: Display (calculator screen: grey-green LCD, dark keys) ── */
-[data-theme="display"]{
-  --bg:#E6E9E1;--bg2:#DADED3;--card:#F7F8F3;--card2:#EEF1E8;--border:#D5DACB;--border2:#BDC4B1;
-  --text:#1A1F17;--text2:#454D3F;--text3:#7F8778;
-  --accent:#262B23;--accentBg:#DCE3D2;--onAccent:#E9EFDF;--accentText:#2F3A28;
-  --hero1:#C3CEB4;--hero2:#AEBC9C;--heroText:#1E2719;--heroSub:#4A573F;--heroLine:rgba(30,39,25,.12);
-  --success:#2F7A38;--successBg:#E1EED9;--danger:#B23A2E;--dangerBg:#F3E3DE;--warn:#8F6512;--warnBg:#F1E8D2;--info:#38513A;--infoBg:#DCE6D6;
-  --navBg:rgba(247,248,243,.94);--hdrBg:rgba(230,233,225,.92);--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
-}
-[data-theme="display"].dark{
-  --bg:#0D0F0C;--bg2:#151813;--card:#151813;--card2:#1B1F19;--border:#252A22;--border2:#333A2F;
-  --text:#E4EAD9;--text2:#AEB6A3;--text3:#788070;
-  --accent:#B9CC9C;--accentBg:#1E261A;--onAccent:#10140D;--accentText:#B9CC9C;
-  --hero1:#9FB088;--hero2:#88996F;--heroText:#141A10;--heroSub:#38452E;--heroLine:rgba(20,26,16,.14);
-  --success:#8FD18A;--successBg:#142316;--danger:#F08A7A;--dangerBg:#2A1612;--warn:#E6C06A;--warnBg:#272012;--info:#B9CC9C;--infoBg:#1E261A;
-  --navBg:rgba(13,15,12,.94);--hdrBg:rgba(13,15,12,.92);--shadow:0 1px 2px rgba(0,0,0,.4);
-}
-/* ── Theme: Brass (the ₹ coin: charcoal with a brass accent) ── */
-[data-theme="brass"]{
-  --bg:#F3F0EA;--bg2:#E9E4DA;--card:#FFFFFF;--card2:#F8F5EF;--border:#E5DFD3;--border2:#D2C9B7;
-  --text:#191714;--text2:#4E4A42;--text3:#8B857A;
-  --accent:#8A6514;--accentBg:#F3EBD8;--onAccent:#FFFFFF;--accentText:#7A5A12;
-  --hero1:#25221E;--hero2:#141210;--heroText:#F6F1E6;--heroSub:#B9AE98;--heroLine:rgba(214,176,90,.22);
-  --success:#2F7D46;--successBg:#E6F2E9;--danger:#B4342C;--dangerBg:#F7E5E3;--warn:#8A6514;--warnBg:#F3EBD8;--info:#4D4A44;--infoBg:#EEEBE5;
-  --navBg:rgba(255,255,255,.93);--hdrBg:rgba(243,240,234,.92);--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
-}
-[data-theme="brass"].dark{
-  --bg:#0E0D0B;--bg2:#171512;--card:#171512;--card2:#1E1B17;--border:#2A2620;--border2:#3A342B;
-  --text:#EFE9DC;--text2:#B8AF9E;--text3:#80796B;
-  --accent:#D6B05A;--accentBg:#2A2316;--onAccent:#15120C;--accentText:#D6B05A;
-  --hero1:#24201A;--hero2:#16130F;--heroText:#F4EEE0;--heroSub:#A99E87;--heroLine:rgba(214,176,90,.25);
-  --success:#6FCB8A;--successBg:#13241A;--danger:#EE8077;--dangerBg:#2A1614;--warn:#D6B05A;--warnBg:#2A2316;--info:#B8AF9E;--infoBg:#211E19;
-  --navBg:rgba(14,13,11,.94);--hdrBg:rgba(14,13,11,.92);--shadow:0 1px 2px rgba(0,0,0,.4);
-}
+.dark .card,.dark .hero{box-shadow:var(--shadow)}
+.dark .bottom-nav{border-top-color:var(--border2)}
 
 /* ── Base ── */
 :root{--radius:18px;--radius2:13px;--font:'Outfit','Noto Sans Gujarati',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
@@ -148,7 +96,7 @@ small{font-size:12px}
 
 /* Today's 10 */
 .hero{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;background:linear-gradient(150deg,var(--hero1),var(--hero2));color:var(--heroText);border:1px solid var(--heroLine);padding:18px 16px}
-[data-theme="ledger"] .hero{background:var(--rule),linear-gradient(150deg,var(--hero1),var(--hero2))}
+.hero{background:var(--rule),linear-gradient(150deg,var(--hero1),var(--hero2))}
 .hero-ring{--p:0;flex-shrink:0;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--heroText) calc(var(--p)*1%),var(--heroLine) 0)}
 .hero-ring span{width:52px;height:52px;border-radius:50%;background:var(--hero2);display:grid;place-items:center;font-weight:800;font-size:15px}
 .hero-m{flex:1;min-width:0}

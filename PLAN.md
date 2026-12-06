@@ -21,7 +21,7 @@ A multi-file web app with its own server, its own Firebase project (`commercelab
 | Firebase | Same project `commercelab-2269`; existing users keep their data |
 | Hosting | Netlify later; **development first** |
 | Plans / payments | Decided later |
-| Theme | You choose later |
+| Theme | Ledger (light and dark), the only theme |
 
 ## Most asked
 Counted only from the real GSEB past papers you send. Nothing is guessed.
@@ -53,8 +53,8 @@ Counted only from the real GSEB past papers you send. Nothing is guessed.
 
 - **Logo:** made from the uploaded image: calculator with a full keypad, `0` on the screen, ₹ coin (`img/logo-master.png`).
 - **Pages:** each tab follows the agreed page structure, with only what CommerceLab needs.
-- **Themes:** four options built in (`data-theme` = graphite / ledger / display / brass, each with light and dark).
-  The final choice is waiting on the owner.
+- **Theme:** Ledger (account-book paper, ink blue, red and green ink), light and dark. It is the only theme;
+  the three other options (Graphite, Display, Brass) were removed.
 - **Deploy:**
   - `netlify.toml`, `tools/build_site.js` → `dist/`, offline cache (`sw.js`), `manifest.json`, `offline.html`.
   - `DEPLOY.md` covers a local run, a test copy on another Netlify + Firebase account (no code changes:
@@ -91,5 +91,4 @@ Counted only from the real GSEB past papers you send. Nothing is guessed.
 
 - Motion graphics and animations: screen transitions, Today's 10 ring fill, XP gain, streak flame, level-up,
   result-screen count-up, correct/wrong answer feedback, subtle card entrances. Respect "reduce motion".
-- Further visual polish of the Ledger theme. The three unused themes (Graphite, Display, Brass) are to be removed or
-  offered in Profile; decision pending.
+- Further visual polish of the Ledger theme.

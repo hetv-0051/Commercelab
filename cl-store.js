@@ -38,9 +38,10 @@ CL.resetUser = function () {
 CL.state = {
   profile: CL.LS.get('cl_profile', null),              // {name, std, medium, city}
   progress: CL.cleanProgress(CL.LS.get('cl_progress', {})),
-  ui: Object.assign({ lang: 'en', dark: true, theme: 'ledger' }, CL.LS.get('cl_ui', {}))
+  ui: Object.assign({ lang: 'en', dark: true }, CL.LS.get('cl_ui', {}))
 };
 CL.save = function () {
+  delete CL.state.ui.theme;                             // older versions had several themes; Ledger is the only one now
   CL.LS.set('cl_profile', CL.state.profile);
   CL.LS.set('cl_progress', CL.state.progress);
   CL.LS.set('cl_ui', CL.state.ui);
