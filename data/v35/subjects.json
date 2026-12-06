@@ -1,0 +1,537 @@
+{
+ "11": {
+  "ac": {
+   "name": "Accountancy",
+   "emoji": "📒",
+   "desc": "Accounting concepts, journal, ledger, subsidiary books, BRS, depreciation, final accounts — GSEB Std 11 complete syllabus.",
+   "color": "#4C1D95",
+   "bg": "#EDE9FE",
+   "mcq_key": "c11_ac_mcq",
+   "pyq_key": "c11_ac_pyq",
+   "prac_key": "ac",
+   "prac_label": "Journal Simulator",
+   "prac_desc": "Write journal entries",
+   "topics": [
+    {
+     "divider": "📘 Part 1 — Fundamentals"
+    },
+    {
+     "name": "Introduction to Accounting",
+     "status": "progress",
+     "q": 12
+    },
+    {
+     "name": "Accounting Concepts and Conventions",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Accounting Principles and Standards",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Accounting Process",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Journal",
+     "status": "todo",
+     "q": 18
+    },
+    {
+     "name": "Ledger",
+     "status": "todo",
+     "q": 16
+    },
+    {
+     "divider": "📘 Part 2 — Books & Final Accounts"
+    },
+    {
+     "name": "Subsidiary Books",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Cash Book",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Trial Balance",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Bank Reconciliation Statement",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Depreciation",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Rectification of Errors",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Final Accounts of Sole Trader",
+     "status": "todo",
+     "q": 18
+    }
+   ]
+  },
+  "st": {
+   "name": "Statistics",
+   "emoji": "📊",
+   "desc": "Data collection, presentation, central tendency, dispersion, skewness, correlation — GSEB Std 11 complete syllabus.",
+   "color": "#BF360C",
+   "bg": "#FBE9E7",
+   "mcq_key": "c11_st_mcq",
+   "pyq_key": "c11_st_pyq",
+   "prac_key": "st",
+   "prac_label": "Calculator Lab",
+   "prac_desc": "Step-by-step solutions",
+   "topics": [
+    {
+     "divider": "📘 Part 1 — Data & Presentation"
+    },
+    {
+     "name": "Introduction to Statistics",
+     "status": "progress",
+     "q": 10
+    },
+    {
+     "name": "Collection of Data",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Classification and Tabulation of Data",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Diagrammatic and Graphical Presentation",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "divider": "📘 Part 2 — Analysis"
+    },
+    {
+     "name": "Measures of Central Tendency",
+     "status": "todo",
+     "q": 20
+    },
+    {
+     "name": "Measures of Dispersion",
+     "status": "todo",
+     "q": 18
+    },
+    {
+     "name": "Skewness",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Correlation",
+     "status": "todo",
+     "q": 14
+    }
+   ]
+  },
+  "ec": {
+   "name": "Economics",
+   "emoji": "📈",
+   "desc": "Demand, elasticity, supply, market, cost, competition — GSEB Std 11 complete syllabus.",
+   "color": "#1B5E20",
+   "bg": "#E8F5E9",
+   "mcq_key": "c11_ec_mcq",
+   "pyq_key": "c11_ec_pyq",
+   "prac_key": null,
+   "prac_label": "Case Analysis",
+   "prac_desc": "Apply economic concepts",
+   "topics": [
+    {
+     "name": "Introduction to Economics",
+     "status": "progress",
+     "q": 10
+    },
+    {
+     "name": "Basic Concepts of Economics",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Demand",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Elasticity of Demand",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Supply",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Market",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Cost and Revenue",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Perfect Competition",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Monopoly",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Monopolistic Competition",
+     "status": "todo",
+     "q": 8
+    }
+   ]
+  },
+  "bs": {
+   "name": "OCM",
+   "emoji": "💼",
+   "desc": "Business forms, trade, services, environment, social responsibility — GSEB Std 11 complete syllabus.",
+   "color": "#4A148C",
+   "bg": "#F3E5F5",
+   "mcq_key": "c11_oc_mcq",
+   "pyq_key": "c11_oc_pyq",
+   "prac_key": null,
+   "prac_label": "Case Studies",
+   "prac_desc": "Business situation analysis",
+   "topics": [
+    {
+     "name": "Nature and Scope of Business",
+     "status": "progress",
+     "q": 10
+    },
+    {
+     "name": "Forms of Business Organization",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Cooperative Societies",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Public Enterprises",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Business Services",
+     "status": "todo",
+     "q": 8
+    },
+    {
+     "name": "Trade",
+     "status": "todo",
+     "q": 8
+    },
+    {
+     "name": "Internal Trade",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "External Trade",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Business Environment",
+     "status": "todo",
+     "q": 8
+    },
+    {
+     "name": "Social Responsibility of Business",
+     "status": "todo",
+     "q": 8
+    }
+   ]
+  }
+ },
+ "12": {
+  "ac": {
+   "name": "Accountancy",
+   "emoji": "📒",
+   "desc": "Partnership accounts, company accounts, ratios, cash flow — GSEB Std 12 complete syllabus.",
+   "color": "#4C1D95",
+   "bg": "#EDE9FE",
+   "mcq_key": "c12_ac_mcq",
+   "pyq_key": "c12_ac_pyq",
+   "prac_key": "ac",
+   "prac_label": "Journal Simulator",
+   "prac_desc": "Write journal entries",
+   "topics": [
+    {
+     "divider": "📘 Part 1 — Partnership Accounts"
+    },
+    {
+     "name": "Introduction of Partnership",
+     "status": "progress",
+     "q": 18
+    },
+    {
+     "name": "Final Accounts of Partnership Firm",
+     "status": "todo",
+     "q": 22
+    },
+    {
+     "name": "Valuation of Goodwill",
+     "status": "todo",
+     "q": 15
+    },
+    {
+     "name": "Admission of a Partner",
+     "status": "todo",
+     "q": 20
+    },
+    {
+     "name": "Retirement / Death of a Partner",
+     "status": "todo",
+     "q": 18
+    },
+    {
+     "name": "Dissolution of Partnership Firm",
+     "status": "todo",
+     "q": 15
+    },
+    {
+     "divider": "📘 Part 2 — Company Accounts"
+    },
+    {
+     "name": "Accounting for Share Capital",
+     "status": "todo",
+     "q": 22
+    },
+    {
+     "name": "Accounting for Debentures",
+     "status": "todo",
+     "q": 15
+    },
+    {
+     "name": "Final Accounts of Companies",
+     "status": "todo",
+     "q": 18
+    },
+    {
+     "name": "Financial Statement Analysis",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Accounting Ratios",
+     "status": "todo",
+     "q": 16
+    },
+    {
+     "name": "Cash Flow Statement",
+     "status": "todo",
+     "q": 14
+    }
+   ]
+  },
+  "st": {
+   "name": "Statistics",
+   "emoji": "📊",
+   "desc": "Index numbers, correlation, regression, time series, probability, SQC — GSEB Std 12 complete syllabus.",
+   "color": "#BF360C",
+   "bg": "#FBE9E7",
+   "mcq_key": "c12_st_mcq",
+   "pyq_key": "c12_st_pyq",
+   "prac_key": "st",
+   "prac_label": "Calculator Lab",
+   "prac_desc": "Step-by-step solutions",
+   "topics": [
+    {
+     "divider": "📘 Part 1 — Statistical Methods"
+    },
+    {
+     "name": "Index Numbers",
+     "status": "progress",
+     "q": 15
+    },
+    {
+     "name": "Correlation",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Regression",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Time Series",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "divider": "📘 Part 2 — Probability & Inference"
+    },
+    {
+     "name": "Probability",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Theoretical Distribution",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Testing of Hypothesis",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Statistical Quality Control",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Vital Statistics",
+     "status": "todo",
+     "q": 10
+    }
+   ]
+  },
+  "ec": {
+   "name": "Economics",
+   "emoji": "📈",
+   "desc": "Macro economics, national income, money & banking, budget, balance of payments — GSEB Std 12 complete syllabus.",
+   "color": "#1B5E20",
+   "bg": "#E8F5E9",
+   "mcq_key": "c12_ec_mcq",
+   "pyq_key": "c12_ec_pyq",
+   "prac_key": null,
+   "prac_label": "Case Analysis",
+   "prac_desc": "Apply economic concepts",
+   "topics": [
+    {
+     "name": "Introduction to Macro Economics",
+     "status": "progress",
+     "q": 10
+    },
+    {
+     "name": "National Income",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Money and Banking",
+     "status": "todo",
+     "q": 14
+    },
+    {
+     "name": "Government Budget",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Balance of Payments",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Determination of Income and Employment",
+     "status": "todo",
+     "q": 12
+    }
+   ]
+  },
+  "bs": {
+   "name": "OCM",
+   "emoji": "💼",
+   "desc": "Management functions, financial management, marketing, consumer protection — GSEB Std 12 complete syllabus.",
+   "color": "#4A148C",
+   "bg": "#F3E5F5",
+   "mcq_key": "c12_oc_mcq",
+   "pyq_key": "c12_oc_pyq",
+   "prac_key": null,
+   "prac_label": "Case Studies",
+   "prac_desc": "Business case analysis",
+   "topics": [
+    {
+     "name": "Nature and Importance of Management",
+     "status": "progress",
+     "q": 10
+    },
+    {
+     "name": "Principles of Management",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Planning",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Organising",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Staffing",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Directing",
+     "status": "todo",
+     "q": 8
+    },
+    {
+     "name": "Controlling",
+     "status": "todo",
+     "q": 8
+    },
+    {
+     "name": "Financial Management",
+     "status": "todo",
+     "q": 10
+    },
+    {
+     "name": "Financial Market",
+     "status": "todo",
+     "q": 8
+    },
+    {
+     "name": "Ch.10 · Marketing Management — Extended",
+     "status": "todo",
+     "q": 12
+    },
+    {
+     "name": "Consumer Protection",
+     "status": "todo",
+     "q": 8
+    }
+   ]
+  }
+ }
+}

@@ -126,3 +126,11 @@ Source: CommerceLab_v35.html (15,105 lines). Counted by evaluating the data sect
 | oc | c12 | 11 |
 | sp | c11 | 1 |
 | sp | c12 | 10 |
+
+## After Phase 0 (moved to data/questions)
+- Kept: **2,243** questions (ac 667, bs 487, ec 520, st 569) + 10 practicals; checked field by field by `tools/verify_v35.js` (PASS)
+- Left out: **471** SPCC questions (subject removed; still in archive/CommerceLab_v35.html)
+- 209 board-pattern questions (`PRACTICAL_Q.board_*`) were never shown by v35 (it read them from `QB`); they are now in the bank
+- 10 `c12_mixed` questions had no subject (shown in every subject); each now has one subject
+- 178 exact duplicate question texts (same subject) — kept until you decide
+- The v35 chapter question counts ("18 Qs") were typed by hand, not counted
