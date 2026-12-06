@@ -18,6 +18,8 @@
   CL.ensureBank = async function () {
     const med = CL.bankMedium();
     const files = (window.CL_BANK_FILES || {})[med] || [];
+    const notes = (window.CL_NOTE_FILES || {})[med] || [];
+    notes.forEach((n) => load('/data/notes/' + med + '/' + n + '.js').then(() => { if (CL.tab === 'notes' || CL.tab === 'syllabus') CL.render(); }));
     const ok = await Promise.all(files.map((s) => load('/data/questions/' + med + '/' + s + '.js')));
     CL.bankLoaded = CL.bankLoaded || {};
     CL.bankLoaded[med] = files.length > 0 && ok.every(Boolean);
@@ -29,6 +31,8 @@
     return (window.CL_BANK || []).filter((q) => (q.med || 'en') === med && (q.std == null || String(q.std) === prof.std) &&
       (!o.s || q.s === o.s) && (!o.d || q.d === o.d) && (!o.ids || o.ids.includes(q.id)));
   };
+  /* Notes and syllabus of one subject for this student's medium and Std (null until loaded / not given yet). */
+  CL.notesFor = (s) => (window.CL_NOTES || {})[CL.bankMedium() + '|' + s + '|' + ((CL.state.profile || {}).std || '')] || null;
   CL.byId = (id) => (window.CL_BANK || []).find((q) => q.id === id);
 
   /* Small seeded random generator, so "Today's 10" stays the same set all day. */

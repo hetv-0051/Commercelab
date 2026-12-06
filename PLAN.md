@@ -84,7 +84,7 @@ Counted only from the real GSEB past papers you send. Nothing is guessed.
   - Save times are stamped by the database.
 - **Phone storage:** cleared on sign-out, or when a different student signs in on the same phone.
 - **Old v35 account move:** combined with any new-app progress (larger totals win), never overwriting it.
-- **Question ids** must be unique across both mediums: English 1–99999, Gujarati from 100001.
+- **Question ids** must be unique across both mediums: English 1–999999, Gujarati from 1000001 (textbook MCQs: 120105 = Std 12, chapter 1, no. 5).
   `npm test` checks this.
 
 ## Later: look and feel (after the core is complete)

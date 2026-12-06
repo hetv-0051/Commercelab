@@ -14,8 +14,8 @@ const OUT = path.join(ROOT, 'dist');
 
 const FILES = ['index.html', 'admin.html', 'offline.html', 'manifest.json', 'sw.js', 'styles.css', 'admin.css',
   'app.js', 'admin.js', 'cl-config.js', 'cl-i18n.js', 'cl-store.js', 'cl-bank.js', 'cl-xp.js', 'cl-sync.js',
-  'cl-auth.js', 'cl-quiz.js', 'cl-ui.js', 'data/practicals.js'];
-const DIRS = ['data/questions', 'vendor', 'img', 'icons'];
+  'cl-auth.js', 'cl-quiz.js', 'cl-ui.js', 'cl-notes.js', 'data/practicals.js'];
+const DIRS = ['data/questions', 'data/notes', 'vendor', 'img', 'icons'];
 const SKIP = /(^|\/)(\.|node_modules)|logo-master\.png$/;
 
 function copy(rel) {

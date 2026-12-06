@@ -34,7 +34,8 @@
     $('qz-count').textContent = t('q') + ' ' + (Q.i + 1) + ' ' + t('of') + ' ' + Q.list.length;
     $('qz-bar').style.width = Math.round(((Q.i + (shown || (test && pick != null) ? 1 : 0)) / Q.list.length) * 100) + '%';
     $('qz-meta').innerHTML = '<span class="chip">' + ic(q.s) + esc(CL.subjName(q.s)) + '</span><span class="chip lv-' + q.d + '">' + esc(t(q.d)) + '</span>' +
-      (q.pyq ? '<span class="chip hot">' + esc(t('fromPapers')) + '</span>' : '');
+      (q.pyq ? '<span class="chip hot">' + esc(t('fromPapers')) + '</span>' : '') +
+      (q.src === 'textbook' ? '<span class="chip hot">' + esc(t('textbookMcqs')) + ' · ' + esc(t('chN', { n: q.ch })) + '</span>' : '');
     $('qz-q').textContent = q.q;
     $('qz-opts').innerHTML = Q.order[Q.i].map((k, pos) => {
       let cls = 'opt';

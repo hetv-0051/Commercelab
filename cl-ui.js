@@ -64,11 +64,12 @@
   /* ── PRACTICE ── */
   CL.practiceSubj = CL.LS.get('cl_psubj', 'ac');
   CL.renderPractice = function () {
+    if (CL.state.tb) return CL.renderTbChapters(CL.state.tb);
     const p = CL.state.progress, s = CL.practiceSubj;
     $('tab-practice').innerHTML = guNotice() + '<div class="page-h">' + esc(t('practice')) + '</div><div class="page-sub">' + esc(t('practiceSub')) + '</div>' +
       row('target', t('today10'), t('today10Note'), 'today10') +
       row('mistake', t('mistakes'), (p.mistakes || []).length ? t('mistakesSub') + ' · ' + p.mistakes.length : t('noMistakes'), 'mistakes') +
-      row('test', t('takeTest'), t('takeTestSub'), 'testSheet') +
+      row('test', t('takeTest'), t('takeTestSub'), 'testSheet') + CL.tbSection() +
       '<div class="sec-h">' + esc(t('subjects')) + '</div><div class="seg">' + CL.SUBJECTS.map((x) => '<button class="' + (x.id === s ? 'on' : '') + '" data-act="pSubj" data-arg="' + x.id + '">' + esc(x.id === 'bs' ? 'OCM (BS)' : CL.subjName(x.id).split(' ')[0]) + '</button>').join('') + '</div>' +
       '<div class="sec-h">' + esc(t('chapters')) + '</div><div class="card soon">' + ic('syllabus') + '<div>' + esc(t('chaptersSoon')) + '</div></div>' +
       '<div class="sec-h">' + esc(t('byLevelH')) + ' · ' + esc(CL.subjName(s)) + '</div>' + CL.DIFF.map((d) => {
@@ -117,15 +118,11 @@
   CL.renderSyllabus = function () {
     const prof = CL.state.profile || {};
     $('tab-syllabus').innerHTML = '<div class="sec-h" style="margin-top:4px">' + esc(t('syllabusH', { std: prof.std })) + '</div>' +
-      CL.SUBJECTS.map((s) => '<div class="card subj-card"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) + '</b><small>' + esc(t('chWeight')) + '</small></span><span class="pill-n">' + fmt(CL.pool({ s: s.id }).length) + ' Q</span></div>').join('') +
-      '<div class="card soon">' + ic('syllabus') + '<div>' + esc(t('syllabusSoon')) + '</div></div>';
+      CL.SUBJECTS.map((s) => { const ch = CL.syllabusChapters(s.id); return '<div class="card subj-card"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) + '</b><small>' + esc(ch ? t('tbSub', { n: CL.pool({ s: s.id }).filter((q) => q.src === 'textbook').length, c: CL.notesFor(s.id).chapters.length }) : t('chWeight')) + '</small></span><span class="pill-n">' + fmt(CL.pool({ s: s.id }).length) + ' Q</span></div>' + ch; }).join('') +
+      (CL.SUBJECTS.every((s) => CL.notesFor(s.id)) ? '' : '<div class="card soon">' + ic('syllabus') + '<div>' + esc(t('syllabusSoon')) + '</div></div>');
   };
 
-  /* ── NOTES ── */
-  CL.renderNotes = function () {
-    $('tab-notes').innerHTML = '<div class="sec-h" style="margin-top:4px">' + esc(t('notesH')) + '</div><div class="card soon">' + ic('notes') + '<div>' + esc(t('notesSoon')) + '</div></div>' +
-      CL.SUBJECTS.map((s) => '<div class="sec-h">' + ic(s.id) + esc(CL.subjName(s.id)) + '</div><div class="card row"><span class="row-m"><b>' + esc(t('sectionB')) + '</b><small>' + esc(t('notesSubj')) + '</small></span><span class="tag">' + esc(t('soonShort')) + '</span></div>').join('');
-  };
+  /* Notes: see cl-notes.js */
 
   /* ── PROGRESS ── */
   CL.renderProgress = function () {

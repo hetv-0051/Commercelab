@@ -1,0 +1,119 @@
+/* Textbook content screens: Textbook MCQs (Practice), chapter notes (Notes), chapter list (Syllabus), and the
+   diagrams, drawn from data (data/notes/…) so they stay sharp, follow light/dark mode and can be in Gujarati. */
+'use strict';
+(function () {
+  const t = (k, v) => CL.t(k, v), esc = (s) => CL.esc(s);
+  const ic = (n, cls) => '<svg class="' + (cls || 'i') + '" aria-hidden="true"><use href="/img/icons.svg#' + n + '"/></svg>';
+
+  /* ── Diagrams ── lines: [[depth, text], …] */
+  function nest(lines) {
+    const root = { c: [] }, stack = [root];
+    for (const [d, text] of lines) {
+      const node = { t: text, c: [] };
+      stack.length = d + 1;
+      (stack[d] || stack[stack.length - 1]).c.push(node);
+      stack[d + 1] = node;
+    }
+    return root.c;
+  }
+  const treeUl = (nodes, lvl) => '<ul>' + nodes.map((n) => '<li><span class="dg-n' + (lvl === 0 ? ' root' : n.c.length ? ' mid' : '') + '">' + esc(n.t) + '</span>' +
+    (n.c.length ? treeUl(n.c, lvl + 1) : '') + '</li>').join('') + '</ul>';
+  const side = (text) => text.split(' + ').map((x) => '<span class="dg-n">' + esc(x.trim()) + '</span>').join('');
+  const DRAW = {
+    tree: (L) => '<div class="dg-tree">' + treeUl(nest(L), 0) + '</div>',
+    pyramid: (L) => {
+      const n = L.length;
+      return '<div class="dg-pyr">' + L.slice().reverse().map(([, x], i) => '<div class="dg-step" style="--w:' + (40 + (60 * (i + 1)) / n) + '%"><b>' + (n - i) + '</b>' + esc(x) + '</div>').join('') + '</div>';
+    },
+    pillars: (L) => '<div class="dg-pil"><div class="dg-top">' + esc(L[0][1]) + '</div><div class="dg-legs">' +
+      L.slice(1).map(([, x]) => { const [a, b] = x.split('|').map((y) => y.trim()); return '<div class="dg-leg"><span>' + esc(a) + '</span><small>' + esc(b || '') + '</small></div>'; }).join('') + '</div></div>',
+    matrix: (L) => {
+      const cols = L[0][1].split('|').map((x) => x.trim());
+      return '<div class="dg-mx"><table><thead><tr><th></th>' + cols.map((c) => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
+        L.slice(1).map(([, r]) => '<tr><th>' + esc(r) + '</th>' + cols.map(() => '<td><i></i></td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+    },
+    hub: (L) => '<div class="dg-hub"><span class="dg-n root">' + esc(L[0][1]) + '</span>' + L.slice(1).map(([, x], i) => '<span class="dg-n p' + i + '">' + esc(x) + '</span>').join('') + '</div>',
+    flow: (L) => '<div class="dg-flow">' + L.map(([, x]) => '<div class="dg-row">' + side(x) + '</div>').join('<div class="dg-arrow">' + ic('down') + '</div>') + '</div>'
+  };
+  CL.diagram = (d) => '<figure class="card dg"><figcaption>' + esc(d.title) + '</figcaption>' + (DRAW[d.kind] || DRAW.tree)(d.lines) + '</figure>';
+
+  /* ── Helpers ── */
+  const tbPool = (s, ch) => CL.pool({ s }).filter((q) => q.src === 'textbook' && (!ch || q.ch === ch)).sort((a, b) => a.id - b.id);
+  const subjWithNotes = () => CL.SUBJECTS.filter((s) => CL.notesFor(s.id));
+  const back = (act) => '<button class="back" data-act="' + act + '">' + ic('chev', 'i flip') + esc(t('back')) + '</button>';
+  const chRow = (c, act, arg, right) => '<button class="card row" data-act="' + act + '" data-arg="' + arg + '"><span class="ch-no num">' + c.n + '</span>' +
+    '<span class="row-m"><b>' + esc(c.t) + '</b><small>' + right + '</small></span>' + ic('chev', 'i chev') + '</button>';
+
+  /* ── Practice: Textbook MCQs ── */
+  CL.tbSection = function () {
+    const list = subjWithNotes();
+    if (!list.length) return '';
+    return '<div class="sec-h">' + ic('cap') + esc(t('textbookMcqs')) + '</div>' + list.map((s) => {
+      const n = CL.notesFor(s.id), q = tbPool(s.id).length;
+      return '<button class="card row" data-act="tbOpen" data-arg="' + s.id + '"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) +
+        '</b><small>' + esc(t('tbSub', { n: q, c: n.chapters.length })) + '</small></span><span class="tag hot">' + esc(t('boardImp')) + '</span></button>';
+    }).join('');
+  };
+  CL.renderTbChapters = function (s) {
+    const n = CL.notesFor(s);
+    if (!n) { CL.state.tb = null; return CL.renderPractice(); }
+    const all = tbPool(s);
+    document.getElementById('tab-practice').innerHTML = back('tbClose') + '<div class="page-h">' + esc(t('textbookMcqs')) + '</div><div class="page-sub">' + esc(CL.subjName(s)) + ' · ' + esc(t('stdN', { std: n.std })) + '</div>' +
+      '<button class="card row" data-act="tbPractise" data-arg="0"><span class="row-i">' + ic('practice') + '</span><span class="row-m"><b>' + esc(t('allChapters')) + '</b><small>' + esc(t('mcqsN', { n: all.length })) + '</small></span>' + ic('chev', 'i chev') + '</button>' +
+      '<div class="sec-h">' + esc(t('chapters')) + '</div>' +
+      n.chapters.map((c) => chRow(c, 'tbPractise', c.n, esc(t('mcqsN', { n: tbPool(s, c.n).length })))).join('');
+  };
+  CL.actions.tbOpen = (el) => { CL.state.tb = el.getAttribute('data-arg'); CL.render(); window.scrollTo(0, 0); };
+  CL.actions.tbClose = () => { CL.state.tb = null; CL.render(); };
+  CL.actions.tbPractise = function (el) {
+    const s = CL.state.tb, ch = +el.getAttribute('data-arg'), n = CL.notesFor(s);
+    const c = ch && n.chapters.find((x) => x.n === ch);
+    CL.startQuiz(tbPool(s, ch), 'textbook', t('textbookMcqs') + ' · ' + (c ? t('chN', { n: ch }) : t('allChapters')));
+  };
+
+  /* ── Notes ── */
+  CL.renderNotes = function () {
+    const el = document.getElementById('tab-notes'), v = CL.state.notesView;
+    const n = v && CL.notesFor(v.s);
+    if (n && v.ch) {
+      const c = n.chapters.find((x) => x.n === v.ch);
+      if (c) {
+        const mcq = tbPool(v.s, c.n);
+        el.innerHTML = back('notesBack') + '<div class="page-h">' + esc(t('chN', { n: c.n })) + ' · ' + esc(c.t) + '</div><div class="page-sub">' + esc(CL.subjName(v.s)) + (c.page ? ' · ' + esc(t('pageN', { n: c.page })) : '') + '</div>' +
+          (c.diagrams.length ? '<div class="sec-h">' + ic('bulb') + esc(t('impDiagrams')) + '</div>' + c.diagrams.map(CL.diagram).join('') : '') +
+          (mcq.length ? '<div class="sec-h">' + ic('practice') + esc(t('textbookMcqs')) + '<button class="sec-btn" data-act="notesPractise">' + esc(t('practise')) + '</button></div><div class="card nlist">' +
+            mcq.map((q, i) => '<div class="nq"><div class="nq-q"><span class="num">' + (i + 1) + '.</span> ' + esc(q.q) + '</div><ol class="nq-o">' +
+              q.o.map((o, k) => '<li class="' + (k === q.a ? 'ans' : '') + '"><b>' + 'ABCD'[k] + '</b> ' + esc(o) + (k === q.a ? ic('check') : '') + '</li>').join('') + '</ol></div>').join('') + '</div>' : '') +
+          (c.secB.length ? '<div class="sec-h">' + ic('notes') + esc(t('secBQs')) + '</div><div class="card nlist">' +
+            c.secB.map(([q, a], i) => '<div class="nb"><div class="nb-q"><span class="num">' + (i + 1) + '.</span> ' + esc(q) + '</div><div class="nb-a">' + esc(a) + '</div></div>').join('') + '</div>' : '');
+        return;
+      }
+    }
+    if (n) {
+      el.innerHTML = back('notesBack') + '<div class="page-h">' + esc(CL.subjName(v.s)) + '</div><div class="page-sub">' + esc(t('notesChSub')) + '</div>' +
+        n.chapters.map((c) => chRow(c, 'notesCh', c.n, esc([c.diagrams.length ? t(c.diagrams.length === 1 ? 'diagram1' : 'diagramsN', { n: c.diagrams.length }) : '', t('mcqsN', { n: c.mcq }), t('secBN', { n: c.secB.length })].filter(Boolean).join(' · ')))).join('');
+      return;
+    }
+    CL.state.notesView = null;
+    const have = subjWithNotes().map((s) => s.id);
+    el.innerHTML = '<div class="sec-h" style="margin-top:4px">' + esc(t('notesH')) + '</div>' +
+      CL.SUBJECTS.map((s) => {
+        const nn = CL.notesFor(s.id);
+        if (nn) return '<button class="card row" data-act="notesSubj" data-arg="' + s.id + '"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) + '</b><small>' +
+          esc(t('notesReady', { c: nn.chapters.length })) + '</small></span>' + ic('chev', 'i chev') + '</button>';
+        return '<div class="card row"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) + '</b><small>' + esc(t('notesSubj')) + '</small></span><span class="tag">' + esc(t('soonShort')) + '</span></div>';
+      }).join('') + (have.length ? '' : '<div class="card soon">' + ic('notes') + '<div>' + esc(t('notesSoon')) + '</div></div>');
+  };
+  CL.actions.notesSubj = (el) => { CL.state.notesView = { s: el.getAttribute('data-arg') }; CL.render(); window.scrollTo(0, 0); };
+  CL.actions.notesCh = (el) => { CL.state.notesView.ch = +el.getAttribute('data-arg'); CL.render(); window.scrollTo(0, 0); };
+  CL.actions.notesBack = () => { const v = CL.state.notesView; if (v && v.ch) delete v.ch; else CL.state.notesView = null; CL.render(); window.scrollTo(0, 0); };
+  CL.actions.notesPractise = () => { const v = CL.state.notesView; CL.startQuiz(tbPool(v.s, v.ch), 'textbook', t('textbookMcqs') + ' · ' + t('chN', { n: v.ch })); };
+
+  /* ── Syllabus: chapter list per subject (from the textbook index) ── */
+  CL.syllabusChapters = function (s) {
+    const n = CL.notesFor(s);
+    if (!n) return '';
+    return '<div class="card syl">' + n.chapters.map((c) => '<div class="syl-r"><span class="ch-no num">' + c.n + '</span><span class="syl-t">' + esc(c.t) + '</span>' +
+      (c.page ? '<small class="num">' + esc(t('pageShort', { n: c.page })) + '</small>' : '') + '</div>').join('') + '</div>';
+  };
+})();

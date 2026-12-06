@@ -54,7 +54,7 @@ const seed = { users: { old7: { email: 'meera@example.com', name: 'Meera Shah', 
       await page.waitForSelector('#qz-fb:not([hidden])');
       await later(page);
       if (await page.$('#qz-fb.ok')) right++;
-      else assert.ok(!(await page.$('#qz-exp[hidden]')), 'a wrong answer opens the solution');
+      else if (await page.$('#qz-fb [data-act="toggleSol"]')) assert.ok(!(await page.$('#qz-exp[hidden]')), 'a wrong answer opens the solution');
       if (i === 0) await shot(page, 'quiz-answered');
       await page.click('#qz-next');
     }
