@@ -74,6 +74,26 @@ test('legacy v35 account moves over with a verified matching email only', async 
   t.close();
 });
 
+test('legacy move keeps practice already done in the new app (larger totals win, nothing wiped)', async () => {
+  const seed = {
+    users: { old1: { email: 'riya@example.com', name: 'Riya', std: '12', xp: 420, bestStreak: 9, qs: 120, totalCorrect: 90, totalSessions: 12,
+      subjectStats: { ac: { qs: 50, correct: 40 }, oc: { qs: 5, correct: 5 } } } },
+    accounts: { u_riya: { profile: { name: 'Riya Patel', std: '12', medium: 'en' },
+      progress: { xp: 900, streak: 2, bestStreak: 2, lastDay: '2026-12-01', qs: 60, correct: 50, sessions: 4,
+        subj: { bs: { qs: 20, correct: 18 }, st: { qs: 40, correct: 32 } }, mistakes: [7, 9], days: { '2026-12-01': 60 } } } }
+  };
+  const t = start(seed);
+  assert.equal((await t.call('POST', '/account/claim-legacy', 'riya')).body.moved, true);
+  const p = t.db.dump().accounts.u_riya.progress;
+  assert.equal(p.xp, 900, 'new-app XP kept (larger)');
+  assert.equal(p.qs, 120); assert.equal(p.correct, 90); assert.equal(p.sessions, 12); assert.equal(p.bestStreak, 9);
+  assert.equal(p.streak, 2); assert.equal(p.lastDay, '2026-12-01');
+  assert.deepEqual(p.subj, { ac: { qs: 50, correct: 40 }, bs: { qs: 20, correct: 18 }, st: { qs: 40, correct: 32 } });
+  assert.deepEqual(p.mistakes, [7, 9], 'mistake book kept');
+  assert.equal(t.db.dump().accounts.u_riya.profile.name, 'Riya Patel', 'profile not replaced');
+  t.close();
+});
+
 test('owner claim: only the owner email, only when verified', async () => {
   const t = start();
   assert.equal((await t.call('POST', '/admin/claim-owner', 'riya')).status, 403);

@@ -38,14 +38,14 @@
     $('qz-q').textContent = q.q;
     $('qz-opts').innerHTML = Q.order[Q.i].map((k, pos) => {
       let cls = 'opt';
-      if (shown) cls += k === q.a ? ' right' : k === pick ? ' wrong' : ' dim';
+      if (shown) cls += CL.isRight(q, k) ? ' right' : k === pick ? ' wrong' : ' dim';
       else if (test && k === pick) cls += ' sel';
-      return '<button class="' + cls + '" data-act="pick" data-arg="' + k + '"' + (shown ? ' disabled' : '') + '><span class="opt-key">' + (shown && k === q.a ? ic('check') : 'ABCD'[pos]) + '</span><span>' + esc(q.o[k]) + '</span></button>';
+      return '<button class="' + cls + '" data-act="pick" data-arg="' + k + '"' + (shown ? ' disabled' : '') + '><span class="opt-key">' + (shown && CL.isRight(q, k) ? ic('check') : 'ABCD'[pos]) + '</span><span>' + esc(q.o[k]) + '</span></button>';
     }).join('');
     const fb = $('qz-fb');
     fb.hidden = !shown;
     if (shown) {
-      const ok = pick === q.a;
+      const ok = CL.isRight(q, pick);
       fb.className = 'qz-fb ' + (ok ? 'ok' : 'no');
       fb.innerHTML = '<span>' + (ok ? ic('check') + ' ' + esc(t('correct')) + '!' + (Q.done[Q.i].xp ? ' +' + Q.done[Q.i].xp + ' XP' : '') : ic('close') + ' ' + esc(t('wrong'))) + '</span>' +
         (q.sol ? '<button data-act="toggleSol">' + esc(Q.showSol ? t('hideSolution') : t('viewSolution')) + '</button>' : '');
@@ -62,9 +62,10 @@
     const k = +el.getAttribute('data-arg');
     if (Q.mode === 'test') { Q.picks[Q.i] = k; draw(); return; }
     if (Q.done[Q.i]) return;
-    const q = Q.list[Q.i], ok = k === q.a;
+    const q = Q.list[Q.i], ok = CL.isRight(q, k);
     Q.picks[Q.i] = k;
     const xp = CL.recordAnswer(q, ok);
+    CL.todayMark(q.id);
     Q.xp += xp; Q.done[Q.i] = { ok, xp }; Q.showSol = !ok;     // a wrong answer opens the solution
     if (navigator.vibrate) try { navigator.vibrate(ok ? 15 : [30, 40, 30]); } catch (e) {}
     draw();
@@ -109,13 +110,13 @@
     clearInterval(tick);
     if (!Q) return;
     if (Q.mode === 'test') {          // score the test now
-      Q.list.forEach((q, i) => { if (Q.picks[i] != null) { const ok = Q.picks[i] === q.a; const xp = CL.recordAnswer(q, ok); Q.xp += xp; Q.done[i] = { ok, xp }; } });
+      Q.list.forEach((q, i) => { if (Q.picks[i] != null) { const ok = CL.isRight(q, Q.picks[i]); const xp = CL.recordAnswer(q, ok); CL.todayMark(q.id); Q.xp += xp; Q.done[i] = { ok, xp }; } });
     }
     const done = Q.done.filter(Boolean), right = done.filter((a) => a.ok).length, total = Q.list.length;
     const p = CL.state.progress;
     p.sessions++;
     p.recent = (p.recent || []).concat({ at: Date.now(), kind: Q.kind, label: String(Q.label).slice(0, 40), n: done.length, right, xp: Q.xp }).slice(-20);
-    if (Q.kind === 'today') { const s = CL.LS.get('cl_today10', null); if (s) { s.done = Math.min(s.ids.length, (s.done || 0) + done.length); CL.LS.set('cl_today10', s); } }
+    p.updatedAt = Date.now();
     CL.save(); CL.syncOut(true);
     const L = Q;
     Q = null;

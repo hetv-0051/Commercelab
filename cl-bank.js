@@ -38,21 +38,42 @@
   };
   CL.shuffle = function (arr, rnd) { const a = arr.slice(), r = rnd || Math.random; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-  /* Today's 10: across all subjects, questions not seen before first, a mix of levels. Same set all day. */
+  /* Today's 10: across all subjects, questions not seen before first, a mix of levels (3 easy, 4 medium, 2 hard,
+     1 extreme when available). Same set all day for this student. doneIds = the ones already answered today. */
+  const WANT = { easy: 3, medium: 4, hard: 2, extreme: 1 };
   CL.todaySet = function () {
     const day = CL.today(), prof = CL.state.profile || {};
     const saved = CL.LS.get('cl_today10', null);
-    if (saved && saved.day === day && saved.med === CL.bankMedium() && saved.std === prof.std && saved.ids.length) return saved;
+    if (saved && saved.day === day && saved.med === CL.bankMedium() && saved.std === prof.std && (saved.uid == null || saved.uid === (CL.state.uid || '')) && saved.ids.length) {
+      if (!Array.isArray(saved.doneIds)) saved.doneIds = saved.ids.slice(0, saved.done || 0);   // older format kept a count
+      saved.done = saved.doneIds.length;
+      return saved;
+    }
     if (!CL.isBankReady()) return null;
     const seen = new Set(CL.state.progress.seen || []);
-    const rnd = CL.rand(day + '|' + (CL.state.uid || '') + '|' + prof.std);
+    const rnd = CL.rand(day + '|' + (CL.state.uid || '') + '|' + prof.std + '|' + CL.bankMedium());
     const all = CL.shuffle(CL.pool(), rnd);
     const fresh = all.filter((q) => !seen.has(q.id)), old = all.filter((q) => seen.has(q.id));
-    const want = { easy: 3, medium: 4, hard: 2, extreme: 1 }, pick = [];
-    for (const d of CL.DIFF) pick.push(...fresh.filter((q) => q.d === d).slice(0, want[d]));
+    const pick = [];
+    for (const d of CL.DIFF) pick.push(...fresh.filter((q) => q.d === d).slice(0, WANT[d]));
     for (const q of fresh.concat(old)) { if (pick.length >= CL.TODAY_SET) break; if (!pick.includes(q)) pick.push(q); }
-    const set = { day, med: CL.bankMedium(), std: prof.std, ids: CL.shuffle(pick.slice(0, CL.TODAY_SET), rnd).map((q) => q.id), done: 0 };
-    if (set.ids.length) CL.LS.set('cl_today10', set);
-    return set.ids.length ? set : null;
+    const ids = CL.shuffle(pick.slice(0, CL.TODAY_SET), rnd).map((q) => q.id);
+    if (!ids.length) return null;
+    const set = { day, med: CL.bankMedium(), std: prof.std, uid: CL.state.uid || '', ids, doneIds: [], done: 0 };
+    CL.LS.set('cl_today10', set);
+    return set;
+  };
+  /* Mark one of today's questions answered (any mode). */
+  CL.todayMark = function (id) {
+    const s = CL.todaySet();
+    if (!s || !s.ids.includes(id) || s.doneIds.includes(id)) return;
+    s.doneIds.push(id); s.done = s.doneIds.length;
+    CL.LS.set('cl_today10', s);
+  };
+  /* Questions of today's set not answered yet (all of them again once the set is finished). */
+  CL.todayLeft = function () {
+    const s = CL.todaySet(); if (!s) return [];
+    const left = s.ids.filter((id) => !s.doneIds.includes(id));
+    return CL.pool({ ids: left.length ? left : s.ids }).sort((a, b) => s.ids.indexOf(a.id) - s.ids.indexOf(b.id));
   };
 })();

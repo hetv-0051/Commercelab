@@ -74,14 +74,19 @@
     try { await CL.authReady().sendPasswordResetEmail(email); CL.toast(CL.t('resetSent'), 'success'); CL.authPage('signin'); } catch (e) { authError(e); }
   };
   CL.actions.signOut = async function () {
+    try { await CL.syncFlush(); } catch (e) {}                 // save anything not yet saved
     try { await CL.authReady().signOut(); } catch (e) {}
-    CL.LS.del('cl_profile'); CL.LS.del('cl_progress'); CL.state.profile = null; CL.state.progress = CL.emptyProgress();
+    CL.resetUser();
     location.reload();
   };
 
   /* After Firebase says who is signed in: server account, old v35 progress, then onboarding or the app. */
   async function onUser(u) {
     if (!u) { CL.showScreen('auth-screen'); CL.authPage('welcome'); return; }
+    // Another student signed in on this phone: start clean (the previous student's data stays in the database).
+    const last = CL.LS.get('cl_uid', null);
+    if (last && last !== u.uid) CL.resetUser();
+    CL.LS.set('cl_uid', u.uid);
     CL.state.uid = u.uid;
     // A returning student opens the app at once from the saved copy; the server answer refreshes it.
     if (CL.state.profile) CL.enterApp();
@@ -99,6 +104,7 @@
       CL.state.profile = { name: me.profile.name, std: me.profile.std, medium: me.profile.medium, city: me.profile.city || '' };
       CL.syncIn(me.progress);
       CL.save();
+      CL.syncOut();                                      // send anything this phone had that the database did not
       CL.enterApp();
     } else {
       CL.showOnboarding(u);

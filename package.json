@@ -3,13 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "description": "CommerceLab: GSEB Std 11 & 12 Commerce, Section A & B practice",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "setup": "npm ci --prefix backend",
     "build": "node tools/build_site.js",
     "dev": "node tools/dev_server.js --mock",
     "api": "npm start --prefix backend",
-    "test": "npm test --prefix backend && node tools/verify_v35.js",
-    "e2e": "node tools/e2e_app.js"
+    "test": "npm test --prefix backend && node --test tests/engine.test.js tests/rules.test.js && node tools/check_banks.js && node tools/verify_v35.js",
+    "e2e": "node tools/e2e_app.js",
+    "test:rules": "npx -y firebase-tools@13 emulators:exec --project demo-commercelab --only database \"node --test tests/rules.test.js\""
   }
 }

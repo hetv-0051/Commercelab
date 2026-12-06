@@ -12,7 +12,8 @@ The plan and decisions are in `PLAN.md`. How to put it online, including a test 
 ```bash
 npm run setup   # install the API's packages
 npm run dev     # http://localhost:8080 (test sign-in, in-memory database; no accounts needed)
-npm test        # API tests + v35 question check
+npm test        # API tests, engine tests, question bank check, v35 question check
+npm run test:rules   # database rules on Firebase's own emulator (needs Java)
 npm run e2e     # browser test of the whole app
 npm run build   # dist/ as published by Netlify
 ```
@@ -33,7 +34,8 @@ npm run build   # dist/ as published by Netlify
 | `netlify/functions/api.js` | The API as a Netlify Function |
 | `database.rules.json` | Realtime Database rules (`firebase.json` lets the Firebase CLI deploy them) |
 | `netlify.toml` | Netlify build, API route, headers |
-| `tools/` | Build, local server, v35 extract/verify, browser test |
+| `tests/` | Engine tests (XP, streak, Today's 10, sync) and database rules tests |
+| `tools/` | Build, local server, question bank check, v35 extract/verify, browser test |
 | `archive/` | CommerceLab v35 (backup, single file) |
 
 ## Secrets

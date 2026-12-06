@@ -59,3 +59,37 @@ Counted only from the real GSEB past papers you send. Nothing is guessed.
   - `netlify.toml`, `tools/build_site.js` → `dist/`, offline cache (`sw.js`), `manifest.json`, `offline.html`.
   - `DEPLOY.md` covers a local run, a test copy on another Netlify + Firebase account (no code changes:
     `CL_FIREBASE_CONFIG` at build time, service account in the environment), and the real `commercelab-2269` site.
+
+## Core engine rules (tested in tests/engine.test.js and tests/rules.test.js)
+
+- **Days** are India dates (IST). The day changes at midnight IST, whatever the phone's time zone.
+- **XP:** easy 5, medium 10, hard 15, extreme 20.
+  - XP is paid only for a correct answer, and only once a day per question. Replays still count for accuracy.
+  - No negative marking.
+- **Levels:** L2 at 100 XP, L3 at 300, L4 at 600 (50·L·(L−1)). The daily XP goal is 100.
+- **Streak:** days in a row with at least one answer. It shows 0 as soon as a whole day is missed.
+- **Answer check:** the marked option, or any option with exactly the same text as it.
+  `tools/check_banks.js` warns about such questions (currently en id 380).
+- **Today's 10:**
+  - Same set all day for each student, built from the student's own medium and Std.
+  - New questions first, mixed 3 easy, 4 medium, 2 hard, 1 extreme.
+  - Progress is counted by question, and the set continues where the student stopped.
+- **Mistake book:** a wrong answer adds the question, and a right answer removes it. Up to 300 kept.
+- **Sync:**
+  - Totals: the larger value wins.
+  - Streak: from the copy with the later practice day.
+  - Mistake book and recent sessions: from the copy changed last.
+  - Seen questions: both lists joined.
+  - Unsaved changes are retried when the app opens, comes online or closes.
+  - Save times are stamped by the database.
+- **Phone storage:** cleared on sign-out, or when a different student signs in on the same phone.
+- **Old v35 account move:** combined with any new-app progress (larger totals win), never overwriting it.
+- **Question ids** must be unique across both mediums: English 1–99999, Gujarati from 100001.
+  `npm test` checks this.
+
+## Later: look and feel (after the core is complete)
+
+- Motion graphics and animations: screen transitions, Today's 10 ring fill, XP gain, streak flame, level-up,
+  result-screen count-up, correct/wrong answer feedback, subtle card entrances. Respect "reduce motion".
+- Further visual polish of the Ledger theme. The three unused themes (Graphite, Display, Brass) are to be removed or
+  offered in Profile; decision pending.

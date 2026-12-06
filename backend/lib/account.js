@@ -50,10 +50,20 @@ function createAccount({ db, now }) {
     for (const [from, to] of [['ac', 'ac'], ['st', 'st'], ['ec', 'ec'], ['oc', 'bs']]) {
       if (ss[from]) subj[to] = { qs: num(ss[from].qs, 1e6), correct: num(ss[from].correct, 1e6) };
     }
-    const progress = {
-      xp: num(u.xp, 1e7), streak: num(u.streak, 1e4), bestStreak: num(u.bestStreak, 1e4),
-      qs: num(u.qs, 1e6), correct: num(u.totalCorrect, 1e6), sessions: num(u.totalSessions, 1e6), subj, updatedAt: now()
-    };
+    // Combine with anything already practised in the new app (never overwrite it): totals take the larger value.
+    const cur = (await db.ref('accounts/' + user.uid + '/progress').get()).val() || {};
+    const big = (a, b2, max) => Math.max(num(a, max), num(b2, max));
+    const progress = Object.assign({}, cur, {
+      xp: big(cur.xp, u.xp, 1e7), bestStreak: big(cur.bestStreak, u.bestStreak, 1e4), streak: num(cur.streak, 1e4),
+      qs: big(cur.qs, u.qs, 1e6), correct: big(cur.correct, u.totalCorrect, 1e6), sessions: big(cur.sessions, u.totalSessions, 1e6),
+      subj: Object.assign({}, cur.subj || {}), updatedAt: now()
+    });
+    for (const [k, v] of Object.entries(subj)) {
+      const c = progress.subj[k] || {};
+      const qs = big(c.qs, v.qs, 1e6);
+      progress.subj[k] = { qs, correct: Math.min(big(c.correct, v.correct, 1e6), qs) };
+    }
+    progress.correct = Math.min(progress.correct, progress.qs);
     const updates = {};
     updates['accounts/' + user.uid + '/progress'] = progress;
     updates['accounts/' + user.uid + '/legacy'] = { from: oldId, at: now() };

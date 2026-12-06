@@ -7,3 +7,4 @@ service-account*.json
 *.jks
 *.keystore
 .DS_Store
+*-debug.log

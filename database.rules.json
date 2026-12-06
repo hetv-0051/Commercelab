@@ -20,12 +20,20 @@
           "qs": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000" },
           "correct": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= newData.parent().child('qs').val()" },
           "sessions": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000" },
-          "subj": { "$s": { ".validate": "$s.matches(/^(ac|bs|ec|st)$/) && newData.child('qs').isNumber() && newData.child('correct').isNumber()" } },
-          "diff": { "$d": { ".validate": "$d.matches(/^(easy|medium|hard|extreme)$/) && newData.child('qs').isNumber() && newData.child('correct').isNumber()" } },
+          "subj": { "$s": { ".validate": "$s.matches(/^(ac|bs|ec|st)$/) && newData.child('qs').isNumber() && newData.child('qs').val() >= 0 && newData.child('correct').isNumber() && newData.child('correct').val() >= 0 && newData.child('correct').val() <= newData.child('qs').val()" } },
+          "diff": { "$d": { ".validate": "$d.matches(/^(easy|medium|hard|extreme)$/) && newData.child('qs').isNumber() && newData.child('qs').val() >= 0 && newData.child('correct').isNumber() && newData.child('correct').val() >= 0 && newData.child('correct').val() <= newData.child('qs').val()" } },
           "days": { "$d": { ".validate": "$d.matches(/^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$/) && newData.isNumber() && newData.val() >= 0 && newData.val() <= 5000" } },
           "dayXp": { "$d": { ".validate": "$d.matches(/^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$/) && newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000" } },
-          "mistakes": { "$i": { ".validate": "newData.isNumber()" } },
-          "recent": { "$i": { ".validate": "newData.hasChildren(['at', 'n', 'right']) && newData.child('n').isNumber() && newData.child('right').isNumber()" } },
+          "mistakes": { "$i": { ".validate": "$i.matches(/^[0-9]+$/) && newData.isNumber() && newData.val() > 0" } },
+          "seen": { "$i": { ".validate": "$i.matches(/^[0-9]+$/) && newData.isNumber() && newData.val() > 0" } },
+          "recent": { "$i": {
+            ".validate": "$i.matches(/^[0-9]+$/) && newData.hasChildren(['at', 'n', 'right']) && newData.child('at').isNumber() && newData.child('n').isNumber() && newData.child('right').isNumber() && newData.child('right').val() <= newData.child('n').val()",
+            "kind": { ".validate": "newData.isString() && newData.val().length <= 20" },
+            "label": { ".validate": "newData.isString() && newData.val().length <= 40" },
+            "xp": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+            "at": { ".validate": true }, "n": { ".validate": true }, "right": { ".validate": true },
+            "$other": { ".validate": false }
+          } },
           "updatedAt": { ".validate": "newData.isNumber() && newData.val() <= now" },
           "$other": { ".validate": false }
         }

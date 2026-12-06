@@ -29,7 +29,7 @@
     const has = CL.bankHas(CL.bankMedium()), set = has ? CL.todaySet() : null, todayQs = p.days[CL.today()] || 0;
     const dots = CL.weekDots(), letters = CL.lang() === 'gu' ? ['સો', 'મં', 'બુ', 'ગુ', 'શુ', 'શ', 'ર'] : ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
     const todayIdx = (new Date(Date.now() + 5.5 * 3600e3).getUTCDay() + 6) % 7;
-    const date = new Date().toLocaleDateString(CL.lang() === 'gu' ? 'gu-IN' : 'en-IN', { day: 'numeric', month: 'short' });
+    const date = new Date().toLocaleDateString(CL.lang() === 'gu' ? 'gu-IN' : 'en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
     const std12 = prof.std === '12', nt = CL.state.notice;
     const counts = CL.SUBJECTS.map((s) => esc(CL.subjName(s.id)) + ' ' + fmt(CL.pool({ s: s.id }).length)).join(' · ');
     const pyq = CL.pool().filter((q) => q.pyq).length;
@@ -46,11 +46,11 @@
       '<div class="card"><div class="board"><span class="board-i">' + ic('cap') + '</span><span><b>' + esc(t('yourBoard', { std: prof.std })) + '</b><small>' + esc(t('yourBoardSub', { medium: medName(prof.medium) })) + '</small></span></div>' +
         (has ? '<div class="counts">' + fmt(CL.pool().length) + ' ' + esc(t('practiceQs')) + ' · ' + counts + (pyq ? ' · ' + fmt(pyq) + ' ' + esc(t('fromPapers')) : '') + '</div>' : '') + '</div>' +
       levelCard() +
-      '<div class="card"><div class="streak-k">' + ic('flame') + esc(t('dailyStreak')) + '</div><div class="streak-n num">' + p.streak + '<small>' + esc(t('days')) + '</small></div>' +
+      '<div class="card"><div class="streak-k">' + ic('flame') + esc(t('dailyStreak')) + '</div><div class="streak-n num">' + CL.streakNow() + '<small>' + esc(t('days')) + '</small></div>' +
         '<div class="muted">' + esc(t('bestDays', { n: p.bestStreak })) + '</div>' +
         '<div class="dots">' + dots.map((d, i) => '<span class="dot' + (d ? ' on' : '') + (i === todayIdx ? ' today' : '') + '"><i>' + (d ? ic('check') : '') + '</i>' + letters[i] + '</span>').join('') + '</div>' +
         '<div class="goal"><span>' + esc(t('goal')) + '</span><b class="num">' + esc(t('goalQs', { a: Math.min(todayQs, CL.DAILY_GOAL), b: CL.DAILY_GOAL })) + '</b></div><div class="bar"><i style="width:' + pct(Math.min(todayQs, CL.DAILY_GOAL), CL.DAILY_GOAL) + '%"></i></div></div>' +
-      '<div class="card stat-row"><div><b>' + fmt(p.qs) + '</b><span>' + esc(t('attempted')) + '</span></div><div><b>' + pct(p.correct, p.qs) + '%</b><span>' + esc(t('accuracy')) + '</span></div><div><b>' + p.streak + '</b><span>' + esc(t('streakShort')) + '</span></div></div>' +
+      '<div class="card stat-row"><div><b>' + fmt(p.qs) + '</b><span>' + esc(t('attempted')) + '</span></div><div><b>' + pct(p.correct, p.qs) + '%</b><span>' + esc(t('accuracy')) + '</span></div><div><b>' + CL.streakNow() + '</b><span>' + esc(t('streakShort')) + '</span></div></div>' +
       '<div class="card row"><span class="row-i">' + ic('calendar') + '</span><span class="row-m"><b>' + esc(std12 ? t('boardExam') : t('annualExam')) + '</b><small>' + esc(std12 ? t('boardDate') : t('annualSub2')) + '</small></span></div>' +
       '<div class="sec-h">' + esc(t('subjects')) + '</div>' + CL.SUBJECTS.map((s) => {
         const st = p.subj[s.id] || { qs: 0, correct: 0 };
@@ -103,8 +103,7 @@
   CL.actions.today10 = function () {
     const set = CL.todaySet();
     if (!set) return CL.toast(CL.bankHas(CL.bankMedium()) ? '…' : t('guEmpty'));
-    const list = set.ids.map(CL.byId).filter(Boolean), done = Math.min(set.done || 0, list.length);
-    CL.startQuiz(done < list.length ? list.slice(done) : list, 'today', t('today10'));
+    CL.startQuiz(CL.todayLeft(), 'today', t('today10'));
   };
   CL.actions.mistakes = function () {
     const ids = (CL.state.progress.mistakes || []).slice(-20);
@@ -137,10 +136,10 @@
       '<div class="sec-h">' + esc(t('overallPerf')) + '</div><div class="card"><div class="streak-k" style="justify-content:center">' + esc(t('overallAcc')) + '</div>' +
         '<div class="big-pct num">' + pct(p.correct, p.qs) + '%</div><div class="muted center">' + fmt(p.sessions) + ' ' + esc(t('sessions')) + '</div>' +
         '<div class="stat-row" style="--n:4;margin-top:8px"><div><b>' + fmt(p.qs) + '</b><span>' + esc(t('attempted')) + '</span></div><div><b class="ok">' + fmt(p.correct) + '</b><span>' + esc(t('correct')) + '</span></div>' +
-        '<div><b class="no">' + fmt(p.qs - p.correct) + '</b><span>' + esc(t('wrong')) + '</span></div><div><b>' + p.streak + '</b><span>' + esc(t('streakShort')) + '</span></div></div></div>' +
+        '<div><b class="no">' + fmt(p.qs - p.correct) + '</b><span>' + esc(t('wrong')) + '</span></div><div><b>' + CL.streakNow() + '</b><span>' + esc(t('streakShort')) + '</span></div></div></div>' +
       '<div class="sec-h">' + esc(t('subjMastery')) + '</div><div class="card">' + CL.SUBJECTS.map((s) => bar(CL.subjName(s.id), p.subj[s.id] || { qs: 0, correct: 0 })).join('') + '</div>' +
       '<div class="sec-h">' + esc(t('levelBreak')) + '</div><div class="card">' + CL.DIFF.map((d) => bar(t(d), p.diff[d] || { qs: 0, correct: 0 })).join('') + '</div>' +
-      '<div class="sec-h">' + esc(t('recent')) + '</div><div class="card">' + (rec.length ? rec.map((r) => '<div class="rec"><span>' + esc(r.label) + '<small> · ' + new Date(r.at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) + '</small></span><b class="num">' + r.right + '/' + r.n + '</b></div>').join('') : '<div class="muted">' + esc(t('nothingYet')) + '</div>') + '</div>';
+      '<div class="sec-h">' + esc(t('recent')) + '</div><div class="card">' + (rec.length ? rec.map((r) => '<div class="rec"><span>' + esc(r.label) + '<small> · ' + new Date(r.at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' }) + '</small></span><b class="num">' + r.right + '/' + r.n + '</b></div>').join('') : '<div class="muted">' + esc(t('nothingYet')) + '</div>') + '</div>';
   };
 
   /* ── PROFILE ── */
@@ -150,7 +149,7 @@
     const li = (icon, label, act, right, cls) => '<button class="row' + (cls ? ' ' + cls : '') + '" data-act="' + act + '">' + ic(icon) + '<span class="row-m"><b>' + esc(label) + '</b></span>' + (right || ic('chev', 'i chev')) + '</button>';
     $('tab-profile').innerHTML = '<div class="card prof"><div class="avatar">' + esc((prof.name || 'S').charAt(0).toUpperCase()) + '</div><div><b>' + esc(prof.name || '') + '</b><small>' + esc(u && u.email || '') + '</small>' +
         '<div class="hdr-sub">' + esc(t('std')) + ' ' + esc(prof.std) + ' · ' + esc(medName(prof.medium)) + '</div></div></div>' +
-      '<div class="card stat-row"><div><b>' + fmt(p.xp) + '</b><span>XP</span></div><div><b>' + p.streak + '</b><span>' + esc(t('streakShort')) + '</span></div><div><b>' + fmt(p.qs) + '</b><span>' + esc(t('attempted')) + '</span></div></div>' +
+      '<div class="card stat-row"><div><b>' + fmt(p.xp) + '</b><span>XP</span></div><div><b>' + CL.streakNow() + '</b><span>' + esc(t('streakShort')) + '</span></div><div><b>' + fmt(p.qs) + '</b><span>' + esc(t('attempted')) + '</span></div></div>' +
       '<div class="sec-h">' + esc(t('studySetup')) + '</div><div class="card"><div class="setup"><div><small>' + esc(t('board')) + '</small><b>GSEB</b></div><div><small>' + esc(t('std')) + '</small><b>' + esc(prof.std) + ' · ' + (CL.lang() === 'gu' ? 'કોમર્સ' : 'Commerce') + '</b></div>' +
         '<div><small>' + esc(t('medium_')) + '</small><b>' + esc(medName(prof.medium)) + '</b></div><div><small>' + esc(t('city').replace(/ \(.*\)/, '')) + '</small><b>' + esc(prof.city || '—') + '</b></div></div>' +
         '<button class="btn wide ghost" data-act="editSetup">' + esc(t('editSetup')) + '</button></div>' +

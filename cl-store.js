@@ -7,12 +7,37 @@ CL.LS = {
   del(k) { try { localStorage.removeItem(k); } catch (e) {} }
 };
 CL.today = function (t) { return new Date((t || Date.now()) + 5.5 * 3600e3).toISOString().slice(0, 10); };   // India date
+/* The date n days after (or before, n < 0) a 'YYYY-MM-DD' date. */
+CL.dayAdd = function (day, n) { const d = new Date(day + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 CL.emptyProgress = function () {
   return { xp: 0, streak: 0, bestStreak: 0, lastDay: '', qs: 0, correct: 0, sessions: 0, subj: {}, diff: {}, days: {}, dayXp: {}, mistakes: [], seen: [], recent: [], updatedAt: 0 };
 };
+/* Make a stored or synced progress object safe to use: right types, no negative or broken numbers. */
+CL.cleanProgress = function (raw) {
+  const p = CL.emptyProgress(), r = raw && typeof raw === 'object' ? raw : {};
+  const n = (v) => (Number.isFinite(+v) && +v > 0 ? Math.floor(+v) : 0);
+  for (const k of ['xp', 'streak', 'bestStreak', 'qs', 'correct', 'sessions', 'updatedAt']) p[k] = n(r[k]);
+  p.correct = Math.min(p.correct, p.qs);
+  p.lastDay = /^\d{4}-\d{2}-\d{2}$/.test(r.lastDay || '') ? r.lastDay : '';
+  for (const g of ['subj', 'diff']) for (const [k, v] of Object.entries(r[g] || {})) {
+    if (v && typeof v === 'object') { const qs = n(v.qs); p[g][k] = { qs, correct: Math.min(n(v.correct), qs) }; }
+  }
+  for (const g of ['days', 'dayXp']) for (const [d, v] of Object.entries(r[g] || {})) if (/^\d{4}-\d{2}-\d{2}$/.test(d) && n(v)) p[g][d] = n(v);
+  const ids = (a) => (Array.isArray(a) ? a : Object.values(a || {})).filter((x) => Number.isInteger(x) && x > 0);
+  p.mistakes = ids(r.mistakes); p.seen = ids(r.seen);
+  p.recent = (Array.isArray(r.recent) ? r.recent : Object.values(r.recent || {})).filter((x) => x && typeof x === 'object');
+  return p;
+};
+/* Everything on this phone that belongs to the signed-in student (cleared on sign-out or when another student signs in). */
+CL.USER_KEYS = ['cl_uid', 'cl_profile', 'cl_progress', 'cl_today10', 'cl_wrongday', 'cl_pattern', 'cl_notice_seen', 'cl_xpday', 'cl_dirty'];
+CL.resetUser = function () {
+  CL.USER_KEYS.forEach((k) => CL.LS.del(k));
+  CL.state.profile = null; CL.state.progress = CL.emptyProgress();
+  delete CL.state.pendingProfile; delete CL.state.uid;
+};
 CL.state = {
   profile: CL.LS.get('cl_profile', null),              // {name, std, medium, city}
-  progress: Object.assign(CL.emptyProgress(), CL.LS.get('cl_progress', {})),
+  progress: CL.cleanProgress(CL.LS.get('cl_progress', {})),
   ui: Object.assign({ lang: 'en', dark: true, theme: 'ledger' }, CL.LS.get('cl_ui', {}))
 };
 CL.save = function () {
