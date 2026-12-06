@@ -1,0 +1,82 @@
+/* CommerceLab app start-up: screens, tabs, buttons (one click handler for data-act), toast, theme, offline. */
+'use strict';
+CL.actions = CL.actions || {};
+(function () {
+  const $ = (id) => document.getElementById(id);
+  CL.esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  CL.showScreen = function (id) {
+    document.querySelectorAll('.screen').forEach((s) => s.classList.toggle('active', s.id === id));
+    $('main-app').hidden = id !== 'main-app';
+  };
+  CL.showOverlay = (id) => { $(id).hidden = false; document.body.classList.add('locked'); history.pushState({ overlay: id }, ''); };
+  CL.hideOverlay = (id) => { $(id).hidden = true; if (!document.querySelector('.overlay:not([hidden])')) document.body.classList.remove('locked'); };
+  // Phone Back button closes the open overlay instead of leaving the app.
+  window.addEventListener('popstate', () => {
+    const open = Array.from(document.querySelectorAll('.overlay:not([hidden])')).pop();
+    if (!open) return;
+    if (open.id === 'quiz-screen') CL.actions.quitQuiz(); else if (open.id === 'result-screen') CL.actions.closeResult(); else CL.hideOverlay(open.id);
+  });
+
+  let toastT;
+  CL.toast = function (msg, kind) {
+    const el = $('toast'); el.textContent = msg; el.className = 'toast show ' + (kind || '');
+    clearTimeout(toastT); toastT = setTimeout(() => { el.className = 'toast'; }, 2800);
+  };
+  CL.busy = (on) => document.body.classList.toggle('busy', !!on);
+
+  CL.applyTheme = function () {
+    document.body.classList.toggle('dark', !!CL.state.ui.dark);
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = CL.state.ui.dark ? '#0f1115' : '#ffffff';
+  };
+  /* Fixed screen text: elements with data-t="key" (text) and data-ph="key" (placeholder). */
+  CL.applyText = function () {
+    document.documentElement.lang = CL.lang() === 'gu' ? 'gu' : 'en';
+    document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = CL.t(el.getAttribute('data-t')); });
+    document.querySelectorAll('[data-ph]').forEach((el) => { el.placeholder = CL.t(el.getAttribute('data-ph')); });
+  };
+
+  const TABS = ['home', 'practice', 'syllabus', 'notes', 'progress', 'profile'];
+  CL.tab = CL.LS.get('cl_tab', 'home');
+  CL.actions.tab = function (el) { CL.tab = el.getAttribute('data-arg'); CL.LS.set('cl_tab', CL.tab); CL.render(); window.scrollTo(0, 0); };
+  CL.render = function () {
+    if (!CL.state.profile) return;
+    if (!TABS.includes(CL.tab)) CL.tab = 'home';
+    TABS.forEach((k) => { $('tab-' + k).hidden = k !== CL.tab; $('nav-' + k).classList.toggle('active', k === CL.tab); });
+    const prof = CL.state.profile;
+    $('hdr-name').textContent = CL.t('hi') + ', ' + (prof.name || '').split(' ')[0] + ' 👋';
+    $('hdr-sub').textContent = CL.t('std') + ' ' + prof.std + ' · ' + (prof.medium === 'gu' ? CL.t('gujarati') : CL.t('english'));
+    ({ home: CL.renderHome, practice: CL.renderPractice, syllabus: CL.renderSyllabus, notes: CL.renderNotes, progress: CL.renderProgress, profile: CL.renderProfile })[CL.tab]();
+  };
+  CL.enterApp = async function () {
+    if (!$('main-app').hidden) { CL.render(); return; }
+    CL.showScreen('main-app');
+    CL.render();
+    await CL.ensureBank();
+    CL.render();
+  };
+
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest('[data-act]');
+    if (!el || el.disabled) return;
+    const fn = CL.actions[el.getAttribute('data-act')];
+    if (fn) { e.preventDefault(); fn(el, e); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter') return;
+    const f = e.target.closest('[data-enter]'); if (f) { e.preventDefault(); CL.actions[f.getAttribute('data-enter')](); }
+  });
+  const net = () => document.body.classList.toggle('offline', !navigator.onLine);
+  window.addEventListener('online', net); window.addEventListener('offline', () => { net(); CL.toast(CL.t('offline')); });
+
+  function boot() {
+    CL.importV35Local();
+    if (!CL.LS.get('cl_ui', null) && CL.state.pendingProfile) CL.state.ui.lang = CL.state.pendingProfile.medium;
+    CL.applyTheme(); CL.applyText(); net();
+    if (window.firebase) CL.startAuth();
+    else if (CL.state.profile) CL.enterApp();
+    else CL.toast('Could not load sign-in. Check your internet.', 'error');
+    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/sw.js').catch(() => {});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();
