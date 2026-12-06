@@ -5,7 +5,7 @@
 const path = require('path'), fs = require('fs'), http = require('http');
 const express = require(path.join(__dirname, '..', 'backend', 'node_modules', 'express'));
 const { createApp } = require('../backend/app');
-const ROOT = path.join(__dirname, '..');
+const ROOT = process.env.CL_ROOT ? path.resolve(process.env.CL_ROOT) : path.join(__dirname, '..');   // CL_ROOT=dist serves the built site
 const mock = process.argv.includes('--mock');
 const port = Number(process.env.PORT) || 8080;
 

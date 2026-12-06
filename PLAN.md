@@ -48,3 +48,14 @@ Counted only from the real GSEB past papers you send. Nothing is guessed.
 ## Open
 - Gujarati-medium questions: you will provide them (separate bank, not translations).
 - Duplicates: **removed** (178; list in `data/v35/duplicates-removed.json`).
+
+## Updates since the plan was written
+
+- **Logo:** made from the uploaded image: calculator with a full keypad, `0` on the screen, ₹ coin (`img/logo-master.png`).
+- **Pages:** each tab follows the agreed page structure, with only what CommerceLab needs.
+- **Themes:** four options built in (`data-theme` = graphite / ledger / display / brass, each with light and dark).
+  The final choice is waiting on the owner.
+- **Deploy:**
+  - `netlify.toml`, `tools/build_site.js` → `dist/`, offline cache (`sw.js`), `manifest.json`, `offline.html`.
+  - `DEPLOY.md` covers a local run, a test copy on another Netlify + Firebase account (no code changes:
+    `CL_FIREBASE_CONFIG` at build time, service account in the environment), and the real `commercelab-2269` site.

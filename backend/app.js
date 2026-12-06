@@ -28,7 +28,10 @@ function createApp(deps) {
   const origins = String(env.ALLOWED_ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean);
   app.use(cors({ origin: (o, cb) => cb(null, !o || origins.includes(o)), methods: ['GET', 'POST'], allowedHeaders: ['Content-Type', 'Authorization'] }));
   app.use(express.json({ limit: '16kb' }));
-  app.use(rateLimit({ windowMs: 60e3, limit: 120, standardHeaders: true, legacyHeaders: false }));
+  // Netlify gives the caller's address in x-nf-client-connection-ip; elsewhere req.ip (trust proxy) is used.
+  const clientIp = (req) => String(req.headers['x-nf-client-connection-ip'] || req.ip || req.socket?.remoteAddress || 'unknown');
+  app.use(rateLimit({ windowMs: 60e3, limit: 120, standardHeaders: true, legacyHeaders: false,
+    keyGenerator: (req) => rateLimit.ipKeyGenerator ? rateLimit.ipKeyGenerator(clientIp(req)) : clientIp(req), validate: { ip: false } }));
 
   const wrap = (fn) => (req, res, next) => Promise.resolve(fn(req, res)).then((r) => res.json(r)).catch(next);
 
