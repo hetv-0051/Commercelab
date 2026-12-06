@@ -23,6 +23,7 @@
           "subj": { "$s": { ".validate": "$s.matches(/^(ac|bs|ec|st)$/) && newData.child('qs').isNumber() && newData.child('correct').isNumber()" } },
           "diff": { "$d": { ".validate": "$d.matches(/^(easy|medium|hard|extreme)$/) && newData.child('qs').isNumber() && newData.child('correct').isNumber()" } },
           "days": { "$d": { ".validate": "$d.matches(/^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$/) && newData.isNumber() && newData.val() >= 0 && newData.val() <= 5000" } },
+          "dayXp": { "$d": { ".validate": "$d.matches(/^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$/) && newData.isNumber() && newData.val() >= 0 && newData.val() <= 100000" } },
           "mistakes": { "$i": { ".validate": "newData.isNumber()" } },
           "recent": { "$i": { ".validate": "newData.hasChildren(['at', 'n', 'right']) && newData.child('n').isNumber() && newData.child('right').isNumber()" } },
           "updatedAt": { ".validate": "newData.isNumber() && newData.val() <= now" },

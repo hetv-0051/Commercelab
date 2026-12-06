@@ -1,7 +1,9 @@
 /* XP, levels, streak and daily goal. All on the phone, synced by cl-sync.js. */
 'use strict';
 (function () {
+  const GOAL_XP = 100;                                     // daily XP goal
   const need = (lvl) => 50 * lvl * (lvl - 1);              // total XP for a level: L2 100, L3 300, L4 600 …
+  CL.DAILY_XP = GOAL_XP;
   CL.levelOf = function (xp) { let l = 1; while (need(l + 1) <= xp) l++; return { level: l, from: need(l), to: need(l + 1) }; };
   const yesterday = () => CL.today(Date.now() - 864e5);
 
@@ -15,9 +17,15 @@
     const d = p.diff[q.d] || (p.diff[q.d] = { qs: 0, correct: 0 }); d.qs++; if (ok) d.correct++;
     p.seen = (p.seen || []).filter((id) => id !== q.id).concat(q.id).slice(-1500);
     p.mistakes = (p.mistakes || []).filter((id) => id !== q.id);
-    if (!ok) p.mistakes.push(q.id);
+    if (!ok) {
+      p.mistakes.push(q.id);
+      const w = CL.LS.get('cl_wrongday', {}), k = day + '|' + q.s;   // today's wrong answers per subject (phone only)
+      for (const key of Object.keys(w)) if (key.slice(0, 10) !== day) delete w[key];
+      w[k] = (w[k] || 0) + 1; CL.LS.set('cl_wrongday', w);
+    }
     const xp = ok ? (CL.XP[q.d] || 5) : 0;
     p.xp += xp;
+    p.dayXp = p.dayXp || {}; p.dayXp[day] = (p.dayXp[day] || 0) + xp;
     CL.save();
     return xp;
   };

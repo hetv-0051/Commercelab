@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://apis.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' https://*.googleapis.com https://commercelab-2269-default-rtdb.firebaseio.com wss://*.firebaseio.com; frame-src https://commercelab-2269.firebaseapp.com https://accounts.google.com; object-src 'none'; base-uri 'self'; form-action 'self'"/>
 <title>CommerceLab — GSEB Std 11 &amp; 12 Commerce</title>
 <meta name="description" content="CommerceLab: GSEB Std 11 and 12 Commerce practice for Section A and Section B — Accountancy, OCM (BS), Economics, Statistics. English and Gujarati medium."/>
-<meta name="theme-color" content="#ffffff"/>
+<meta name="theme-color" content="#0c0c0d"/>
 <meta name="application-name" content="CommerceLab"/>
 <meta name="apple-mobile-web-app-title" content="CommerceLab"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
@@ -18,15 +18,16 @@
 <link rel="icon" type="image/png" href="/icons/favicon-32.png"/>
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"/>
 <link rel="manifest" href="/manifest.json"/>
+<link rel="stylesheet" href="/vendor/fonts/fonts.css"/>
 <link rel="stylesheet" href="/styles.css"/>
 <script src="/vendor/firebase/firebase-app-compat.js"></script>
 <script src="/vendor/firebase/firebase-auth-compat.js"></script>
 </head>
-<body>
+<body class="dark" data-theme="graphite">
 
 <!-- SPLASH -->
 <div id="splash" class="screen active">
-  <img src="/img/logo.png" width="88" height="88" alt=""/>
+  <img src="/img/logo.png" width="96" height="96" alt="" class="splash-logo"/>
   <div class="wordmark">Commerce<span>Lab</span></div>
   <div class="splash-sub" data-t="tagline">GSEB Std 11 &amp; 12 Commerce</div>
   <div class="loader"><i></i></div>
@@ -35,7 +36,7 @@
 <!-- SIGN-IN -->
 <div id="auth-screen" class="screen">
   <div class="auth-wrap">
-    <img src="/img/logo.png" width="72" height="72" alt=""/>
+    <img src="/img/logo.png" width="76" height="76" alt="" class="auth-logo"/>
     <div class="wordmark">Commerce<span>Lab</span></div>
     <div class="auth-sub" data-t="welcome">Practise smart. Score more in Section A &amp; B.</div>
 
@@ -50,7 +51,7 @@
       <button class="btn wide" data-act="signIn" data-t="signIn">Sign in</button>
       <button class="link" data-act="authPage" data-arg="forgot" data-t="forgot">Forgot password?</button>
       <button class="link" data-act="authPage" data-arg="signup" data-t="newHere">New here? Create account</button>
-      <button class="link" data-act="authPage" data-arg="welcome">← Google</button>
+      <button class="link muted-link" data-act="authPage" data-arg="welcome" data-t="back">Back</button>
     </div>
 
     <div data-auth-page="signup" hidden data-enter="signUp">
@@ -63,7 +64,7 @@
 
     <div data-auth-page="forgot" hidden data-enter="forgot">
       <input id="fp-email" type="email" autocomplete="email" data-ph="email" placeholder="Email"/>
-      <button class="btn wide" data-act="forgot" data-t="forgot">Forgot password?</button>
+      <button class="btn wide" data-act="forgot" data-t="sendLink">Send reset link</button>
       <button class="link" data-act="authPage" data-arg="signin" data-t="signIn">Sign in</button>
     </div>
   </div>
@@ -73,6 +74,7 @@
 <div id="onboarding" class="screen">
   <div class="auth-wrap left">
     <div class="page-h" data-t="setupTitle">Set up your study</div>
+    <div class="page-sub" data-t="setupSub">GSEB Commerce · takes 20 seconds</div>
     <div class="lbl" data-t="pickStd">Which Std are you in?</div>
     <div class="choice2">
       <button class="choice" data-act="obStd" data-arg="11"><b>11</b><small data-t="std">Std</small></button>
@@ -94,8 +96,11 @@
 <!-- MAIN APP -->
 <div id="main-app" hidden>
   <header class="app-header">
-    <div><div class="hdr-name" id="hdr-name">Hi 👋</div><div class="hdr-sub" id="hdr-sub"></div></div>
-    <div class="hdr-actions"><span class="net-dot" title="Online"></span><button class="icon-btn" data-act="toggleDark" aria-label="Dark mode">◐</button></div>
+    <div class="hdr-l"><div class="hdr-name" id="hdr-name">Hi</div><div class="hdr-sub" id="hdr-sub"></div></div>
+    <div class="hdr-actions">
+      <span class="net-dot" title="Online"></span>
+      <button class="icon-btn" data-act="toggleDark" aria-label="Dark mode"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#moon"/></svg></button>
+    </div>
   </header>
   <main class="tabs">
     <section id="tab-home"></section>
@@ -106,37 +111,45 @@
     <section id="tab-profile" hidden></section>
   </main>
   <nav class="bottom-nav">
-    <button id="nav-home" data-act="tab" data-arg="home"><span class="ni">🏠</span><span data-t="home">Home</span></button>
-    <button id="nav-practice" data-act="tab" data-arg="practice"><span class="ni">✏️</span><span data-t="practice">Practice</span></button>
-    <button id="nav-syllabus" data-act="tab" data-arg="syllabus"><span class="ni">📚</span><span data-t="syllabus">Syllabus</span></button>
-    <button id="nav-notes" data-act="tab" data-arg="notes"><span class="ni">📝</span><span data-t="notes">Notes</span></button>
-    <button id="nav-progress" data-act="tab" data-arg="progress"><span class="ni">📊</span><span data-t="progress">Progress</span></button>
-    <button id="nav-profile" data-act="tab" data-arg="profile"><span class="ni">👤</span><span data-t="profile">Profile</span></button>
+    <button id="nav-home" data-act="tab" data-arg="home"><span class="ni"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#home"/></svg></span><span data-t="home">Home</span></button>
+    <button id="nav-practice" data-act="tab" data-arg="practice"><span class="ni"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#practice"/></svg></span><span data-t="practice">Practice</span></button>
+    <button id="nav-syllabus" data-act="tab" data-arg="syllabus"><span class="ni"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#syllabus"/></svg></span><span data-t="syllabus">Syllabus</span></button>
+    <button id="nav-notes" data-act="tab" data-arg="notes"><span class="ni"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#notes"/></svg></span><span data-t="notes">Notes</span></button>
+    <button id="nav-progress" data-act="tab" data-arg="progress"><span class="ni"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#progress"/></svg></span><span data-t="progress">Progress</span></button>
+    <button id="nav-profile" data-act="tab" data-arg="profile"><span class="ni"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#user"/></svg></span><span data-t="profile">Profile</span></button>
   </nav>
 </div>
 
-<!-- QUIZ -->
+<!-- QUESTION SCREEN -->
 <div id="quiz-screen" class="overlay full" hidden>
   <div class="qz-top">
-    <button class="icon-btn" data-act="quitQuiz" aria-label="Quit">✕</button>
+    <button class="icon-btn" data-act="quitQuiz" aria-label="Close"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#close"/></svg></button>
     <div class="qz-head"><b id="qz-label"></b><small id="qz-count"></small></div>
+    <div class="qz-timer" id="qz-timer">0s</div>
   </div>
   <div class="qz-prog"><i id="qz-bar"></i></div>
   <div class="qz-body">
     <div id="qz-meta" class="qz-meta"></div>
-    <div id="qz-q" class="qz-q"></div>
+    <div class="card qz-card"><div id="qz-q" class="qz-q"></div></div>
     <div id="qz-opts" class="qz-opts"></div>
+    <div id="qz-fb" class="qz-fb" hidden></div>
     <div id="qz-exp" class="qz-exp" hidden></div>
-    <button id="qz-next" class="btn wide" data-act="next" hidden>Next →</button>
+    <div class="qz-nav"><button id="qz-prev" class="btn ghost" data-act="prevQ" hidden data-t="prev">Previous</button><button id="qz-next" class="btn" data-act="next" hidden>Next</button></div>
   </div>
 </div>
 
 <!-- RESULT -->
 <div id="result-screen" class="overlay full" hidden>
   <div class="rs-top">
-    <div class="rs-emoji" id="rs-msg">🎉</div>
-    <div class="page-h" data-t="result">Result</div>
-    <div class="stats3"><div><b id="rs-score"></b><span data-t="score">Score</span></div><div><b id="rs-pct"></b><span data-t="accuracy">Accuracy</span></div><div><b id="rs-xp"></b><span data-t="xpEarned">XP earned</span></div></div>
+    <div class="rs-ring" id="rs-ring"><span id="rs-pct"></span></div>
+    <div class="page-h center" id="rs-title" data-t="result">Result</div>
+    <div class="muted center" id="rs-label"></div>
+    <div class="stat-row card">
+      <div><b id="rs-score"></b><span data-t="correct">Correct</span></div>
+      <div><b id="rs-wrong"></b><span data-t="wrong">Wrong</span></div>
+      <div><b id="rs-skip"></b><span data-t="skipped">Skipped</span></div>
+      <div><b id="rs-xp"></b><span>XP</span></div>
+    </div>
     <button class="btn wide ghost" data-act="toggleReview" data-t="review">Review answers</button>
     <div id="rs-review" hidden></div>
     <div class="row2"><button class="btn ghost" data-act="again" data-t="again">Practise again</button><button class="btn" data-act="closeResult" data-t="done">Done</button></div>

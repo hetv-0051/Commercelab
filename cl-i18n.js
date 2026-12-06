@@ -3,6 +3,22 @@
 'use strict';
 CL.TEXT = {
   en: {
+    back: 'Back', sendLink: 'Send reset link', setupSub: 'GSEB Commerce · takes 20 seconds', prev: 'Previous', skipped: 'Skipped', submit: 'Submit test',
+    today10Start: "Start today's 10", today10Cont: "Continue today's 10", today10Done: "Today's 10 done", today10Note: 'All four subjects · Section A · new questions first',
+    yourBoard: 'GSEB Std {std} Commerce', yourBoardSub: '{medium} medium · your question bank', practiceQs: 'practice questions', fromPapers: 'from past papers',
+    xpToLevel: '{n} XP to level {l}', today: 'today', dailyGoalXp: 'Daily goal', xpNote: 'XP for every correct answer · works offline',
+    dailyStreak: 'Daily streak', days: 'days', bestDays: 'Best: {n} days', goalQs: '{a}/{b} questions', streakShort: 'Streak',
+    practiceSub: 'Section A · objective questions', takeTest: 'Take a test', takeTestSub: 'Timed, no answers until you submit',
+    chapters: 'Chapters', chaptersSoon: 'Chapter-wise practice opens when the GSEB syllabus is added.', byLevelH: 'By level',
+    practise: 'Practise', test: 'Test', sectional: 'Subject test', sectionalSub: '{n} questions · {m} minutes · one subject', mixed: 'Mixed test', mixedSub: '{n} questions · {m} minutes · all subjects',
+    testLabel: 'Test', timeUp: 'Time is up', viewSolution: 'View solution', hideSolution: 'Hide solution',
+    patternH: 'Pattern detected', patternB: 'You got {n} wrong in {s} today. A 10-question drill on these can fix it.', drill: 'Start drill (10 Qs)', later: 'Later',
+    syllabusH: 'Syllabus — GSEB Std {std} · 2026–27', chWeight: 'Chapter-wise weightage after the syllabus is added',
+    notesH: 'Section B notes & quick revision', notesSubj: 'Section B questions with model answers · being written',
+    growth: 'Growth', growthSub: 'Your GSEB Commerce progress', overallPerf: 'Overall performance', overallAcc: 'Overall accuracy',
+    subjMastery: 'Subject mastery', levelBreak: 'Level breakdown', sessions: 'sessions',
+    studySetup: 'My study setup', board: 'Board', more: 'More', account: 'Account', edit: 'Edit', annualSub2: 'School timetable',
+    noMistakes: 'No mistakes yet. Wrong answers collect here.', soonShort: 'Soon',
     tagline: 'GSEB Std 11 & 12 Commerce', home: 'Home', practice: 'Practice', syllabus: 'Syllabus', notes: 'Notes', progress: 'Progress', profile: 'Profile',
     hi: 'Hi', today10: "Today's 10", today10Sub: '10 questions picked for you today', start: 'Start', resume: 'Continue',
     streak: 'Day streak', best: 'Best', goal: "Today's goal", attempted: 'Attempted', accuracy: 'Accuracy', xp: 'XP', level: 'Level',
@@ -28,6 +44,22 @@ CL.TEXT = {
     verifyEmail: 'Check your email to verify your account.', moved: 'Your old CommerceLab progress has been brought over.'
   },
   gu: {
+    back: 'પાછા', sendLink: 'રીસેટ લિંક મોકલો', setupSub: 'GSEB કોમર્સ · 20 સેકન્ડ લાગશે', prev: 'પાછળ', skipped: 'છોડેલા', submit: 'ટેસ્ટ સબમિટ કરો',
+    today10Start: 'આજના 10 શરૂ કરો', today10Cont: 'આજના 10 ચાલુ રાખો', today10Done: 'આજના 10 પૂર્ણ', today10Note: 'ચારેય વિષય · વિભાગ A · નવા પ્રશ્નો પહેલા',
+    yourBoard: 'GSEB ધોરણ {std} કોમર્સ', yourBoardSub: '{medium} માધ્યમ · તમારી પ્રશ્ન બેંક', practiceQs: 'પ્રેક્ટિસ પ્રશ્નો', fromPapers: 'જૂના પેપરમાંથી',
+    xpToLevel: 'લેવલ {l} માટે {n} XP', today: 'આજે', dailyGoalXp: 'રોજનું લક્ષ્ય', xpNote: 'દરેક સાચા જવાબ માટે XP · ઑફલાઇન પણ ચાલે',
+    dailyStreak: 'રોજની સ્ટ્રીક', days: 'દિવસ', bestDays: 'શ્રેષ્ઠ: {n} દિવસ', goalQs: '{a}/{b} પ્રશ્નો', streakShort: 'સ્ટ્રીક',
+    practiceSub: 'વિભાગ A · હેતુલક્ષી પ્રશ્નો', takeTest: 'ટેસ્ટ આપો', takeTestSub: 'સમય મર્યાદા, સબમિટ પછી જ જવાબ',
+    chapters: 'પ્રકરણો', chaptersSoon: 'GSEB અભ્યાસક્રમ ઉમેરાયા પછી પ્રકરણ પ્રમાણે પ્રેક્ટિસ ખુલશે.', byLevelH: 'લેવલ પ્રમાણે',
+    practise: 'પ્રેક્ટિસ', test: 'ટેસ્ટ', sectional: 'વિષય ટેસ્ટ', sectionalSub: '{n} પ્રશ્નો · {m} મિનિટ · એક વિષય', mixed: 'મિશ્ર ટેસ્ટ', mixedSub: '{n} પ્રશ્નો · {m} મિનિટ · બધા વિષય',
+    testLabel: 'ટેસ્ટ', timeUp: 'સમય પૂરો', viewSolution: 'ઉકેલ જુઓ', hideSolution: 'ઉકેલ છુપાવો',
+    patternH: 'ભૂલની પેટર્ન', patternB: 'આજે {s} માં {n} ખોટા પડ્યા. આ પર 10 પ્રશ્નોની ડ્રિલ મદદ કરશે.', drill: 'ડ્રિલ શરૂ કરો (10)', later: 'પછી',
+    syllabusH: 'અભ્યાસક્રમ — GSEB ધોરણ {std} · 2026–27', chWeight: 'અભ્યાસક્રમ ઉમેરાયા પછી પ્રકરણ પ્રમાણે ગુણભાર',
+    notesH: 'વિભાગ B નોંધ અને ઝડપી પુનરાવર્તન', notesSubj: 'વિભાગ B ના પ્રશ્નો અને નમૂનારૂપ જવાબ · લખાઈ રહ્યા છે',
+    growth: 'પ્રગતિ', growthSub: 'તમારી GSEB કોમર્સ પ્રગતિ', overallPerf: 'કુલ દેખાવ', overallAcc: 'કુલ ચોકસાઈ',
+    subjMastery: 'વિષય પ્રમાણે', levelBreak: 'લેવલ પ્રમાણે', sessions: 'સત્રો',
+    studySetup: 'મારો અભ્યાસ', board: 'બોર્ડ', more: 'વધુ', account: 'એકાઉન્ટ', edit: 'બદલો', annualSub2: 'શાળાના સમયપત્રક મુજબ',
+    noMistakes: 'હજી કોઈ ભૂલ નથી. ખોટા જવાબ અહીં ભેગા થશે.', soonShort: 'ટૂંક સમયમાં',
     tagline: 'GSEB ધોરણ 11 અને 12 કોમર્સ', home: 'હોમ', practice: 'પ્રેક્ટિસ', syllabus: 'અભ્યાસક્રમ', notes: 'નોંધ', progress: 'પ્રગતિ', profile: 'પ્રોફાઇલ',
     hi: 'નમસ્તે', today10: 'આજના 10', today10Sub: 'આજે તમારા માટે પસંદ કરેલા 10 પ્રશ્નો', start: 'શરૂ કરો', resume: 'ચાલુ રાખો',
     streak: 'દિવસની સ્ટ્રીક', best: 'શ્રેષ્ઠ', goal: 'આજનું લક્ષ્ય', attempted: 'પ્રયત્ન કરેલા', accuracy: 'ચોકસાઈ', xp: 'XP', level: 'લેવલ',
@@ -54,5 +86,10 @@ CL.TEXT = {
   }
 };
 CL.lang = function () { return (CL.state && CL.state.ui && CL.state.ui.lang) || 'en'; };
-CL.t = function (k) { const L = CL.TEXT[CL.lang()] || CL.TEXT.en; return L[k] != null ? L[k] : (CL.TEXT.en[k] != null ? CL.TEXT.en[k] : k); };
+CL.t = function (k, vars) {
+  const L = CL.TEXT[CL.lang()] || CL.TEXT.en;
+  let s = L[k] != null ? L[k] : (CL.TEXT.en[k] != null ? CL.TEXT.en[k] : k);
+  if (vars) for (const v of Object.keys(vars)) s = s.split('{' + v + '}').join(vars[v]);
+  return s;
+};
 CL.subjName = function (id) { const s = CL.SUBJECTS.find((x) => x.id === id); return s ? s[CL.lang()] || s.en : id; };

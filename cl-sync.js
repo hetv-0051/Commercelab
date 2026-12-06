@@ -18,7 +18,7 @@
         p[group][k] = { qs: Math.max(n(a.qs), n(r[k].qs)), correct: Math.max(n(a.correct), n(r[k].correct)) };
       }
     }
-    const days = remote.days || {}; for (const d of Object.keys(days)) p.days[d] = Math.max(n(p.days[d]), n(days[d]));
+    for (const g of ['days', 'dayXp']) { const r = remote[g] || {}; p[g] = p[g] || {}; for (const d of Object.keys(r)) p[g][d] = Math.max(n(p[g][d]), n(r[d])); }
     p.mistakes = Array.from(new Set([].concat(p.mistakes || [], remote.mistakes || []))).slice(-300);
     p.recent = (p.recent && p.recent.length >= (remote.recent || []).length) ? p.recent : (remote.recent || []);
   };
@@ -35,9 +35,10 @@
       const tok = await u.getIdToken();
       const p = CL.state.progress;
       // Keep the stored copy small: last 30 days, 300 mistakes, 300 seen ids, 20 recent sessions.
-      const days = {}; Object.keys(p.days).sort().slice(-30).forEach((d) => { days[d] = p.days[d]; });
+      const last30 = (o) => { const r = {}; Object.keys(o || {}).sort().slice(-30).forEach((d) => { r[d] = o[d]; }); return r; };
+      const days = last30(p.days), dayXp = last30(p.dayXp);
       const body = { xp: n(p.xp), streak: n(p.streak), bestStreak: n(p.bestStreak), lastDay: p.lastDay || '', qs: n(p.qs), correct: n(p.correct),
-        sessions: n(p.sessions), subj: p.subj, diff: p.diff, days, mistakes: (p.mistakes || []).slice(-300), recent: (p.recent || []).slice(-20),
+        sessions: n(p.sessions), subj: p.subj, diff: p.diff, days, dayXp, mistakes: (p.mistakes || []).slice(-300), recent: (p.recent || []).slice(-20),
         updatedAt: { '.sv': 'timestamp' } };
       await fetch(url('accounts/' + u.uid + '/progress', tok), { method: 'PUT', body: JSON.stringify(body) });
       const prof = CL.state.profile;

@@ -25,9 +25,13 @@ CL.actions = CL.actions || {};
   };
   CL.busy = (on) => document.body.classList.toggle('busy', !!on);
 
+  CL.THEMES = ['graphite', 'ledger', 'display', 'brass'];
   CL.applyTheme = function () {
-    document.body.classList.toggle('dark', !!CL.state.ui.dark);
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = CL.state.ui.dark ? '#0f1115' : '#ffffff';
+    const ui = CL.state.ui, b = document.body;
+    b.setAttribute('data-theme', CL.THEMES.includes(ui.theme) ? ui.theme : 'graphite');
+    b.classList.toggle('dark', !!ui.dark);
+    const btn = document.querySelector('.app-header [data-act="toggleDark"] use'); if (btn) btn.setAttribute('href', '/img/icons.svg#' + (ui.dark ? 'sun' : 'moon'));
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(b).getPropertyValue('--bg').trim() || '#0c0c0d';
   };
   /* Fixed screen text: elements with data-t="key" (text) and data-ph="key" (placeholder). */
   CL.applyText = function () {
@@ -45,7 +49,7 @@ CL.actions = CL.actions || {};
     TABS.forEach((k) => { $('tab-' + k).hidden = k !== CL.tab; $('nav-' + k).classList.toggle('active', k === CL.tab); });
     const prof = CL.state.profile;
     $('hdr-name').textContent = CL.t('hi') + ', ' + (prof.name || '').split(' ')[0] + ' 👋';
-    $('hdr-sub').textContent = CL.t('std') + ' ' + prof.std + ' · ' + (prof.medium === 'gu' ? CL.t('gujarati') : CL.t('english'));
+    $('hdr-sub').textContent = 'GSEB · ' + CL.t('std') + ' ' + prof.std + ' · ' + (prof.medium === 'gu' ? CL.t('gujarati') : CL.t('english'));
     ({ home: CL.renderHome, practice: CL.renderPractice, syllabus: CL.renderSyllabus, notes: CL.renderNotes, progress: CL.renderProgress, profile: CL.renderProfile })[CL.tab]();
   };
   CL.enterApp = async function () {

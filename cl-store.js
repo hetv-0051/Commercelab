@@ -8,12 +8,12 @@ CL.LS = {
 };
 CL.today = function (t) { return new Date((t || Date.now()) + 5.5 * 3600e3).toISOString().slice(0, 10); };   // India date
 CL.emptyProgress = function () {
-  return { xp: 0, streak: 0, bestStreak: 0, lastDay: '', qs: 0, correct: 0, sessions: 0, subj: {}, diff: {}, days: {}, mistakes: [], seen: [], recent: [], updatedAt: 0 };
+  return { xp: 0, streak: 0, bestStreak: 0, lastDay: '', qs: 0, correct: 0, sessions: 0, subj: {}, diff: {}, days: {}, dayXp: {}, mistakes: [], seen: [], recent: [], updatedAt: 0 };
 };
 CL.state = {
   profile: CL.LS.get('cl_profile', null),              // {name, std, medium, city}
   progress: Object.assign(CL.emptyProgress(), CL.LS.get('cl_progress', {})),
-  ui: Object.assign({ lang: 'en', dark: false }, CL.LS.get('cl_ui', {}))
+  ui: Object.assign({ lang: 'en', dark: true, theme: 'graphite' }, CL.LS.get('cl_ui', {}))
 };
 CL.save = function () {
   CL.LS.set('cl_profile', CL.state.profile);
