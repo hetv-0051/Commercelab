@@ -30,14 +30,17 @@
   --rule:repeating-linear-gradient(transparent 0 27px,rgba(30,58,95,.07) 27px 28px);
 }
 [data-theme="ledger"].dark{
-  --bg:#10141B;--bg2:#171C25;--card:#161B24;--card2:#1C2230;--border:#262D3B;--border2:#353E50;
-  --text:#ECE7DA;--text2:#B9B3A3;--text3:#827D70;
-  --accent:#9DB7DC;--accentBg:#1C2638;--onAccent:#0E1420;--accentText:#9DB7DC;
-  --hero1:#1F3352;--hero2:#141F33;--heroText:#F4EFE3;--heroSub:#A9B6CB;--heroLine:rgba(255,255,255,.07);
-  --success:#6CC28E;--successBg:#13261B;--danger:#EE7B70;--dangerBg:#2C1715;--warn:#E3B45E;--warnBg:#2A2112;--info:#9DB7DC;--infoBg:#1C2638;
-  --navBg:rgba(16,20,27,.94);--hdrBg:rgba(16,20,27,.92);--shadow:0 1px 2px rgba(0,0,0,.4);
-  --rule:repeating-linear-gradient(transparent 0 27px,rgba(157,183,220,.05) 27px 28px);
+  /* Night ledger: dark ink page, lifted navy cards, clear borders, so every layer stays visible. */
+  --bg:#0A0E15;--bg2:#26324A;--card:#151D2B;--card2:#1D2738;--border:#2B374D;--border2:#435270;
+  --text:#F2EDE1;--text2:#C6C0B1;--text3:#9C978A;
+  --accent:#A9C3E8;--accentBg:#26354F;--onAccent:#0B1220;--accentText:#B4CCEE;
+  --hero1:#2D5288;--hero2:#1A3460;--heroText:#FBF8F0;--heroSub:#C5D3E8;--heroLine:rgba(180,204,238,.32);
+  --success:#72C995;--successBg:#14291D;--danger:#F08378;--dangerBg:#2F1816;--warn:#E8BA64;--warnBg:#2C2313;--info:#B4CCEE;--infoBg:#26354F;
+  --navBg:rgba(19,26,39,.97);--hdrBg:rgba(10,14,21,.94);--shadow:0 1px 2px rgba(0,0,0,.55),0 6px 18px rgba(0,0,0,.35);
+  --rule:repeating-linear-gradient(transparent 0 27px,rgba(180,204,238,.07) 27px 28px);
 }
+[data-theme="ledger"].dark .card,[data-theme="ledger"].dark .hero{box-shadow:var(--shadow)}
+[data-theme="ledger"].dark .bottom-nav{border-top-color:var(--border2)}
 /* ── Theme: Display (calculator screen: grey-green LCD, dark keys) ── */
 [data-theme="display"]{
   --bg:#E6E9E1;--bg2:#DADED3;--card:#F7F8F3;--card2:#EEF1E8;--border:#D5DACB;--border2:#BDC4B1;

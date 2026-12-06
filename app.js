@@ -25,13 +25,13 @@ CL.actions = CL.actions || {};
   };
   CL.busy = (on) => document.body.classList.toggle('busy', !!on);
 
-  CL.THEMES = ['graphite', 'ledger', 'display', 'brass'];
+  CL.THEMES = ['ledger', 'graphite', 'display', 'brass'];
   CL.applyTheme = function () {
     const ui = CL.state.ui, b = document.body;
-    b.setAttribute('data-theme', CL.THEMES.includes(ui.theme) ? ui.theme : 'graphite');
+    b.setAttribute('data-theme', CL.THEMES.includes(ui.theme) ? ui.theme : 'ledger');
     b.classList.toggle('dark', !!ui.dark);
     const btn = document.querySelector('.app-header [data-act="toggleDark"] use'); if (btn) btn.setAttribute('href', '/img/icons.svg#' + (ui.dark ? 'sun' : 'moon'));
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(b).getPropertyValue('--bg').trim() || '#0c0c0d';
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = getComputedStyle(b).getPropertyValue('--bg').trim() || '#0A0E15';
   };
   /* Fixed screen text: elements with data-t="key" (text) and data-ph="key" (placeholder). */
   CL.applyText = function () {

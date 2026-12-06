@@ -13,7 +13,7 @@ CL.emptyProgress = function () {
 CL.state = {
   profile: CL.LS.get('cl_profile', null),              // {name, std, medium, city}
   progress: Object.assign(CL.emptyProgress(), CL.LS.get('cl_progress', {})),
-  ui: Object.assign({ lang: 'en', dark: true, theme: 'graphite' }, CL.LS.get('cl_ui', {}))
+  ui: Object.assign({ lang: 'en', dark: true, theme: 'ledger' }, CL.LS.get('cl_ui', {}))
 };
 CL.save = function () {
   CL.LS.set('cl_profile', CL.state.profile);
