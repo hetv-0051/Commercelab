@@ -153,3 +153,4 @@ small{font-size:12px}
 .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:#1d2128;color:#fff;padding:11px 16px;border-radius:12px;font-size:14px;max-width:90vw;opacity:0;pointer-events:none;transition:.25s;z-index:100}
 .toast.show{opacity:1;transform:translate(-50%,0)}.toast.error{background:var(--danger)}.toast.success{background:var(--success)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.notice-msg{display:flex;gap:10px;align-items:flex-start;background:var(--accentBg);border-color:var(--accent)}.notice-msg span{flex:1}.notice-msg .x{color:var(--text3);font-size:16px;padding:0 4px}

@@ -1,0 +1,58 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "accounts": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.token.admin === true)",
+        "profile": { ".write": false },
+        "role": { ".write": false },
+        "blocked": { ".write": false },
+        "legacy": { ".write": false },
+        "progress": {
+          ".write": "auth != null && auth.uid === $uid && root.child('accounts').child($uid).child('blocked').val() !== true",
+          ".validate": "newData.hasChildren(['xp', 'qs', 'correct'])",
+          "xp": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10000000" },
+          "streak": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10000" },
+          "bestStreak": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10000" },
+          "lastDay": { ".validate": "newData.isString() && newData.val().length <= 10" },
+          "qs": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000" },
+          "correct": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= newData.parent().child('qs').val()" },
+          "sessions": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000" },
+          "subj": { "$s": { ".validate": "$s.matches(/^(ac|bs|ec|st)$/) && newData.child('qs').isNumber() && newData.child('correct').isNumber()" } },
+          "diff": { "$d": { ".validate": "$d.matches(/^(easy|medium|hard|extreme)$/) && newData.child('qs').isNumber() && newData.child('correct').isNumber()" } },
+          "days": { "$d": { ".validate": "$d.matches(/^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$/) && newData.isNumber() && newData.val() >= 0 && newData.val() <= 5000" } },
+          "mistakes": { "$i": { ".validate": "newData.isNumber()" } },
+          "recent": { "$i": { ".validate": "newData.hasChildren(['at', 'n', 'right']) && newData.child('n').isNumber() && newData.child('right').isNumber()" } },
+          "updatedAt": { ".validate": "newData.isNumber() && newData.val() <= now" },
+          "$other": { ".validate": false }
+        }
+      }
+    },
+
+    "leaderboard": {
+      "$std": {
+        ".read": "auth != null && ($std === '11' || $std === '12')",
+        ".indexOn": ["xp"],
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid && root.child('accounts').child($uid).child('profile').child('std').val() === $std && root.child('accounts').child($uid).child('blocked').val() !== true",
+          ".validate": "newData.hasChildren(['name', 'xp']) && newData.child('name').isString() && newData.child('name').val().length <= 20 && newData.child('xp').isNumber() && newData.child('xp').val() >= 0 && newData.child('xp').val() <= 10000000",
+          "name": { ".validate": true },
+          "xp": { ".validate": true },
+          "at": { ".validate": "newData.isNumber() && newData.val() <= now" },
+          "$other": { ".validate": false }
+        }
+      }
+    },
+
+    "notices": {
+      ".read": "auth != null",
+      ".indexOn": ["at"]
+    },
+
+    "users": {
+      ".indexOn": ["email"]
+    }
+  }
+}

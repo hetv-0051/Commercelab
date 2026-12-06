@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://apis.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' https://*.googleapis.com; frame-src https://commercelab-2269.firebaseapp.com https://accounts.google.com; object-src 'none'; base-uri 'self'; form-action 'self'"/>
+<meta name="robots" content="noindex"/>
+<title>CommerceLab · Admin</title>
+<link rel="icon" type="image/png" href="/icons/favicon-32.png"/>
+<link rel="stylesheet" href="/styles.css"/>
+<link rel="stylesheet" href="/admin.css"/>
+<script src="/vendor/firebase/firebase-app-compat.js"></script>
+<script src="/vendor/firebase/firebase-auth-compat.js"></script>
+</head>
+<body>
+<div class="adm">
+  <header class="adm-h"><div><b>CommerceLab</b> · Admin</div><div id="adm-who" class="muted"></div></header>
+
+  <section id="adm-signin" class="card" hidden>
+    <div class="page-h">Sign in</div>
+    <p class="muted">Use the owner account. Admin tools open only for admins.</p>
+    <button class="btn wide google" data-act="admGoogle">Continue with Google</button>
+    <input id="adm-email" type="email" placeholder="Email" autocomplete="email"/>
+    <input id="adm-pass" type="password" placeholder="Password" autocomplete="current-password"/>
+    <button class="btn wide ghost" data-act="admEmail">Sign in with email</button>
+  </section>
+
+  <section id="adm-claim" class="card" hidden>
+    <div class="page-h">Not an admin yet</div>
+    <p class="muted">If this is the owner email (verified), make it admin once.</p>
+    <button class="btn wide" data-act="admClaim">Make me admin</button>
+    <button class="btn wide ghost" data-act="admSignOut">Sign out</button>
+  </section>
+
+  <section id="adm-main" hidden>
+    <nav class="adm-tabs">
+      <button data-act="admTab" data-arg="overview" class="on">Overview</button>
+      <button data-act="admTab" data-arg="students">Students</button>
+      <button data-act="admTab" data-arg="notices">Notices</button>
+      <button data-act="admTab" data-arg="log">Log</button>
+      <button data-act="admSignOut">Sign out</button>
+    </nav>
+    <div id="adm-overview" class="adm-pane"></div>
+    <div id="adm-students" class="adm-pane" hidden>
+      <div class="adm-search"><input id="adm-q" placeholder="Search name, email or id" data-enter="admSearch"/><button class="btn" data-act="admSearch">Search</button></div>
+      <div id="adm-users"></div>
+    </div>
+    <div id="adm-notices" class="adm-pane" hidden>
+      <div class="card">
+        <div class="lbl">Send a notice to students (shows on their Home)</div>
+        <textarea id="adm-notice" maxlength="300" rows="3" placeholder="e.g. GSEB board timetable is out"></textarea>
+        <div class="pills"><button class="pill sel" data-act="admStd" data-arg="all">All</button><button class="pill" data-act="admStd" data-arg="11">Std 11</button><button class="pill" data-act="admStd" data-arg="12">Std 12</button></div>
+        <button class="btn wide" data-act="admNotice">Send notice</button>
+      </div>
+    </div>
+    <div id="adm-log" class="adm-pane" hidden></div>
+  </section>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/cl-config.js"></script>
+<script src="/admin.js"></script>
+</body>
+</html>

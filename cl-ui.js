@@ -16,7 +16,8 @@
     const set = CL.bankHas(CL.bankMedium()) ? CL.todaySet() : null, loading = CL.bankHas(CL.bankMedium()) && !set, today = p.days[CL.today()] || 0;
     const dots = CL.weekDots(), letters = CL.lang() === 'gu' ? ['સો', 'મં', 'બુ', 'ગુ', 'શુ', 'શ', 'ર'] : ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
     const std12 = prof.std === '12';
-    $('tab-home').innerHTML = guNotice() +
+    const nt = CL.state.notice;
+    $('tab-home').innerHTML = (nt ? '<div class="card notice-msg"><span>📢 ' + esc(nt.text) + '</span><button class="x" data-act="closeNotice" aria-label="Close">✕</button></div>' : '') + guNotice() +
       (set ? '<button class="card hero" data-act="today10"><div class="hero-k">' + esc(t('sectionA')) + '</div><div class="hero-t">🎯 ' + esc(t('today10')) + '</div>' +
         '<div class="hero-s">' + esc(t('today10Sub')) + '</div><div class="hero-bar"><i style="width:' + pct(set.done, set.ids.length) + '%"></i></div>' +
         '<div class="hero-cta">' + esc(set.done ? t('resume') : t('start')) + ' →</div></button>' :

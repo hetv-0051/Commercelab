@@ -29,11 +29,12 @@ if (mock) {
     const p = req.path.replace(/^\//, '').replace(/\.json$/, '');
     const own = new RegExp('^(accounts/' + who.uid + '/progress|leaderboard/(11|12)/' + who.uid + ')$').test(p);
     if (req.method === 'PUT') { if (!own) return res.status(401).json({ error: 'Permission denied' }); await db.ref(p).set(JSON.parse(JSON.stringify(req.body).replace(/\{"\.sv":"timestamp"\}/g, String(Date.now())))); return res.json(req.body); }
-    if (!/^leaderboard\/(11|12)$/.test(p)) return res.status(401).json({ error: 'Permission denied' });
+    if (!/^(leaderboard\/(11|12)|notices)$/.test(p)) return res.status(401).json({ error: 'Permission denied' });
     res.json((await db.ref(p).get()).val());
   });
   // Point the app's database calls at the stand-in above.
   app.get('/cl-config.js', (req, res) => res.type('js').send(fs.readFileSync(path.join(ROOT, 'cl-config.js'), 'utf8') + "\nCL.firebase.databaseURL = location.origin + '/__db';\n"));
+  app.get('/__claims/:uid', (req, res) => res.json(claims[req.params.uid] || {}));
   app.get('/__dump', (req, res) => res.json(db.dump()));
 }
 app.use(express.static(ROOT, { index: 'index.html', dotfiles: 'ignore' }));

@@ -5,6 +5,7 @@
   let cur = null, ls = [];
   const mk = (d) => ({ uid: d.uid, email: d.email, displayName: d.displayName || null, emailVerified: !!d.verified,
     async getIdToken() { return ['mock', this.uid, this.email, this.emailVerified ? 1 : 0].join('|'); },
+    async getIdTokenResult() { return { claims: await (await fetch('/__claims/' + this.uid)).json() }; },
     async updateProfile(p) { this.displayName = p.displayName; save(this); }, async sendEmailVerification() {} });
   const save = (u) => localStorage.setItem(K, JSON.stringify({ uid: u.uid, email: u.email, displayName: u.displayName, verified: u.emailVerified }));
   try { const s = JSON.parse(localStorage.getItem(K)); if (s) cur = mk(s); } catch (e) {}

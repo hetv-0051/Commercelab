@@ -54,6 +54,7 @@ CL.actions = CL.actions || {};
     CL.render();
     await CL.ensureBank();
     CL.render();
+    CL.loadNotice();
   };
 
   document.addEventListener('click', (e) => {

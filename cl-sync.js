@@ -46,6 +46,22 @@
   }
   window.addEventListener('online', () => CL.syncOut(true));
 
+  /* Latest admin notice for this student's Std (shown on Home until closed). */
+  CL.loadNotice = async function () {
+    const u = CL.user && CL.user(), prof = CL.state.profile;
+    if (!u || !prof || !navigator.onLine) return;
+    try {
+      const tok = await u.getIdToken();
+      const r = await fetch(CL.firebase.databaseURL + '/notices.json?orderBy=%22at%22&limitToLast=5&auth=' + encodeURIComponent(tok));
+      const all = Object.entries((await r.json()) || {}).map(([id, v]) => Object.assign({ id }, v))
+        .filter((n) => n.std === 'all' || n.std === prof.std).sort((a, b) => b.at - a.at);
+      const seen = CL.LS.get('cl_notice_seen', '');
+      CL.state.notice = all[0] && all[0].id !== seen ? all[0] : null;
+      if (CL.state.notice && CL.tab === 'home') CL.render();
+    } catch (e) {}
+  };
+  CL.actions.closeNotice = function () { if (CL.state.notice) CL.LS.set('cl_notice_seen', CL.state.notice.id); CL.state.notice = null; CL.render(); };
+
   CL.loadLeaderboard = async function () {
     const u = CL.user && CL.user(), prof = CL.state.profile;
     if (!u || !prof) return [];
