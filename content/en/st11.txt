@@ -1,0 +1,544 @@
+# Statistics Std 11, English medium. Source: GSEB textbook (Statistics, Standard 11).
+# Format: see content/en/st12.txt. MCQ answers are the textbook's answer key (Answers, p. 300 onwards); Section B answers are the textbook's Answers pages, or the chapter text (page shown). Obvious misprints in names were corrected to the spelling in the chapter text.
+CH 1 | Collection of Data | 1 | 1
+T Origin and growth of statistics; growth of statistics in India
+T * Quantitative and qualitative data: meaning and differences
+T * Primary and secondary data: meaning and differences
+T * Methods of collecting primary data: direct inquiry, indirect inquiry, questionnaire
+T * Characteristics of an ideal questionnaire; questionnaire by post and by enumerators
+T Sources of secondary data; precautions while using secondary data
+Q#1 Who used the German word 'Statistik' for the first time ? | John Graunt | William Petty | Gottfried Achen Wall | Gauss | c
+Q#2 Who was one of the giants of initial results of probability theory among the following ? | John Graunt | Laplace | Fisher | J. Neyman | b
+Q#3 Who was the founder of mathematical statistics ? | Karl Pearson | Laplace | Mahalanobis | Gosset | a
+Q#4 Out of the following, which one is an example of primary data ? | Data collected from the records of Municipality. | Data collected from a published journal of an industry. | Data collected from website. | Data collected by NSSO. | d
+Q#5 Which one of the following is an example of qualitative data ? | Income category | Production (in tons) | Age of workers (in year) | Height of persons (in meter) | a
+Q#6 Which one of the following is true for secondary data ? | Should never be used. | Use after careful verification. | It is not necessary to check while using it. | Secondary data itself is a primary data. | b
+Q#7 Which one of the following is true for primary data ? | Primary data is always more reliable as compared to secondary data. | Primary data is less reliable as compared to secondary data. | Primary data depends on whether the data is collected carefully or not. | Primary data can be obtained from the government publications. | c
+Q#8 Which of the following statements is true ? | The data collected by direct inquiry may be more accurate. | The data collected by direct inquiry may be less accurate. | The data collected by direct inquiry may not be reliable. | The data obtained through e-mail is known as the data obtained by direct inquiry. | a
+Q#9 Which of the following is a proper method of getting supplementary information about the personal characteristics of the respondents ? | Questionnaire by post | Direct inquiry | Indirect inquiry | From the news papers | b
+Q#10 Which method will be costly when the number of respondents are more and spread over the large area ? | Questionnaire by post | Indirect inquiry | Direct inquiry | By telephone | c
+B Who was the founder of Indian Statistical Institute ? = P. C. Mahalanobis, who founded it in 1931 at Calcutta. (p. 2)
+B Define population. = In statistics, a group of all the units under study is called a population. (p. 3)
+B Define sample. = A set or group of units selected from the population on the basis of some definite criterion is called sample. (p. 3)
+B Define qualitative data. = The collection of observations on a non-numeric variable characteristic (an attribute) is called qualitative data. (p. 3)
+B Define quantitative data. = The collection of observations on a numerical variable is called quantitative data. (p. 3)
+B Define primary data. = The data originally collected by any authorized agency or investigators for the first time are called primary data. (p. 3)
+B Define secondary data. = When an investigator or agency uses the data already collected by any other agency or investigator, such data becomes secondary data for the users. (p. 4)
+B State the methods of collecting primary data. = (1) Direct inquiry (2) Indirect inquiry (3) Method of questionnaire; other methods include inquiry by telephone or e-mail and inquiry by local news reporters. (p. 4)
+B State the definition of statistics given by Croxton and Cowden. = "Statistics is the Science which deals with the collection, analysis and interpretation of numerical data." (p. 2)
+B What is data ? = The set of all the observations obtained by inspection of the units of the population or of the sample is called data. (p. 3)
+B What is questionnaire ? = A list of logically arranged questions relevant to the object of the study, with space between the questions for the answers, is called questionnaire. (p. 6)
+B What is unpublished data ? = Data not published but drawn on request from the internal records of private and public organizations prepared for their reference, e.g. salary of employees, their length of service, Ph.D. theses. (p. 10)
+B What is a variable characteristic ? = A characteristic of a unit whose measurement varies from unit to unit is called variable characteristic; it can be numerical or non-numerical. (p. 3)
+B What is an attribute ? = A non-numeric (qualitative) variable characteristic is called an attribute. (p. 3)
+B What is the role of P. C. Mahalanobis in development of statistics in India ? = He founded the Indian Statistical Institute in 1931 at Calcutta, started the first post graduate course in Statistics at Calcutta University in 1941, proposed the National Sample Survey approved in 1950, and formulated the second five year plan with the help of O.R. techniques. (p. 2)
+B State the difference between qualitative and quantitative data. = Qualitative data are observations on a non-numeric characteristic (attribute) which can only be observed, not measured on a scale, e.g. gender, education level, religion. Quantitative data are observations on a numerical variable which can be measured on a scale, e.g. income in rupees, age in years, profit of a company. (p. 3)
+B Give some examples of primary data. = Data collected by NSSO, data of the population census of India, data relating to death rates and birth rates in India published by the office of the Registrar General of India, New Delhi. (p. 3)
+B State the difference between primary and secondary data. = (1) Primary data are original, obtained for the first time; secondary data are collected data reused by others (2) primary data come from the units under inquiry; secondary data are obtained from primary data (3) primary data are usually raw and must be classified and tabulated; secondary data are usually classified and tabulated (4) primary data need much money, time and energy; secondary data need comparatively very little (5) primary data are almost reliable; secondary data may not be reliable or relevant for the user's purpose. (p. 4)
+B Discuss the method of collecting primary data by direct inquiry. = The investigator or an enumerator appointed by him visits the field personally and collects the information. Advantages: accurate and reliable data; doubts can be solved face to face; supplementary information is obtained; better when the field is limited; unwilling respondents can be persuaded. Disadvantages: needs more time and enumerators for a wide field; more expensive; less reliable if enumerators are untrained. (pp. 4-5)
+B Discuss the method of collecting primary data by indirect inquiry. = The investigator gets the information from a third party (an organization or person capable of giving it), used when a direct source does not exist, the field is very large, the information is complex or direct inquiry is too costly; e.g. getting farmers' information from the talati. Advantages: suitable for a very wide field; the only method when respondents will not give information; less cost, time and energy; useful for government departments. Disadvantages: less reliable if the third party is prejudiced or biased; useless if the third party is dishonest, inefficient or unable to give correct information. (pp. 5-6)
+B Discuss the method of questionnaire. = A list of logically arranged questions relevant to the study, with space for answers, is prepared and the information is obtained through it. Questions should be short and simple. It is useful when the field is very wide and is the most economical method; it may be used in direct and indirect inquiry, by post or by enumerators. (p. 6)
+B Discuss questionnaire by post. = The questionnaire is posted to respondents with a request to complete and return it in a given period, with a stamped self-addressed envelope; it may also be sent by e-mail or mobile. Advantages: useful for a very vast field; simple, gives much information at less expense; reaches areas difficult to visit. Disadvantages: useless for illiterate or non-cooperative respondents; answers may be incorrect, incomplete or blank; loss of questionnaire or delay; no one to explain the questions, so they may be misinterpreted. (p. 8)
+B Discuss questionnaire by enumerators. = Enumerators carry the questionnaire, meet the respondents personally and fill it themselves. Advantages: complete, correct and relevant information; illiterate or non-cooperative respondents can be helped; no loss of questionnaire or incomplete answers; more reliable. Disadvantages: expert enumerators are hard to get; their remuneration raises cost; training them is difficult and they may not be reliable; unsuitable for a wide area; repeated visits make it hard to finish in time. (pp. 8-9)
+B Describe the method of collecting secondary data from unpublished sources. = Some data are not published; they may be drawn on request from the unpublished internal records of private and public organizations prepared for their reference, e.g. salary of employees, their length of service and educational level, investment of mutual funds, Ph.D. theses of universities. (p. 10)
+B Discuss the method of collecting secondary data. = Secondary data come from published sources: (1) government publications (CSO, NSSO, Census, ICAR, Statistical Abstract of Gujarat State) (2) semi-government publications (LIC, State Electricity Boards) (3) international publications (UNO, IMF, ILO) (4) reports of research organizations (ATIRA, PRL) (5) local self government and autonomous educational institutions (6) publications of business and commerce organizations (7) news papers and periodicals; and from unpublished internal records of organizations. Precautions: check who collected it and from where, its purpose, that it is not too old, its scope, region and definitions, avoid direct use of estimates, and know the method of collection. (pp. 9-10)
+B State the characteristics of an ideal questionnaire. = (1) A covering letter or title (2) as few questions as possible (3) questions consistent with the purpose (4) simple, short, unambiguous questions (5) logical order, from general to specific (6) avoid sensitive or personal questions, or assure confidentiality (7) answers free from calculations (8) prefer YES/NO or multiple alternative questions. (pp. 6-7)
+B On which aspects does the selection of a method of collecting primary data depend ? = (1) Spread of the area under inquiry (2) the purpose of inquiry (3) the monetary provision (4) the time frame (5) possibility of getting expert enumerators (6) the standard of accuracy. (p. 9)
+CH 2 | Presentation of Data | 14 | 1
+T Classification: meaning and necessity; discrete and continuous variables
+T * Discrete and continuous frequency distributions; inclusive and exclusive classes
+T * Class limits, boundary points, class length, mid value
+T * 'Less than' and 'more than' type cumulative frequency distributions
+T Points for preparing continuous frequency distribution
+T * Classification of qualitative data: simple and manifold classification; tabulation and its guiding rules
+T * Diagrams: importance and limitations; bar, multiple bar, simple and percentage divided bar diagrams
+T Two dimensional diagrams: circle and pie diagrams; pictogram
+F Range R = Maximum value − Minimum value
+F Class length C = Range / Number of classes (C·K ≥ R)
+F Mid value of a class = (Upper limit + Lower limit) / 2
+F Class length = Upper boundary point − Lower boundary point
+F Lower boundary point = Mid value − ½ (Class length)
+F Upper boundary point = Mid value + ½ (Class length)
+Q#1 Which of the following variables is discrete ? | Height of a person | Weight of a commodity | Area of a ground | Number of children per family | d
+Q#2 Which of the following variables is continuous ? | Number of errors per page of a book | Number of cars produced | Number of accidents on road | Monthly income of a person | d
+Q#3 Name the method of classification of raw data related to daily demand of a product. | Classification of attribute data | Classification of numeric data | Raw distribution | Manifold classification | b
+Q#4 Name the type of classification of the data related to the occupation and education of a person living in a certain region. | Tabulation | Classification of numeric data | Raw distribution | Discrete frequency distribution | a
+Q#5 In continuous frequency distribution, what is the class length of a class ? | Average of two successive lower boundary points | Average of class limits | Difference between upper boundary point and lower boundary point of that class | Average of upper boundary point and lower boundary point of the class | c
+Q#6 Range of an ungrouped data is 55 and it is divided into 6 classes. Then what is the class length ? | 10 | 9 | 9.17 | 10.17 | a
+Q#7 Inclusive classes for a distribution are 10-19.5, 20-29.5, 30-39.5. What are the exclusive class limits for the second class ? | 19.5 - 29.5 | 19.75 - 29.75 | 20 - 30 | 19 - 29 | b
+Q#8 A discrete variable has values 0, 1, 2, 3, 4 with the respective frequency 2, 4, 6, 8, 14. What is the value of 'more than' type cumulative frequency when the value of variable is 2 ? | 28 | 12 | 34 | 6 | a
+Q#9 A continuous distribution has classes 0 - 9, 10 - 19, 20 - 29, 30 - 39 with the respective frequencies 10, 20, 40, 10. What is the 'less than' type cumulative frequency for the boundary point 29.5 ? | 30 | 50 | 70 | 80 | c
+Q#10 For a continuous variable, classes are 1 - 1.95, 2 - 2.95, 3 - 3.95, 4 - 4.95, 5 - 5.95 then what is the lower boundary point of the second class ? | 1.995 | 2 | 2.975 | 1.975 | d
+Q#11 Which of the following statement is/are true ? Statement 1: A method of representing the large and complex data in simple and attractive manner is called diagram. Statement 2: Self-explanatory representation of main characteristics of the data is called diagram. Statement 3: Representation of comparative study of data is called diagram. | Only statement 1 is true. | Only statements 1 and 2 are true. | Statements 1, 2 and 3 are true. | All three statements are false. | c
+Q#12 The class intervals for a continuous variable are 0 - 99, 100 - 199, 200 - 299, 300 - 399, 400 - 499. What is the mid value of the second class ? | 149.5 | 150 | 199.5 | 99.5 | a
+Q#13 What do we call a table that shows designation, gender and marital status of employees of a company ? | Simple classification | Classification of numeric data | Manifold classification | Simple table | c
+Q#14 Which of the following diagrams is used to represent sub-data of classified information ? | Bar diagram | Divided bar diagram | Multiple bar diagram | Pictogram | b
+# Q15 (diagram for comparing sub-data) left out: the key gives "Pie chart", but the chapter text (p. 48) uses the percentage divided bar diagram for comparing sub-data.
+B Define discrete variable. = If a variable can assume definite or countable values within the specified range, it is called discrete variable, e.g. number of children per family. (p. 15)
+B Define continuous variable. = If a variable can assume any value within the specified range, it is called continuous variable, e.g. height of person, maximum temperature on a day. (p. 15)
+B What is classification ? = The method of representing raw (ungrouped) data in a systematic and short form is called classification. (p. 15)
+B State the types of classification. = (i) Classification of quantitative data (ii) classification of qualitative data. (p. 16)
+B Define the frequency of an observation. = A numeric value showing the repetition of the value of an observation is called frequency (f) of that observation. (p. 16)
+B State the method to determine number of classes on the basis of range of data and class length. = Number of classes K and class length C are taken as positive integers such that C·K ≥ R; C = Range / Number of classes. (pp. 18, 29)
+B When should one form a frequency distribution with unequal class lengths ? = Whenever the range of the raw data is too large. (pp. 18, 29)
+B Define cumulative frequency. = Sum of the frequencies upto the value of an observation or a class is called cumulative frequency (cf). (p. 24)
+B Define 'less than' type cumulative frequency distribution for discrete data. = The sum of the frequencies upto the specified value of the observation is its 'less than' type cumulative frequency, and the distribution of these is the 'less than' type cumulative frequency distribution. (p. 24)
+B Define 'more than' type cumulative frequency distribution for continuous data. = The sum of the frequencies of the specified class (from its lower boundary point) and all succeeding classes is the 'more than' type cumulative frequency; their distribution is the 'more than' type cumulative frequency distribution. (p. 24)
+B Write a formula for finding mid value of a class. = Mid value = (Upper limit + Lower limit) / 2. (p. 19)
+B Define manifold classification. = A classification of raw data carried out by considering more than one attribute of the units under study is called manifold classification. (p. 38)
+B What is the characteristic of the best table to represent qualitative data ? = The table which satisfies the objective of the classification is called the best table. (p. 40)
+B What is the main disadvantage of classification of data ? = Approximate values are used instead of the original data, so the original values are lost (e.g. the value 8 included in class 0 - 10). (p. 29)
+B State the types of diagrams. = (1) One dimensional diagrams (2) two dimensional diagrams (3) pictorial diagrams. (p. 43)
+B For which type of data, multiple bar diagram is drawn ? = For data about different places, things or time collected on more than one mutually related characteristics. (p. 45)
+B When do we draw divided bar diagram ? = When the total value is given and its mutually related sub-data on different components are to be presented. (p. 47)
+B State the main objective of percentage divided bar diagram. = To compare the mutually related sub-data effectively, by taking the total as 100% and presenting percentages of sub-data. (p. 48)
+B Define discrete frequency distribution with illustration. = A table showing various possible values of a discrete variable with their respective frequencies, e.g. number of road accidents per day (0 to 5) with number of days. (p. 16)
+B Explain the definition of inclusive continuous frequency distribution. = If the upper limit of a class and the lower limit of its succeeding class are not same, the classes are inclusive; an observation equal to either limit is included in the same class (e.g. 35 is in class 30 - 35). It is used for discrete raw data with large range. (pp. 18-19)
+B Explain the definition of exclusive continuous frequency distribution. = If the upper limit of a class and the lower limit of its succeeding class are same, the classes are exclusive; an observation equal to the lower limit is included in that class, and one equal to the upper limit in the next class. It is used for continuous raw data. (pp. 18-19)
+B Write formulae for obtaining class boundary points from inclusive class limits. = Lower boundary point = (lower limit of that class + upper limit of previous class) / 2; Upper boundary point = (upper limit of that class + lower limit of succeeding class) / 2, or lower boundary point + class length. (p. 19)
+B Find mid values of each class of the frequency distribution with classes 0-9, 10-24, 25-49, 50-74, 75-100. = 4.5, 17, 37, 62, 87.5. (Answers, p. 303)
+B Find the class length of each class for the classes 0-9, 10-24, 25-49, 50-74, 75-100. = 10, 15, 25, 25, 26. (Answers, p. 303)
+B Prepare 'less than' type cumulative frequency distribution: observations 10, 20, 30, 40, 50 with frequencies 10, 30, 30, 20, 10. = Cumulative frequencies for 10 or less, 20 or less, 30 or less, 40 or less, 50 or less: 10, 40, 70, 90, 100. (Answers, p. 303)
+B Differentiate between inclusive and exclusive continuous frequency distribution. = In exclusive classes the upper limit of a class equals the lower limit of the next class and an observation equal to the upper limit goes to the next class; in inclusive classes the limits are not same and an observation equal to either limit stays in that class. Exclusive is used for continuous data, inclusive for discrete data with large range; inclusive classes are converted to exclusive for cumulative frequency distribution. (pp. 18-19, 29)
+B State the limitations of diagram. = (1) If not drawn accurately, it leads to wrong interpretations (2) illusionary effect may mislead public opinion (3) there is a loss of accuracy of the data. (p. 43)
+B What are one dimensional diagrams ? State their names. = Diagrams drawn by considering only one characteristic of the data: (1) bar diagram (2) multiple or adjacent bar diagram (3) simple divided bar diagram (4) percentage divided bar diagram. (p. 43)
+B Explain two dimensional diagrams in brief. = When the volume of data is large, both length and breadth are taken into consideration and the total value is shown as an area: square, rectangle, circle or pie (sectorial) diagrams. In a circle diagram square roots of the values are taken as radii; in a pie diagram the total is taken as 360° and sub-data are shown as sectors. (pp. 50-51)
+B What is the necessity of classification in statistical study ? = (1) To represent large data in simple, short and attractive manner (2) for easy comparison between characteristics of the data (3) to save time, money and labour (4) to obtain information easily regarding various characteristics of the area under study. (p. 15)
+B Discuss the points for constructing continuous frequency distribution. = (1) Usually 6 to 15 classes (2) number of classes is K (3) find range R (4) class length C = R/K with C·K ≥ R (5) first class must include the minimum and last class the maximum observation; equal class length preferred, unequal when range is large (6) boundary points = mid value ∓ ½ class length (7) exclusive classes for continuous data, inclusive for discrete data with large range (8) convert inclusive to exclusive for cumulative frequencies (9) add a zero-frequency boundary before the first class ('less than') or after the last ('more than'). (p. 29)
+B State the guiding rules for the construction of a table. = (1) Appropriate title (2) clear and simple captions to rows and columns (3) large figures in hundreds, thousands, lakhs or crores (4) interrelated information adjacent (5) main characteristics separated by lines (6) totals of primary and subsidiary characteristics (7) source mentioned at the end (8) a rough table before the final table (9) as much data as possible in one table, but separate tables for large volume. (p. 40)
+B Explain the importance of diagrams in statistical study. = (1) Data in attractive, simple, concise form (2) remembered for longer time (3) easy comparison on the same scale (4) saves time (5) understood by illiterate, less educated people and children (6) effective advertisement for businessmen (7) conveys messages of social reform (8) pictorial diagrams cross language barriers. (p. 43)
+B Explain pictogram with an illustration. = A diagram in which the data are represented by appropriate pictures drawn in proportion is called pictogram, e.g. population of cities with one human figure = 20,000. It draws quick attention, is easily understood by less educated people and children, and has no language barrier. (pp. 53-54)
+B Obtain the original frequency distribution: mid values 250, 350, 450, 550, 650, 750 with frequencies 20, 80, 80, 40, 60, 20. = Classes 200-300, 300-400, 400-500, 500-600, 600-700, 700-800 with frequencies 20, 80, 80, 40, 60, 20 (total 300). (Answers, p. 303)
+CH 3 | Measures of Central Tendency | 67 | 1
+T Meaning of central tendency; characteristics of a good measure (ideal average)
+T * Arithmetic mean: raw data, grouped data, short cut method; advantages and disadvantages
+T * Combined mean and weighted mean
+T * Geometric mean: meaning, advantages and disadvantages
+T * Median, quartiles, deciles and percentiles (positional averages)
+T * Mode: meaning, formula, graphical method; empirical formula
+T Comparative study of mean, median and mode
+F Mean (raw data) x̄ = Σx / n
+F Mean (short cut) x̄ = A + Σd / n, d = x − A
+F Mean (grouped data) x̄ = Σfx / n
+F Mean (grouped, short cut) x̄ = A + (Σfd / n) × c
+F Combined mean x̄c = (n₁x̄₁ + n₂x̄₂ + ... + nₖx̄ₖ) / (n₁ + n₂ + ... + nₖ)
+F Weighted mean x̄w = Σwx / Σw
+F Geometric mean G = ⁿ√(x₁ × x₂ × ... × xₙ)
+F Median (raw data) M = value of the ((n+1)/2)th observation
+F Median (continuous) M = L + ((n/2 − cf) / f) × c
+F jth quartile (continuous) Qj = L + ((j(n/4) − cf) / f) × c
+F jth decile (continuous) Dj = L + ((j(n/10) − cf) / f) × c
+F jth percentile (continuous) Pj = L + ((j(n/100) − cf) / f) × c
+F Mode (continuous) Mo = L + ((fm − f₁) / (2fm − f₁ − f₂)) × c
+F Empirical formula Mo = 3M − 2x̄
+Q#1 Which average gets most affected by too large or too small values ? | Arithmetic mean | Median | Mode | Geometric mean | a
+Q#2 Which of the following will give us the value of median ? | D₇ | Q₁ | P₄₅ | P₅₀ | d
+Q#3 In which of the following situations, mean cannot be found ? | Class lengths are unequal | There are open ended class intervals | The number of class intervals is more than 5 | Inclusive type of classes are used | b
+Q#4 For any set of observations, which of the following is true ? | x̄ ≤ G | x̄ = G | x̄ ≥ G | x̄ > G | c
+Q#5 Which of the following results is true for the data that are evenly distributed around average ? | x̄ = M = Mo | x̄ > M > Mo | x̄ < M < Mo | x̄ < M > Mo | a
+Q#6 If the mean of 10 observations is 15, what is the sum of observations ? | 25 | 150 | 5 | 1.5 | b
+Q#7 If Σ(x − 9) = 0 for data having 5 observations, then what is the value of mean ? | x̄ = 0 | x̄ = 5 | x̄ = 9 | x̄ = 45 | c
+Q#8 What is the mode of observations 7, 9, 9, 1, 7, 9, 4, 9, 1 ? | 1 | 4 | 7 | 9 | d
+Q#9 In a set of 50 observations, what is the median ? | Value of 25th observation | Value of 26th observation | Value of 25.5th observation | Value of 26.5th observation | c
+Q#10 What is the geometric mean of 4 and 9 ? | 4 | 6 | 6.5 | 36 | b
+Q#11 If mean for a variable is 15 and its median is 20, what is the mode using empirical formula ? | 30 | 5 | 35 | 17.5 | a
+Q#12 The median of 10 observations is 14. What will be the median of observations obtained when each observation gets doubled ? | 10 | 28 | 7 | 1.4 | b
+Q#13 All the observations in a data are of same value 16. What will be their mode ? | 8 | 2 | 16 | 4 | c
+Q#14 Which of the following statements is false ? | The quartiles divide the data in 4 equal parts. | The mean divides the data in 2 equal parts. | The percentiles divide the data in 100 equal parts. | The deciles divide the data in 10 equal parts. | b
+Q#15 The lengths (in meters) of 6 pipes manufactured by a company are 1.05, 1.15, 0.98, 1.12, 0.89, 0.95. Which of the following statements is true ? | Mode = 1 m | Mode = 1.15 m | Mode = 0.98 m | Mode cannot be found | d
+B State any one advantage of mean. = It is rigidly defined and has a fixed mathematical formula (other advantages: easy to understand and calculate, based on all observations, suitable for algebraic operations, comparatively stable). (p. 77)
+B If observations have varying importance, which average should be used ? = Weighted mean. (Answers, p. 308)
+B Name any two positional averages. = Median and quartiles (also deciles and percentiles). (p. 84)
+B State the empirical relation between mean, median and mode. = Mo = 3M − 2x̄, i.e. Mode = 3 (Median) − 2 (Mean). (Answers, p. 308)
+B State the condition under which geometric mean cannot be found. = Geometric mean can be found only if all the observations have positive values; it cannot be found if any observation is zero or negative. (p. 84)
+B Define mode. = The value which gets repeated maximum number of times, or the value occurring with maximum frequency in the given data, is called mode (Mo). (p. 99)
+B State the name of the statistician who gave the empirical formula between mean, median and mode. = Karl Pearson. (Answers, p. 308)
+B Median of 10 observations is 55. If the value of the largest observation increases from 100 to 110, find the new median. = Median = 55 (it does not change). (Answers, p. 308)
+B Mean of variable x is 9. What is the mean of the variable y = x + 4 ? = Mean = 13. (Answers, p. 308)
+B Find the modal value: x = 5, 10, 15, 20, 25 with f = 12, 48, 23, 10, 2. = Mode = 10. (Answers, p. 308)
+B Arithmetic mean of two numbers is 5. If one number is 6, find the other number. = Second number = 4. (Answers, p. 308)
+B Find first quartile for variable with observations 15, 4, 7, 20, 2, 7, 13. = Q₁ = 4. (Answers, p. 308)
+B Which average can be obtained if the continuous frequency distribution has open ended classes ? = Median. (Answers, p. 308)
+B If Q₁ = 25.75 for a variable, then find P₂₅. = P₂₅ = 25.75 (Q₁ = P₂₅). (Answers, p. 308)
+B The median of daily demand of a vendor is 15. If he sells each item for ₹ 10, find the median of his revenue. = Median = ₹ 150. (Answers, p. 308)
+B Define weighted mean. = When observations have different importance, each observation is assigned a weight according to its importance; weighted mean x̄w = Σwx / Σw. (p. 81)
+B Explain what is meant by measure of central tendency. = Values of a variable are concentrated around a certain central value; this characteristic is called central tendency and the central value is called measure of central tendency or average. It represents the whole data, presents it concisely, shows its special characteristics and helps comparison. (p. 68)
+B State the advantages of mode. = (1) Easy to understand and calculate (2) can be found merely by inspection (3) not affected by too large or too small values (4) can be found using graph. (p. 108)
+B Explain the combined mean. = If the means of two or more groups of observations are known, the mean of the combined group is the combined mean: x̄c = (n₁x̄₁ + n₂x̄₂ + ... + nₖx̄ₖ) / (n₁ + n₂ + ... + nₖ). (p. 79)
+B Which type of data have median as a better measure of central tendency than mean ? = Data not evenly distributed around the average (many variables in agriculture, social sciences and business), data with too large or too small values, and qualitative data like education, skill and consumer satisfaction. (pp. 84, 112)
+B What are the factors to be considered while choosing an appropriate average ? = (1) The nature of data (2) the nature of variable involved (3) the purpose of study (4) the type of classification used (5) the use of average for further statistical analysis. (p. 112)
+B The mean and mode of a variable are 5.5 and 6.4 respectively. Find its median. = Median = 5.8. (Answers, p. 309)
+B Geometric mean of two numbers is 8. If one number is 4, find the other number. = Second number = 16. (Answers, p. 309)
+B Mean weekly production x of a factory is 81 units. Find the mean production cost if cost is given by y = 3x + 50. = Mean = 293. (Answers, p. 309)
+B The median of observations a − 5, a + 1, a + 2, a − 3, a is 10. Find a. = a = 10. (Answers, p. 309)
+B The mean of marks in Mathematics of 40 students in a class is 76, whereas the same for the other class of 50 students is 85. Find the mean marks of both classes together. = Combined mean = 81 marks. (Answers, p. 309)
+B Number of vehicles per family: vehicles 0, 1, 2, 3, 4 with families 2, 4, 9, 7, 3 (total 25). Find the median. = Median = 2 vehicles. (Answers, p. 309)
+B Find the weighted mean: x = 1500, 800, 200 with weights 5, 4, 1. = Weighted mean = 1090. (Answers, p. 309)
+B State the characteristics of an ideal average. = (1) Well defined and rigid (2) easy to understand and calculate (3) based on all the observations (4) suitable for further algebraic operations (5) stable: averages of different samples of same size from the same population should be almost same (6) not unduly affected by a few very large or very small observations. (p. 69)
+B Define geometric mean and state its advantages. = Geometric mean G is the nth root of the product of n positive observations. Advantages: (1) rigidly defined (2) based on all observations (3) suitable for algebraic calculations (4) comparatively less affected by too large or too small values. (pp. 82-83)
+B Explain the positional averages briefly. = Median, quartiles, deciles and percentiles are positional averages because their values are those of observations at specific positions in the ordered data. Median is the middlemost value; three quartiles divide the data in 4 equal parts, nine deciles in 10 and 99 percentiles in 100 equal parts; M = Q₂ = D₅ = P₅₀. (pp. 84, 90-91)
+B Which average is called as optimum average ? Why ? = Mean: it satisfies most of the requisites of a good average, is compatible with further algebraic computations, and advanced statistical methods use it as the representative value. (p. 112)
+B The economy growth rates of a state for four consecutive years are 2%, 2.5%, 3%, 4%. Find the average growth rate using an appropriate average. = Average growth rate = 2.87% (geometric mean). (Answers, p. 309)
+B Daily sales of phones: 4, 6, 7, 8, 10, 12 phones on 3, 9, 15, 23, 8, 2 days. Find D₇ and P₁₅ and interpret. = D₇ = 8 phones: sale will be 8 or less on 70% days. P₁₅ = 6 phones: sale will be 6 or less on 15% days. (Answers, p. 309)
+CH 4 | Measures of Dispersion | 121 | 1
+T Meaning of dispersion; desirable characteristics of a measure of dispersion
+T * Absolute and relative measures of dispersion
+T * Range and coefficient of range
+T * Quartile deviation and coefficient of quartile deviation
+T * Mean deviation and coefficient of mean deviation
+T * Variance, standard deviation, coefficient of variation
+T Combined standard deviation; corrected mean and standard deviation
+F Range R = xH − xL
+F Coefficient of range = (xH − xL) / (xH + xL)
+F Quartile deviation Qd = (Q₃ − Q₁) / 2
+F Coefficient of quartile deviation = (Q₃ − Q₁) / (Q₃ + Q₁)
+F Mean deviation MD = Σ|x − x̄| / n
+F Coefficient of mean deviation = MD / x̄
+F Standard deviation s = √(Σ(x − x̄)² / n)
+F Standard deviation (short cut) s = √(Σd²/n − (Σd/n)²) × c
+F Coefficient of standard deviation = s / x̄
+F Coefficient of variation = (s / x̄) × 100
+Q#1 From the following, which is the formula for coefficient of range ? | xH − xL | (xH − xL) / (xH + xL) | (xL − xH) / (xL − xH) | xL − xH | b
+Q#2 In which measure of dispersion, the absolute difference of the observation and its mean is considered ? | Mean Deviation | Standard Deviation | Range | Quartile Deviation | a
+Q#3 Which of the following measures is a unit free measure ? | Mean Deviation | Quartile Deviation | Range | Coefficient of Variation | d
+Q#4 Which measure of dispersion is least affected by the extreme values of the observations ? | Range | Standard Deviation | Quartile Deviation | Mean Deviation | c
+Q#5 The coefficient of variation of group A is less than the coefficient of variation of group B. Which group is more consistent with respect to variability ? | A | B | Both | None of these | a
+Q#6 The weight (in kg.) for 10 students are 53, 47, 60, 55, 71, 65, 61, 68, 63, 70. What is the range of the data ? | 17 kg. | 23 kg. | 24 kg. | 18 kg. | c
+Q#7 If the first quartile and the third quartile of a data are 30 and 50 respectively then what is the value of coefficient of quartile deviation ? | 0.25 | 50 | 4 | 20 | a
+Q#8 What is the value of any measure of dispersion for the observations 5, 5, 5, 5, 5 ? | 1 | 5 | 0 | 25 | c
+Q#9 If mean of a variable is 10 and the coefficient of variation is 60%, what is the variance of the variable ? | 6 | 36 | 60 | 50 | b
+Q#10 The standard deviation of the series k₁, k₂, ..., kₙ is 5. What will be the standard deviation of (i) k₁ + 2, k₂ + 2, ..., kₙ + 2 (ii) 3k₁, 3k₂, ..., 3kₙ ? | (i) 7 (ii) 3 | (i) 5 (ii) 3 | (i) 5 (ii) 15 | (i) 7 (ii) 15 | c
+Q#11 The mean and standard deviation for a variable x are 5 and 2 respectively. If y = 3x + 4, what are the mean and the standard deviation of y ? | 19 and 6 | 15 and 49 | 19 and 10 | 15 and 10 | a
+Q#12 The mean and standard deviation of a set of observations are 45 and 5 respectively. If a constant 5 is added to each observation, what is the coefficient of variation of the new set of the observations ? | 10 % | 50 % | 11.11 % | 900 % | a
+B Define the range. = The difference between the highest and lowest observation of the data is called the range (R = xH − xL). (p. 125)
+B Define the quartile deviation. = The measure of variation defined by using the middle 50% of the observations arranged in increasing order is called the quartile deviation: Qd = (Q₃ − Q₁) / 2. (p. 128)
+B Which types of measures of dispersion are used for comparing two or more groups in terms of their variability ? = Relative measures. (Answers, p. 310)
+B Which is the best measure of dispersion ? = Standard deviation. (Answers, p. 310)
+B If the data of heights of 10 students are given in centimeter, what is the unit of its variance ? = (Centimeter)². (Answers, p. 310)
+B Diameter of pipes (cm): classes 20-40, 40-60, 60-80, 80-100, 100-120 with 15, 40, 75, 20, 11 pipes. Find the range of the diameter. = Range = 100 cm. (Answers, p. 310)
+B The 25th and 75th percentiles of a frequency distribution are 72.18 and 103.99. Find the quartile deviation. = Qd = 15.91. (Answers, p. 310)
+B Seven students get 20, 20, 20, 20, 20, 20, 20 marks in a test of 25 marks. What is the standard deviation of their marks ? = s = 0. (Answers, p. 310)
+B Find the mean deviation for the observations −1, 0, 4. = Mean deviation = 2. (Answers, p. 310)
+B Define mean deviation. = The mean of the absolute deviations of the observations of a data from its mean is called mean deviation (MD). (p. 133)
+B Define standard deviation. = The positive square root of the variance (the mean of squares of deviations of the observations from their mean) is called the standard deviation (s). (p. 140)
+B Define coefficient of variation. = Coefficient of variation = (s / x̄) × 100; it is the percentage measure of standard deviation with respect to mean, suggested by Karl Pearson. (p. 150)
+B What is meant by the absolute and relative measures of dispersion ? = An absolute measure is expressed in the same units as the observations (e.g. kg); it cannot compare data with different units. A relative measure is free from the unit of measurement (coefficient of dispersion) and is used to compare variability of two or more data sets. (p. 124)
+B Write names of the absolute measures of dispersion. = (1) Range (2) quartile deviation (3) mean deviation (4) standard deviation. (p. 124)
+B Which measures of dispersion are based on the deviations of observation from their mean ? = Mean deviation and standard deviation. (Answers, p. 310)
+B Find the range and the coefficient of range for the observations 6, 11, −3, 0, 8. = Range = 14, coefficient of range = 1.75. (Answers, p. 310)
+B Find the coefficient of quartile deviation for the observations 8, 15, 2, 11, 20, 3, 5. = Qd = 6, coefficient of quartile deviation = 0.67. (Answers, p. 310)
+B Find the mean deviation for the observations 3, 8, 1, 7, 6. = Mean deviation = 2.4. (Answers, p. 310)
+B If x̄ = 25 and the coefficient of variation is 20 %, find the variance. = Variance = 25. (Answers, p. 310)
+B Find the standard deviation for the observations 1, 2, 3, 4, 5. = s = 1.41. (Answers, p. 310)
+B Which factory is more stable with respect to daily production: Factory A (mean 50 units, s.d. 10 units) or Factory B (mean 48 units, s.d. 12 units) ? = Coefficient of variation of A = 20 %, of B = 25 %; Factory A is more stable. (Answers, p. 310)
+B The 25th and the 75th percentiles of a data set are 20 and 36. Find the coefficient of quartile deviation. = Coefficient of quartile deviation = 0.29. (Answers, p. 310)
+B Explain the meaning of dispersion and state different measures of dispersion. = Spiegel: "The degree to which numerical data tend to spread about an average value is called variation or dispersion of the data." Measures: range, quartile deviation, mean deviation, standard deviation (absolute), and their coefficients (relative), including coefficient of variation. (pp. 123-124)
+B State the desirable characteristics of dispersion. = (1) Clear and unambiguous definition (2) simple to understand and easy to compute (3) based on all observations (4) suitable for further algebraic and statistical calculations (5) stable: almost same for different samples of equal size (6) not unduly affected by very small or very large observations. (p. 124)
+B Write advantages and disadvantages of the range. = Advantages: (1) very clearly defined (2) simple computation (3) useful when variability is less. Disadvantages: (1) all observations are not used (2) very sensitive to sampling fluctuations (3) not suitable for algebraic operations (4) cannot be calculated for open-ended classes. (p. 127)
+B Write advantages and disadvantages of the quartile deviation. = Advantages: (1) clearly defined (2) simple computation (3) not affected by unusually small or large observations, as only the middle 50% are used (4) the only measure computable with open-ended classes. Disadvantages: (1) first and last 25% observations ignored (2) not suitable for algebraic operations (3) not stable in sampling (4) less applicable in advanced statistics. (pp. 132-133)
+B Write advantages and disadvantages of the mean deviation. = Advantages: (1) clearly defined (2) superior to range and quartile deviation as all observations are used (3) less affected by extreme values (4) uses absolute difference from mean, an appropriate distance. Disadvantages: (1) computation complicated compared to range and quartile deviation (2) not suitable for algebraic operations (3) less used in advanced statistics as it uses absolute values (4) cannot be computed with open-ended classes. (p. 139)
+B Write advantages and disadvantages of the standard deviation. = Advantages: (1) clear and precise definition (2) all observations used (3) the most efficient measure (4) suitable for algebraic calculations, e.g. combined standard deviation (5) the most widely used measure. Disadvantages: (1) computation more complicated (2) extreme observations get undue importance (3) cannot be obtained for open-ended classes. (p. 152)
+B Write a brief note on coefficient of variation. = Standard deviation is an absolute measure, so for comparing variability of groups a relative measure is needed; Karl Pearson suggested coefficient of variation = (s / x̄) × 100, a percentage measure of standard deviation with respect to mean. A group with smaller coefficient of variation is more consistent (stable). (p. 150)
+B Number of flowers 11, 13, 15, 17, 19, 21, 23, 25 on 5, 8, 13, 20, 22, 18, 10, 4 plants. Find the quartile deviation. = Qd = 3 flowers. (Answers, p. 311)
+B Number of goals 1, 2, 3, 4, 5 in 1, 4, 6, 4, 1 matches. Find the mean deviation. = Mean deviation = 0.75 goals. (Answers, p. 311)
+B In usual notations, Σd = 25, Σd² = 272, n = 100 and assumed mean = 4. Find the coefficient of variation. = x̄ = 4.25, s = 1.63, coefficient of variation = 38.35 %. (Answers, p. 311)
+B Find the combined standard deviation: data set A (50 observations, mean 113, s.d. 6) and data set B (60 observations, mean 120, s.d. 7). = sc = 7.43. (Answers, p. 311)
+B The sum of 10 observations is 80 and the sum of their squares is 800. Find the coefficient of variation. = x̄ = 8, s = 4, coefficient of variation = 50 %. (Answers, p. 311)
+B Marks of 30 students: 12-16, 17-21, 22-26, 27-31, 32-36 with 2, 3, 14, 8, 3 students. Find the mean deviation. = x̄ = 25.17 marks, mean deviation = 3.81 marks. (Answers, p. 311)
+CH 5 | Skewness of Frequency Distribution | 171 | 1
+T Symmetric frequency distribution and its characteristics
+T * Skewness: tests of skewness; positive and negative skewness
+T Absolute and relative measures of skewness
+T * Karl Pearson's method: well-defined and ill-defined mode
+T * Bowley's method (quartiles); open-ended classes
+F Karl Pearson's skewness Sk = x̄ − Mo
+F Karl Pearson's coefficient j = (x̄ − Mo) / s
+F For ill-defined or multiple modes Sk = 3(x̄ − M), j = 3(x̄ − M) / s
+F Bowley's skewness Sk = (Q₃ − M) − (M − Q₁) = Q₃ + Q₁ − 2M
+F Bowley's coefficient j = (Q₃ + Q₁ − 2M) / (Q₃ − Q₁)
+Q#1 Generally, what is the range of coefficient of skewness for data where the mode is ill-defined ? | 0 to 1 | −1 to +1 | −3 to +3 | 1 to 0 | c
+Q#2 For a frequency distribution having negative skewness, what will be the value of its mean ? | More than mode | Less than mode | Equal to mode | Nothing can be said about mean | b
+Q#3 Distribution (i): Mean = 44, Median = 48, Standard deviation = 20. Distribution (ii): Mean = 44, Median = 50, Standard deviation = 24. Which of the following statements is true ? | Distributions (i) and (ii) have same degree of skewness. | Distribution (i) has more skewness than distribution (ii). | Distribution (i) has less skewness than distribution (ii). | Nothing can be said about skewness from the given data. | c
+Q#4 Three unimodal distributions: A: mode = 100 and mean = 116; B: median = 142.8 and mean = 142.8; C: median = 208 and mean = 192. State the type of skewness for the three distributions. | A is symmetric, B is negatively skewed and C is positively skewed. | A is negatively skewed, B is positively skewed and C is symmetric. | A is positively skewed, B is symmetric and C is negatively skewed. | A is positively skewed, B is negatively skewed and C is symmetric. | c
+Q#5 Mode of a frequency distribution exceeds its mean by 2. What type of distribution is it ? | Negatively skewed | Symmetric | Positively skewed | Nothing can be said | a
+Q#6 If Q₃ + Q₁ = 60 and M = 30 for a frequency distribution, which of the following statements about its skewness is true ? | Distribution is highly skewed. | Distribution is less skewed. | Distribution has lack of symmetry. | Distribution is symmetric. | d
+# Q7 left out: the key gives (c) 1/3, but the chapter text (p. 103) gives (Mean − Mode) = 3 (Mean − Median).
+Q#8 Which of the following statements is false for a negatively skewed frequency distribution ? | Value of mean is less than median and mode. | The distance between the third quartile and median is less than the distance between median and the first quartile. | The left tail of the frequency curve of the distribution is more elongated. | The distance between the third quartile and median is more than the distance between median and the first quartile. | d
+Q#9 Which of the following statements is true for a symmetric distribution ? | Q₃ = 2M − Q₁ | Q₂ − Q₃ = Q₂ − Q₁ | Q₃ + Q₁ > 2M | Q₃ + Q₁ < 2M | a
+Q#10 If (M − x̄) = −½ s, find the value of j. | −1/3 | 3/2 | −1.5 | 0.15 | b
+Q#11 Which measure of central tendency has higher value in (i) negatively skewed distribution and (ii) positively skewed distribution ? | (i) mean (ii) mode | (i) median (ii) mode | (i) mode (ii) mean | Nothing can be said about mean, median and mode | c
+Q#12 If coefficient of skewness for distribution X is −0.99 and that of distribution Y is 0.90, which of the following statements is true ? | Distribution X is more skewed. | Distribution Y is more skewed. | Nothing can be said about skewness of X and Y. | Distributions X and Y have same skewness. | a
+Q#13 Which of the following statements is false ? | If Q₃ + Q₁ > 2M the distribution is positively skewed. | Bowley's coefficient of skewness is found using positional averages. | The absolute measure is divided by standard deviation in Karl Pearson's method and by the difference of quartiles in Bowley's method to eliminate the effect of unit. | The frequencies of observations which are equidistant on both sides of the mode are equally distributed in a skewed distribution. | d
+Q#14 Which of the following statements is true ? | The distribution in which observations on both sides of mode are equally distributed is called negatively skewed distribution. | The distances of median from the extreme quartiles are same in a symmetric distribution. | If Sk > 0, x̄ > M and x̄ < Mo | If Sk < 0, x̄ < M and x̄ > Mo | b
+B What is meant by skewness ? = Lack of symmetry in a frequency distribution is called skewness. (p. 174)
+B When do we call a frequency distribution to be symmetric ? = When the observations are evenly distributed on both the sides of the mode; then x̄ = M = Mo, the quartiles are equidistant from the median and the curve is bell-shaped. (pp. 172-173)
+B When do we say that a frequency distribution is skewed ? = When it lacks symmetry: mean, median and mode are not same, Q₁ and Q₃ are not equidistant from the median, one tail of the frequency curve is more elongated, and frequencies at equal distance on both sides of mode are not equal. (p. 174)
+B What can you say about the position of median in a skewed frequency distribution ? = In a skewed distribution the median lies between the mean and the mode. (p. 180)
+B Explain how to determine the skewness using a frequency curve. = If the right tail of the frequency curve is more elongated the distribution is positively skewed; if the left tail is more elongated it is negatively skewed. (p. 174)
+B What is coefficient of skewness ? State the range for its value. = The relative measure of skewness (absolute measure divided by an appropriate measure of dispersion, free from units) is called coefficient of skewness (j); it generally lies between −1 and 1, and between −3 and 3 in some specific cases. (pp. 179, 206)
+B Which measures are used to obtain Karl Pearson's measure of skewness ? = Mean, mode (or median, when mode is ill-defined) and standard deviation. (p. 180)
+B State the basic assumption of obtaining Bowley's measure of skewness. = Both the quartiles Q₁ and Q₃ are not equidistant from the median M (= Q₂) in a skewed frequency distribution. (p. 196)
+B Which method gives more reliable value of coefficient of skewness ? = Karl Pearson's method, as Bowley's coefficient is based only on quartiles. (p. 204)
+B Coefficient of skewness is absolute measure or relative measure ? Give reasons. = Relative measure: it is obtained by dividing the absolute measure by a measure of dispersion, so it is free from units and can compare two or more populations. (p. 179)
+B Which formula is used for finding coefficient of skewness when a distribution has open-ended classes ? = Bowley's formula j = (Q₃ + Q₁ − 2M) / (Q₃ − Q₁), since mean and standard deviation cannot be found for open-ended classes. (pp. 197, 204)
+B State the type of skewness for a frequency distribution whose three quartiles are 42, 36 and 40. = Negative skewness. (Answers, p. 312)
+B State the type of skewness for a frequency distribution where (Q₃ − Q₂) < (Q₂ − Q₁). = Negative skewness. (Answers, p. 312)
+B The mean of a frequency distribution is less than its median by 2 units. State its type of skewness. = Negative skewness. (Answers, p. 312)
+B If Q₃ + Q₁ = 125 and M = 62.5 for a set of data, what can be said about its skewness ? = Symmetric distribution. (Answers, p. 312)
+B If x̄ = M = Mo = 48 in a frequency distribution, what can you say about its coefficient of skewness ? = Symmetric distribution (coefficient of skewness is 0). (Answers, p. 312)
+B Explain the types of skewness. = (1) Positive skewness: right tail more elongated; x̄ > M > Mo; (Q₃ − M) > (M − Q₁). (2) Negative skewness: left tail more elongated; x̄ < M < Mo; (Q₃ − M) < (M − Q₁). (pp. 174-179)
+B State any two characteristics of symmetric distribution. = (i) Mean, median and mode have same value (x̄ = M = Mo) (ii) Q₁ and Q₃ are at equal distance from median (iii) the frequency curve is bell-shaped (iv) frequencies at equal distance on both sides of mode are equal. (pp. 173-174)
+B State any two characteristics of skewed distribution. = (1) Mean, median and mode are not same (2) Q₁ and Q₃ are not at equal distance from median (3) right or left tail of the frequency curve is more elongated (4) frequencies at equal distance on both sides of mode are not equal. (p. 174)
+B For a frequency distribution, skewness Sk = −2.8. If its mode is 48.8, find mean. = x̄ = 46. (Answers, p. 312)
+B Sum of two extreme quartiles is 138 in a symmetric frequency distribution. Find its median. = M = 69. (Answers, p. 312)
+B The coefficient of skewness of a skewed frequency distribution is 0.75. If its standard deviation is 20 and mean is 37.5, find median. = M = 32.50. (Answers, p. 312)
+B The mean of a skewed distribution exceeds its median by 3. If its coefficient of skewness is 0.75, find standard deviation. = s = 12. (Answers, p. 312)
+B If a frequency distribution has Q₃ − Q₂ = 2 (Q₂ − Q₁), find j. = j = 0.33. (Answers, p. 312)
+B If a frequency distribution has skewness Sk = −6.6 and quartile deviation = 22, find j. = j = −0.15. (Answers, p. 312)
+B A skewed frequency distribution has mean = 40, mode = 46, Q₃ + Q₁ = 76 and Q₃ − Q₁ = 20. Find Bowley's coefficient of skewness. = M = 42, j = −0.4. (Answers, p. 312)
+B The three quartiles of a frequency distribution are 76, 98 and 40. Find j and state the type of skewness. = j = −0.24 (negative skewness). (Answers, p. 312)
+B The coefficient of skewness of a distribution is 0.85. If its mean is 3.4 more than its mode, find its variance. = s = 4, s² = 16. (Answers, p. 312)
+B If a frequency distribution has x̄ + Mo = 82, x̄ = 44 and s = 12, find coefficient of skewness. = Mo = 38; j = 0.5. (Answers, p. 312)
+B Which population is closer to symmetry ? A: x̄ = 56, Mo = 60, s = 24; B: x̄ = 56, M = 60, s = 30. = j for A = −0.17, j for B = −0.40; population A is closer to symmetry. (Answers, p. 312)
+B Find the coefficient of skewness and which population is more skewed: A: 4Q₁ = 3Q₂ = 2Q₃ = 144; B: Q₁ = 34.8, Q₂ = 45.5, Q₃ = 70. = For A, Q₁ = 36, M = 48, Q₃ = 72, j = 0.33; for B, j = 0.39; B is more skewed than A. (Answers, p. 312)
+B Third quartile is at a distance of 12.8 from the median and first quartile at a distance of 11.2 from the median. Find skewness and its coefficient. = Sk = 1.6; j = 0.07. (Answers, p. 312)
+B 'The coefficient of skewness obtained by Bowley's method is not more reliable than the coefficient by Karl Pearson's method.' Explain. = Karl Pearson's coefficient uses mean and standard deviation, based on all observations, while Bowley's coefficient is based only on quartiles (the middle 50% of observations); so Karl Pearson's value is more reliable. Bowley's method is used only where Karl Pearson's cannot be, as for open-ended classes. (p. 204)
+CH 6 | Permutations, Combinations and Binomial Expansion | 214 | 1
+T * Fundamental principles of counting: addition and multiplication
+T Factorial notation
+T * Permutations: distinct things, identical things, restrictions; dictionary order (rank of a word)
+T * Combinations; relation between permutation and combination
+T * Binomial expansion: general term, characteristics, Pascal's triangle
+F n! = n(n − 1)(n − 2) ... 3 × 2 × 1
+F Permutations nPr = n! / (n − r)!
+F Combinations nCr = n! / (r!(n − r)!)
+F Relation nCr = nPr / r!
+F If nCx = nCy then x = y or x + y = n
+F Permutations with identical things = N! / (A! B! C!)
+F General term of (x + a)ⁿ: Tr+1 = nCr xⁿ⁻ʳ aʳ
+Q#1 In one group there are m distinct things and in the other group there are n distinct things. In how many ways can one thing be selected from both the groups ? | mn | m/n | m − n | m + n | d
+Q#2 If the first action can be done in m ways and second action can be done in n ways then in how many ways can both the actions be done together ? | mn | m/n | m − n | m + n | a
+Q#3 What is n! ? | Addition of 1 to n natural numbers | Multiplication of 1 to n natural numbers | Multiplication of 1 to n − r natural numbers | Multiplication of 0 to n natural numbers | b
+Q#4 In usual notations, which of the following relation between permutation and combination is true ? | nCr = nPr × r! | nPr = nCr + r! | nPr = nCr / r! | nCr = nPr / r! | d
+Q#5 Which of the following is equivalent to nCr ? | n! / (n − r)! | nCn−r | nCr−1 | nCr+1 / r | b
+Q#6 Find the value of nC₀ + nCₙ. | 0 | 1 | 2 | 2n | c
+Q#7 If (n + 1)! = 120 then find the value of n. | 3 | 4 | 5 | 6 | b
+Q#8 How many terms are there in the expansion of (x + a)ⁿ⁻¹ ? | n | n − 2 | n + 1 | n + 2 | a
+Q#9 If 10 × n! = 240 then find value of n. | 6 | 3 | 5 | 4 | d
+Q#10 State the last term in the expansion of (x + a)ⁿ. | aⁿ | aⁿ⁻¹ | x⁰ | xⁿ⁻¹ | a
+Q#11 A ride in a fun fair has 8 seats. In how many ways can 3 persons be arranged in this ride ? | 8C₃ | 3P₈ | 3C₈ | 8P₃ | d
+B What is the main difference between permutation and combination ? = The order is important in permutation and the order is not important in combination: in permutation ab and ba are different, in combination they are same. (p. 243)
+B Write the fundamental principle of counting for addition. = If there are m distinct things in group 1 and n distinct things in group 2, selection of one thing from both groups together can be done in m + n ways. (p. 215)
+B Write the fundamental principle of counting for multiplication. = If the first operation can be done in m ways and the second in n ways, the two operations together can be done in m × n ways. (p. 215)
+B Write the mathematical relationship between permutation and combination in usual notations. = nCr = nPr / r!. (p. 243)
+B Write the coefficients of the terms in the expansion of (x + a)ⁿ for n = 6. = 1, 6, 15, 20, 15, 6, 1. (Answers, p. 314)
+B Write the general term of the expansion of (x + a)ⁿ. = Tr+1 = nCr xⁿ⁻ʳ aʳ, the (r + 1)th term. (p. 239)
+B There are 5 empty seats in the coach of a train. In how many ways will 3 persons be seated ? = 60. (Answers, p. 314)
+B If nC₂ = 15 then find the value of n. = n = 6. (Answers, p. 314)
+B If nP₃ = 210, find the value of n. = n = 7. (Answers, p. 314)
+B How many new arrangements can be made using all the letters of the word TUESDAY ? = 5039. (Answers, p. 314)
+B How many arrangements can be made using all the letters of the word VIAAN ? = 60. (Answers, p. 314)
+B In how many ways can 5 different letters be placed in 5 covers ? = 120. (Answers, p. 314)
+B What is nPr ? = The total number of permutations (arrangements) of r things out of n different things in r places; nPr = n! / (n − r)!. (pp. 218, 243)
+B Write the coefficients of (n + 1) terms in the expansion of (x + a)ⁿ. = nC₀, nC₁, nC₂, ..., nCₙ. (p. 239)
+B If nCx = nCy then write the two possible relationships between x and y. = x = y or x + y = n. (p. 230)
+B Write the characteristics of binomial expansion. = (1) (x + a)ⁿ has n + 1 terms (2) coefficients are nC₀, nC₁, ..., nCₙ (3) first term is xⁿ; power of x decreases by 1 and power of a increases by 1 in successive terms; last term is aⁿ (4) the sum of powers of x and a is n in every term (5) coefficients of terms equidistant from the middle term(s) are equal. (p. 239)
+B 10 schools participate in a science fair. In how many ways can the first, second and the third prizes be distributed among these schools ? = 720. (Answers, p. 314)
+B In how many ways can 4 boys and 3 girls be arranged in a row such that no two boys and no two girls are together ? = 144. (Answers, p. 314)
+B 6 different books of Statistics, 5 of Accounts and 4 of English: in how many ways can they be arranged in a row so that books of same subject remain together ? = 12441600. (Answers, p. 314)
+B How many 5 digit numbers can be formed using all the digits 3, 8, 0, 7, 6 ? = 96. (Answers, p. 314)
+B In how many ways can all the letters of the word TANI be arranged so that vowels remain together ? = 12. (Answers, p. 314)
+B In how many ways can all the letters of the word MANGO be arranged so that vowels are not together ? = 72. (Answers, p. 314)
+B How many numbers can be formed using all the digits of the number 1234321 such that odd digits occupy odd places only ? = 18. (Answers, p. 314)
+B What will be the ratio of number of arrangements obtained using all the letters of the words ROLLS and DOLLS ? = 1 : 1. (Answers, p. 314)
+B There are 2 defective screws in a box having 6 screws. In how many ways can 2 non-defective screws be selected ? = 6. (Answers, p. 314)
+B In how many ways can 2 cards of queen or king be selected from a well shuffled pack of 52 cards ? = 12. (Answers, p. 314)
+B In how many ways can 3 cards of same colour be selected from a well shuffled pack of 52 cards ? = 5200. (Answers, p. 314)
+B Expand (2x + 3y)³. = 8x³ + 36x²y + 54xy² + 27y³. (Answers, p. 314)
+B Expand (x − 1/x)³. = x³ − 3x + 3/x − 1/x³. (Answers, p. 314)
+B Expand (y + k)⁵. = y⁵ + 5y⁴k + 10y³k² + 10y²k³ + 5yk⁴ + k⁵. (Answers, p. 314)
+B Using all the first five natural numbers, how many numbers can be formed; how many greater than 30,000; how many divisible by 5 ? = (1) 120 (2) 72 (3) 24. (Answers, p. 314)
+B In how many ways can 4 boys and 4 girls be arranged in a row such that no two boys and no two girls appear together ? = 1152. (Answers, p. 314)
+B In how many ways can 3 boys and 2 girls be arranged in a row such that (1) both girls remain together (2) boys and girls alternate (3) all three boys remain together ? = (1) 48 (2) 12 (3) 36. (Answers, p. 314)
+B If all arrangements of the letters of the word WAKEFUL are arranged in dictionary order, what will be the rank of WAKEFUL ? = 4370. (Answers, p. 314)
+B 4 couples attend a party. In how many ways can 2 persons be selected such that (1) they are husband and wife (2) one is male and the other female (3) one is male, one female, but not husband and wife ? = (1) 4 (2) 16 (3) 12. (Answers, p. 314)
+B 4 different books of Statistics and 3 of Economics: in how many ways can 2 books be selected such that (1) both of same subject (2) of different subjects (3) no book of Economics ? = (1) 9 (2) 12 (3) 6. (Answers, p. 314)
+B 3 dolls, 4 kitchen sets and 3 cars: in how many ways can 3 toys be selected such that (1) all are dolls (2) all are different toys (3) two dolls and one kitchen set ? = (1) 1 (2) 36 (3) 12. (Answers, p. 314)
+B A committee of 3 from 4 chartered accountants and 5 doctors: in how many ways such that (1) chartered accountants are in majority (2) doctors are in majority ? = (1) 34 (2) 50. (Answers, p. 314)
+B Obtain the value of (√7 + 1)³ − (√7 − 1)³ using binomial expansion. = 44. (Answers, p. 314)
+B Obtain the value of (√3 + 1)⁶ + (√3 − 1)⁶ using binomial expansion. = 416. (Answers, p. 314)
+CH 7 | Sampling Methods | 248 | 1
+T * Population and sample; sample with and without replacement
+T * Population inquiry (census) and sample inquiry; need for sampling
+T * Characteristics of an ideal sample; points for determining sample size
+T * Simple random sampling: lottery method, random number tables; advantages and disadvantages
+T * Stratified random sampling: stratification, strata; advantages and disadvantages
+T * Systematic sampling: sampling interval k = N/n; advantages and disadvantages
+F Sampling interval k = N / n
+Q#1 A sample selected from a population consists which of the following ? | All units of the population | Only 50% of the units of the population | Only 15% of the units of the population | Some units of the population | d
+Q#2 Which of the following statements is true ? | A sample in which a unit is selected after replacing the unit selected earlier in the population is called a sample without replacement. | If a unit is to be destroyed during an inquiry then sample inquiry is not only necessary but also inevitable. | In any sampling method, the sample size is larger than the population size. | Stratified random sampling is best if the population is homogeneous. | b
+Q#3 Which of the following statements is true ? | In stratified random sampling, all the units of the population have equal chance of being selected in the sample. | In simple random sampling all units of the population have equal chance of being selected in the sample. | In any sampling method, the sample size does not depend on population. | In systematic sampling, all units of the population have equal chance of being selected in the sample. | b
+Q#4 A parameter and statistic respectively are characteristics of which of the following ? | Population and sample | Sample and population | Sample and sample | Population and population | a
+Q#5 Which sampling is affected the most if there is hidden periodicity in population ? | Simple random sampling | Stratified random sampling | Systematic sampling | Both (b) & (c) | c
+Q#6 Suppose we are using stratified sampling and have divided the population into strata of different sizes. How can we now make sample selection ? | Select an equal number of units from each stratum at random. | Draw unequal number of units from each stratum and weigh the results. | Draw number of units from each stratum proportional to their size in the population. | None of the above. | c
+Q#7 A security checkpoint that checks every vehicle entering into the mall is an example of which of the following ? | Census inquiry | Stratified random sampling | Systematic sampling | Simple random sampling | a
+B True or false: A sampling plan that selects units from a population at uniform intervals in time, value or position is called stratified sampling. = False (it is systematic sampling). (Answers, p. 314)
+B True or false: A statistic is a characteristic of a population. = False (a statistic is calculated from sample units; population measures are parameters). (Answers, p. 314)
+B True or false: Units in the sample should be selected within the same time duration. = True. (Answers, p. 314)
+B True or false: When properties of the units of the population have more dissimilarity, the use of stratified random sampling method is advantageous. = True. (Answers, p. 314)
+B True or false: In simple random sampling method, each unit of the population has an equal chance of being included in the sample. = True. (Answers, p. 314)
+B True or false: A sampling method that divides the population into homogeneous groups from which random samples are drawn is known as systematic sampling. = False (it is stratified random sampling). (Answers, p. 314)
+B True or false: Each unit of the population is examined in census inquiry. = True. (Answers, p. 314)
+B What is the process by which inference about a population is made from sample information ? = Sampling. (Answers, p. 314)
+B Which sampling should be used when each group has small variation within itself but there is wide variation between different groups ? = Stratified random sampling. (Answers, p. 314)
+B In which sampling method are units selected from the population at uniform intervals ? = Systematic sampling. (Answers, p. 314)
+B Which table of random numbers is most commonly used ? = L.H.C. Tippett's random number table. (Answers, p. 314; p. 252)
+B Which type of inquiry involves more errors ? = Population survey (population inquiry). (Answers, p. 314)
+B What is meant by population inquiry ? = The inquiry in which information is collected from each and every unit of the population is called population inquiry or census survey. (p. 249)
+B What do you mean by a sample without replacement ? = A sample in which each unit is selected without replacing the unit selected earlier in the population (or units selected simultaneously). (p. 249)
+B When is the use of stratified random sampling considered to be favourable or suitable ? = When the population is heterogeneous, i.e. there is considerable variation among the units of the population. (p. 255)
+B When can the systematic random sample be biased ? = When hidden periodicity in the population coincides with that of selection of the sample. (p. 260)
+B Give an example of an inquiry where units are destroyed during inspection. = Inquiry of life of electric bulb. (p. 250)
+B If the three-digit random numbers are given and population size is of two digits, how will random numbers be used for selecting the sample ? = Only the first two digits of each random number are considered; numbers greater than the population size are ignored. (p. 252)
+B If the two-digit random numbers are given and population size is of three digits, how will random numbers be used for selecting the sample ? = Two random number columns are joined to get numbers with enough digits (as in the textbook, three digits of one column are joined with the first digit of the next column for a four-digit population size); numbers greater than the population size are ignored. (p. 254)
+B Define parameters of the population. = Measures such as mean, standard deviation etc. calculated for the population data are called parameters. (p. 250)
+B Define sample statistics. = Measures such as mean, standard deviation etc. calculated from the numerical data obtained from sample units are called sample statistics. (p. 250)
+B When is sample inquiry undertaken ? = When the number of units in the population is very large, the units are spread over a wide area, units are destroyed during inspection, or resources like time, money and experts are limited; it is preferred even when population inquiry is feasible, as population inquiry needs more time, money and man power and involves more errors. (p. 250)
+B What is sampling ? = The procedure of selecting a sample from a population is called sampling. (p. 249)
+B State the methods of selecting a simple random sample. = (a) Method of lottery (b) method of random number table. (p. 251)
+B Name various methods of sampling. = (1) Simple random sampling (2) stratified random sampling (3) systematic sampling. (p. 251)
+B State the strategies used for deciding the number of units to be selected from each stratum in stratified random sampling. = Proportional allocation, optimal allocation, cost minimization etc. (p. 255)
+B Explain sample interval in systematic random sampling. = If N units are numbered 1 to N and a sample of n units is wanted, the sampling interval k = N/n; one unit is selected at random from the first k units and every kth unit thereafter. (p. 258)
+B Explain the process of stratification. = A process of dividing a heterogeneous population into non-overlapping, fairly homogeneous groups based on some characteristics of the variables under study is called stratification; these groups are called strata. (p. 255)
+B Define stratum in stratified random sampling. = Each non-overlapping, fairly homogeneous group obtained by dividing a heterogeneous population is a stratum; units within a stratum have almost same characteristics while strata differ from one another. (p. 255)
+B Differentiate population inquiry and sample inquiry. = Population inquiry collects information from every unit of the population (e.g. census every ten years, inspection of all votes); sample inquiry collects it from a few units selected from the population (e.g. testing a drop of blood). Population inquiry needs more time, money and man power and involves more errors; sample inquiry is used when units are many, widely spread, destroyed on inspection, or resources are limited. (pp. 249-250)
+B State the characteristics of an ideal sample. = (1) It should represent the population (2) it should be randomly selected (3) units selected in the same period and under identical conditions (4) selection of units should be independent (5) sample size should be adequate and appropriately determined. (p. 250)
+B State the points to be considered while determining the sample size. = (1) Size of the population and scope of the study (2) variability or heterogeneity of the population (3) availability of resources like time, money and technical expertise (4) expected level of accuracy of sample results. (pp. 250-251)
+B State the advantages of simple random sampling. = (1) No scope of bias, as each unit has equal chance of selection (2) high chance that the sample represents the population, increasing with sample size (3) reliable information about the population with less cost and time. (p. 255)
+B State the disadvantages of stratified random sampling. = (1) Dividing the population into homogeneous strata is at times difficult (2) improper stratification reduces accuracy (3) estimating population parameters is more complicated than in simple random sampling. (p. 258)
+B State the advantages of systematic random sampling. = (1) Easier to draw a sample and execute without mistakes (2) the sample is evenly spread over the entire population (3) less time and labour than simple random and stratified random sampling. (p. 260)
+B Use the random numbers 018, 502, 153, 096, 027, 007, 118, 245, 012, 054, 444, 211, 323, 428, 137 to select a random sample of 5 ATMs without replacement from 100 ATMs. = 018, 096, 027, 007, 012. (Answers, p. 315)
+B Random numbers 170, 111, 352, 002, 563, 203, 405, 545, 111, 446, 776, 691, 816, 233, 616, 300, 250, 816, 010: select a 2% random sample with and without replacement from a population of 350 units. = With replacement: 170, 111, 002, 203, 111, 233, 300. Without replacement: 170, 111, 002, 203, 233, 300, 250. (Answers, p. 315)
+B Select all possible samples of size 4 using systematic sampling from a population of 20 units. = N = 20, n = 4, k = 5: Sample 1: 1, 6, 11, 16; Sample 2: 2, 7, 12, 17; Sample 3: 3, 8, 13, 18; Sample 4: 4, 9, 14, 19; Sample 5: 5, 10, 15, 20. (Answers, p. 315)
+B A teacher wants to check home-work of 10 students out of 30 students using systematic sampling. How many random samples can be obtained ? = N = 30, n = 10, k = 3, so 3 samples: 1, 4, 7, ..., 28; 2, 5, 8, ..., 29; 3, 6, 9, ..., 30. (Answers, p. 315)
+B 2% sample without replacement from 600 students (200 each in F.Y., S.Y., T.Y.). Random numbers: F.Y.: 158, 092, 411, 745, 009, 724, 674, 550, 716, 359, 419, 696, 200, 458; S.Y.: 384, 019, 679, 131, 390, 057, 299, 786, 006, 206, 729, 344, 543, 309; T.Y.: 227, 483, 741, 766, 027, 070, 648, 956, 198, 912, 200, 058, 696, 500. Select the stratified sample. = First years: 158, 092, 009, 200; second years: 019, 131, 057, 006; third years: 027, 070, 198, 200. (Answers, p. 315)
+B Select 10 farmers without replacement: 6 of 30 small farm owners (random numbers 12, 95, 18, 96, 20, 84, 56, 11, 52, 03, 10, 45) and 4 of 20 large farm owners (04, 40, 34, 11, 72, 11, 50, 55, 08, 13, 76, 18). = Small farm owners: 12, 18, 20, 11, 03, 10; large farm owners: 04, 11, 08, 13. (Answers, p. 315)
+CH 8 | Function | 265 | 1
+T * Definition of function; domain, co-domain and range
+T Notations of functions
+T * Types of functions: one-one, many-one, constant
+T Equal functions
+T Real functions; function of real variable
+Q#1 Which of the following statement is true ? | f : {1, 2, 3, 4} → {3, 4, 5}, the rule 'add 2 to the elements of domain' is not a function. | f : A → B, A = {−2, −1, 0, 1, 2}, B = {0, 1, 2, 3, 4}, f(x) = x² is not a function. | g : P → Q, P = {−1, 0, 1}, Q = {−1/3, −1, 3}, g(x) = (x + 2)/(x − 2), then g is called function. | g : {2, 3, 4, 5} → {−1, 0, 1} and g(x) = 4x − 3 is a function. | a
+Q#2 Which of the following statements is true for the range of function f : A → B ? | f(A) = {f(x) : x ∈ A} | It is not a co-domain or subset of co-domain. | Domain itself is the range | f(A) = {f(x) : x ∈ B} | a
+Q#3 Which of the following statements is true for the relation g : X → Y, X = {−1, 0}, Y = {2, 4}, g(x) = 4 − 2x ? | g is called a function. | g is not a function. | X is called function. | Y is called function. | b
+Q#4 What is the type of function f : A → B, wherein, for two different values of domain their functional values are same ? | One-one function | Many-one function | One-many function | Many-many function | b
+Q#5 What is the type of function f : A → B, where each value of domain A has the same image in set B ? | Not a function | One-one function | Constant function | Many-one function | c
+Q#6 Which of the following statements is true for a one-one function ? | Only for two values of the domain, their images should be different. | For any two values of the domain, their images are same. | For any two different values of the domain, their images are different. | For each value of the domain, their images are same. | c
+Q#7 What is the type of function f : Z − {0} → N and f(x) = x², x ∈ Z − {0} ? | One-one function | Many-one function | Constant function | None of the above | b
+Q#8 Which of the following is a sufficient condition for two different functions to be equal ? | Domains of both the functions must be same. | Ranges of both the functions must be same. | (a) and (b) | (a) or (b) | c
+B Give the necessary condition for defining a function. = Domain A and co-domain B should be non-empty. (Answers, p. 315)
+B f : A → B, A = {−3, −1, 1, 3}, B = {1, 0, 9}, f(x) = x². Is f a function ? = Yes. (Answers, p. 315)
+B g : N → N, 'subtract 2 from the elements of the domain'. Can this rule be called a function ? = No. (Answers, p. 315)
+B Define one-one function. = If for any two different elements of domain A their images are different, i.e. a₁ ≠ a₂, a₁, a₂ ∈ A ⇒ f(a₁) ≠ f(a₂), the function f is called one-one function. (p. 270)
+B Define many-one function. = If for any two different elements of domain A their images are same, i.e. a₁ ≠ a₂, a₁, a₂ ∈ A and f(a₁) = f(a₂), the function f is called many-one function. (p. 270)
+B Define constant function. = If for each element of domain A the image (functional value) is same, the function f is called constant function. (p. 270)
+B f : {1, 2, 3} → N, g : {2, 3, 4} → N, f(x) = 2x + 1 and g(x) = x − 1. Can f and g be equal functions ? Why ? = No. Domains of the two functions are different. (Answers, p. 315)
+B f : Z → N, f(t) = t² + 1, t ∈ Z. Determine the type of function f. = Many-one. (Answers, p. 315)
+B f : N → N, f(t) = t² + 1, t ∈ N. Determine the type of function f. = One-one. (Answers, p. 315)
+B Define a function of real variable. = If f : A → B where A ⊂ R (the domain is a subset of real set R), then f is called function of real variable. (p. 272)
+B Give definition of a function. = If A and B are two non-empty sets and each element of set A is related with one and only one element of set B by some rule, relation or correspondence, it is called a function from set A to set B. (p. 266)
+B Define domain and co-domain of a function. = For a function f : A → B, set A is called the domain and set B is called the co-domain. (p. 267)
+B Define range of a function. = The set of images (functional values) of all the elements of set A is called range of the function: f(A) = {f(x) : x ∈ A}. (p. 267)
+B g : A → N, A = {x : x ∈ N, 1 < x ≤ 4}, g(x) = x + 1. Find range of function g. = Rg = {3, 4, 5}. (Answers, p. 315)
+B k : X → Y, X = {t : t ∈ Z, −3 ≤ t ≤ 3}, Y = {a : a ∈ N, 1 ≤ a ≤ 20}, k(t) = t² + 2. State the type of function k. = Many-one. (Answers, p. 315)
+B h : A → B, A = {1, 2, 3}, B = {3, 4, 5, 6, 7, 8}, h(x) = x + 5. State the type of function h. = One-one. (Answers, p. 315)
+B If P : A → B, P(x) = 2x − 3 and range = {−2, −1, 0}, then find domain of the function. = D = {1/2, 1, 3/2}. (Answers, p. 315)
+B If f(x) = 1 − 1/(1 − x²), x ∈ R − {−1, 1}, then find f(2) − f(−2). = 0. (Answers, p. 315)
+B If domain of f(x) = (x − 3)/(x + 4) is {0, 3, 6} then find its range. = R = {−3/4, 0, 3/10}. (Answers, p. 315)
+B If f(x) = x²(x + 1)²/4 is a real function then find the value of f(3) − f(2). = 27. (Answers, p. 315)
+B If f : R → R and f(x) = x² + 2x − 1 then state the type of function f. = Many-one. (Answers, p. 315)
+B If f(x) = (2x − 4)/(x + 7) is a real function then for which value of x is the image zero ? = x = 2. (Answers, p. 315)
+B f : Z − {2} → Z, f(x) = (x² + x − 6)/(x − 2). State the type of the function. = One-one. (Answers, p. 315)
+B For a real function f(x) = 6x³ − 5ˣ + 15, find the value of f(0). = 14. (Answers, p. 315)
+B If f(x) = x³ − 2x + 1/x is a real function then find the value of f(3) + f(−3). = 0. (Answers, p. 315)
+B For f : A → B, A = {10, 20, 30}, B = {18, 48, 98, 128, 148}, f(x) = 5x − 2, obtain domain, co-domain and range. = D = {10, 20, 30}, B = {18, 48, 98, 128, 148}, R = {48, 98, 148}. (Answers, p. 315)
+B If f : R − {0} → R, f(x) = (1/x)(1 + 1/x) − 1, find f(−1), f(−2) and f(1/2). = f(−1) = −1, f(−2) = −5/4, f(1/2) = 5. (Answers, p. 316)
+B For the function f : A → B, f(x) = 4x − 3, range = {9, 13, 17, 25}, find the domain. = D = {3, 4, 5, 7}. (Answers, p. 316)
+B For the real function f(x) = 2x² − 5x + 4 find the value of x for which f(3x) − 3f(x) + 5 = 0. = x = ±1/2. (Answers, p. 316)
+B If f : A → M, A = {x : x ∈ N, 1 ≤ x < 5}, M = {x : x ∈ N, 1 ≤ x ≤ 20} and f(x) = x² + 1, find the range of f. = R = {2, 5, 10, 17}. (Answers, p. 316)
+B If f(x) = (x² − 4)/(x − 2) where x ∈ Z − {2}, find f(0) + f(1) − f(−2). = 5. (Answers, p. 316)
+B If the domain of f : A → N ∪ {0}, f(x) = √(x² − 16) is A = {4, 5}, find its range. = {0, 3}. (Answers, p. 316)
+B If f(x) = x² and g(x) = 5x − 6 where x ∈ {2, 3, 4}, check the equality of the functions. = Unequal functions. (Answers, p. 316)
+B If k : R → R, k(x) = x² + 3x − 12, determine the type of the function k. = Many-one. (Answers, p. 316)
+B If f(x) = (2x + 3)/(5x + 2), x ∈ R − {−2/5}, find f(2) · f(1/2). = 14/27. (Answers, p. 316)
+B If f(x) = 2x² + 1/x, x ∈ R − {0}, obtain f(3) + f(−3). = 36. (Answers, p. 316)
+B If f(x) = 15x³ − 4x² + x + 10, x ∈ R, obtain f(2)/f(1). = 58/11. (Answers, p. 316)
+B If f : A → N ∪ {0}, A = {500, 1000, 1300, 1400}, f(x) = √(5600 − 4x), find f(1000); also for which x is f(x) = 20 ? = f(1000) = 40; f(x) = 20 for x = 1300. (Answers, p. 316)
+CH 9 | Geometric Progression | 277 | 1
+T Sequence; arithmetic and geometric progression
+T * nth term of a G.P.: Tₙ = arⁿ⁻¹
+T * Sum of first n terms of a G.P.
+T Three consecutive terms of a G.P.: a/r, a, ar
+T * Practical applications: deposits, population growth, depreciation
+F nth term Tₙ = arⁿ⁻¹
+F Common ratio r = Tₙ₊₁ / Tₙ
+F Sum Sₙ = a(rⁿ − 1) / (r − 1), r ≠ 1
+F Sum Sₙ = (rTₙ − a) / (r − 1), r ≠ 1
+F Sum Sₙ = na, when r = 1
+F Tₙ = Sₙ − Sₙ₋₁
+Q#1 Find the 6th term of a G.P. 0.2, 1, 5, ... | 25 | 0.5 | 0.1 | 625 | d
+Q#2 If the first term of a G.P. is 'a' and the common ratio is 'b', find the (n + 1)th term. | abⁿ | arⁿ | abⁿ⁻¹ | arⁿ⁻¹ | a
+Q#3 For a G.P. 1, √3, 3, 3√3, ..., find the 5th term. | 9 | 9√3 | 27 | ((√3)⁵ − 1) / (√3 − 1) | a
+Q#4 For a G.P., T₁ = a and T₅ = 1/a, where a > 0, obtain its third term. | a² | 1 | 1/a² | a | b
+Q#5 For a G.P. 1/9, 1/3, 1, ..., find the seventh term. | 6561 | 243 | 81 | 1/81 | c
+Q#6 Find the common ratio of a G.P. whose nth term is 3(2ⁿ⁻¹). | 3 | 2 | 6 | 1 | b
+Q#7 For a G.P. 0.4, 0.04, 0.004, ..., find the common ratio. | 10 | 0.4 | 4 | 0.1 | d
+Q#8 If x, 10, −25 are in G.P. then find the value of x. | 4 | −25 | −4 | 2 | c
+Q#9 The common ratio of a G.P. is −1 and its first term is −1. Find the sum of the first six terms. | 0 | −1 | 1 | 6 | a
+Q#10 The common ratio of a G.P. is 1 and S₁₀ = 40. Find the first term. | 0 | 10 | 4 | 400 | c
+B What is the nth term of the G.P. ar, ar², ar³, ... ? = arⁿ. (Answers, p. 316)
+B Find the common ratio of the G.P. 0.1, 0.01, 0.001, ... = 0.1. (Answers, p. 316)
+B Find the sum of twenty terms of the G.P. 7, 7, 7, ... = 140. (Answers, p. 316)
+B If in a G.P. the nth term is Tₙ = 2ⁿ⁺¹, find the common ratio. = 2. (Answers, p. 316)
+B The numbers 4, 1, y are in G.P. Find the value of y. = 1/4. (Answers, p. 316)
+B For a G.P., sum of any two consecutive terms is zero. What will be the common ratio ? = −1. (Answers, p. 316)
+B For a G.P., if S₇ = 15 and S₆ = 11, find the seventh term. = 4. (Answers, p. 316)
+B State whether the statement "if a, b, c, d are in G.P. then ad = bc" is true or false. = True. (Answers, p. 316)
+B State whether the statement "T₁ = S₁" is true or false in G.P. = True. (Answers, p. 316)
+B Define geometric progression. = A sequence in which, for any n ≥ 1, the ratio of the (n + 1)th term to the nth term is a non-zero constant is called geometric progression. (p. 296)
+B Define geometric series. = If the geometric progression is a, ar, ar², ar³, ..., then a + ar + ar² + ar³ + ... is the geometric series. (p. 296)
+B If in a G.P. common ratio is 1 and S₈ = 24, find the first term. = a = 3. (Answers, p. 316)
+B For a G.P., T₁ = 2 and the product of the first three terms is 1000. Find the common ratio. = r = 5. (Answers, p. 316)
+B For a G.P., a = 2 and r = 3. Find the sum of first four terms. = 80. (Answers, p. 316)
+B Which term of the G.P. 4, 12, 36, ... is 324 ? = Fifth term. (Answers, p. 316)
+B For a G.P., a = 4/9 and r = −3/2. Find T₃. = 1. (Answers, p. 316)
+B If the common ratio of a G.P. is 2, find the ratio of its 7th and 3rd terms. = 16. (Answers, p. 316)
+B Find: 6th term of 2, 10, 50, ...; 7th term of 100, 50, 25, ...; 8th term of 1/3, 2/9, 4/27, ...; 5th term of 2, 2√2, 4, ... = (1) 6250 (2) 25/16 (3) 128/6561 (4) 8. (Answers, p. 316)
+B For a G.P., if T₅ = 405 and T₇ = 3645, find T₄. = ±135. (Answers, p. 316)
+B Find T₅ and S₄ of the G.P. with first term 27/16 and common ratio 2/3. = T₅ = 1/3 and S₄ = 65/16. (Answers, p. 316)
+B For a G.P., a = 4 and T₅ = 1/4. Find T₇. = 1/16. (Answers, p. 316)
+B For a G.P., if T₂ = 9 and T₅ = 243, find S₄. = 120. (Answers, p. 316)
+B The first term of a G.P. is 10 and T₄ = 0.08. Find sum of first three terms. = 12.4. (Answers, p. 316)
+B For a G.P., T₁² = T₂ and T₃ = 64. Write the sequence. = 4, 16, 64, ... (Answers, p. 316)
+B If 5, m, 20, t are in G.P., find m and t. = m = ±10, t = ±40. (Answers, p. 316)
+B For a G.P., if a = 10, r = 0.1 and Tₙ = 0.01, find n. = n = 4. (Answers, p. 316)
+B For a G.P., if a = 1, r = 3 and Sₙ = 121, find n. = n = 5. (Answers, p. 316)
+B If Sₙ = (2/3)(2ⁿ − 1), find T₄. = 16/3. (Answers, p. 316)
+B If Sₙ = 4(3ⁿ − 1), find Tₙ₊₁. = 8(3ⁿ). (Answers, p. 316)
+B Find the product of the first three terms of a G.P. whose second term is 5. = 125. (Answers, p. 316)
+B How many terms of the G.P. 2, 4, 8, 16, ... would add to 126 ? = 6. (Answers, p. 316)
+B If for a G.P., Tₙ = 324, Sₙ = 484 and r = 3, find a and n. = a = 4 and n = 5. (Answers, p. 316)
+B Find the sums: 4, 16, 64, ... (first 4 terms); 2, 3, 9/2, ... (first 5 terms); 100, 20, 4, ... (first 5 terms); 1/2, 1/4, 1/8, ... (first 10 terms). = (1) 340 (2) 211/8 (3) 124.96 (4) 1023/1024. (Answers, p. 316)
+B If the three positive numbers k + 4, 4k − 2 and 7k + 1 are in G.P., find k. = k = 5. (Answers, p. 316)
+B Find the maximum value of n such that the sum of the first n terms of the G.P. 1, 3, 3², 3³, ... does not exceed 365. = n = 6. (Answers, p. 316)
+B Find the minimum value of n such that the sum of the first n terms of the G.P. 1, 2, 2², 2³, ... is greater than or equal to 2000. = n = 11. (Answers, p. 316)
+B The sum of the first five terms of the G.P. y, y/3, y/9, ... (y > 0) is 121. Find y. = 81. (Answers, p. 316)
+B For a G.P., S₄ = 10 S₂. Find the common ratio. = r = ±3. (Answers, p. 316)
+B For a G.P., the ratio of the sum of the fifth and third terms to their difference is 5 : 3. Find r. = r = ±2. (Answers, p. 316)
+B The sum and the product of three consecutive numbers in a G.P. are 31 and 125. Find the three numbers. = 1, 5, 25 or 25, 5, 1. (Answers, p. 316)
+B The sum and the product of three consecutive terms of a G.P. are 6 and −64. Find the three terms. = 2, −4, 8 or 8, −4, 2. (Answers, p. 316)
+B A customer pays ₹ 10,000 as the first installment and double the preceding installment each year. What is the total amount paid upto 10 installments ? = S₁₀ = ₹ 1,02,30,000. (Answers, p. 316)
+B A banker counts 128 notes in the first minute and thereafter half the number of the previous minute. How many notes would he count in five minutes ? = 248 notes. (Answers, p. 316)
+B Population of a village is 5000 and increases at 2% every year. What will be the population after 10 years ? = 6095. (Answers, p. 316)
+B A car costing ₹ 5,00,000 depreciates at 10% every year. What will be its value after 6 years ? = ₹ 2,65,720.50. (Answers, p. 316)
