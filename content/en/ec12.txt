@@ -1,0 +1,227 @@
+# Economics Std 12, English medium. Source: GSEB textbook (single part).
+# The textbook has no answer key: each MCQ answer was checked against the chapter text. MCQs whose answer the text does not settle are left out (ch5 Q1, Q6; ch11 Q2).
+# B question = answer from the textbook (Glossary or the page shown)   A abbreviation = meaning (as expanded in the textbook)
+CH 1 | Graphs in Economics | 1 | 1
+T Meaning of a diagram and a graph
+T * Importance of diagrams and graphs in economics
+T Aspects to be considered while drawing a diagram (graph)
+T * Types of diagrams: time-based line diagram, bar diagrams (simple, clustered, divided), pie diagram
+T Types of graphs: time series graphs
+T * Use of technology in the study of economics: computer, internet, data CDs
+Q For which type of distribution a diagram is drawn ? | Continuous | Discrete/Discontinuous | Skewed | Ideal | b
+Q For which type of distribution a graph is drawn ? | Continuous | Discrete/Discontinuous | Skewed | Ideal | a
+Q Which of the following diagrams are drawn for similar data ? | Simple bar diagram and clustered bar diagram | Bar diagram and pie diagram | Clustered bar diagram and time-series graph | Pie diagram and time-series graph | b
+Q Which of the following statements is true for internet in the present times ? | It is a tool for studying. | Fulfils the role of a teacher in the process of studying. | Is a close substitute for schools. | Is only a tool for entertainment for youth. | a
+Q Who/Which type of organization presents data CDs pertaining to economic information ? | Private publishers | Schools | Laboratories, research centres, government etc. | Individuals | c
+B What is meant by a diagram ? = Representation of the relationship between variables in a picture is called a diagram. (Glossary, p. 13)
+B What is meant by a graph ? = It is a picture drawn for complex information which is simplified with the help of statistical tools or for information expressed in continuous frequency which is made presentable with the help of statistical tools. (Glossary, p. 13)
+B What is meant by a bar diagram ? = When a data set is distributed among various sections and for each section a bar is drawn on a common base, such that the height of the bar is proportional to the value of the variable for the respective section, then such a diagram is called a bar diagram. (Glossary, p. 13)
+B What is meant by a pie diagram ? = A diagram which is drawn by representing sub-divisions of an entire data by proportionate degrees in a circle is called a pie diagram. (Glossary, p. 13)
+B What is a data CD ? = Laboratories, research centres, government agencies etc. put huge data content on macroeconomic indicators in compact discs and sell those for researchers and educational institutions; these are data CDs. (p. 11)
+CH 2 | Indicators of Growth and Development | 14 | 1
+T Meaning of economic growth
+T * Meaning, definitions and characteristics of economic development
+T * Difference between growth and development
+T Indicators of development: national income growth rate, per capita income growth rate
+T * Physical Quality of Life Index (PQLI)
+T * Human Development Index (HDI)
+Q Development is a multi dimensional process. Who has given this statement ? | Todaro | Kindleberger | Marshall | Machlup | a
+Q Which concept is qualitative ? | National income growth rate | Per capita income growth rate | Economic growth | Economic development | d
+Q What was India's ranking in the world according to the Human Development Index in 2014 ? | 127 | 128 | 129 | 130 | d
+Q What was the per capita income of India in US dollars according to the Human Development Report of 2014 ? | 7110 | 7068 | 480 | 5497 | d
+Q When economic development takes place in a country | Contribution of agricultural sector decreases. | Contribution of agricultural sector increases. | Contribution of industrial sector decreases. | Contribution of service sector decreases. | a
+Q What is the maximum value of Physical Quality of Life Index (PQLI) ? | less than 100 | more than 100 | 100 | zero | c
+Q What is the value of Human Development Index ? | 0 | 1 | between 0 & 1 | 100 | c
+Q Generally which countries are related with the concept of economic growth ? | Developed | Developing | Backward countries | Third world countries | a
+Q Economic development is the ...... of economic growth. | cause | result | means | end | b
+Q ...... was first in Human Development Index according to 2014 report. | Japan | Norway | America | India | b
+B What is economic growth ? = It depicts growth rate of national income or quantum increase in the production of products and services. (Glossary, p. 28)
+B Give the meaning of economic development. = Economic development is a multidimensional process; along with increase in income there is a change in the structure of the economy and the psychology of the people ("Development is growth plus change"). (Glossary, p. 28; p. 17)
+B What is per capita income ? = Per capita income is average income per head: gross national income of a country divided by the population of that country. (p. 19)
+B Why is per capita income as an indicator more effective than national income as an indicator ? = Because this indicator takes into account the population of the country too. (p. 19)
+B Which economist presented the Physical Quality of Life Index ? = Morris David Morris (p. 21)
+B How many countries were included in the HDI of 2014 ? = 188 countries (p. 24)
+B Which factors are included in the Human Development Index ? = (1) Life expectancy (2) Educational achievements (knowledge) (3) Standard of living (income). (p. 24)
+B What is infant mortality rate ? = For every 1000 live births in one year, how many infants die before completing one year is known as infant mortality rate. (Glossary, p. 28)
+B State the maximum value in Human Development Index. = 1 (p. 24)
+B What does high per capita income indicate ? = If per capita income is high and its rate of growth is high, it can be said that development has taken place. (p. 19)
+CH 3 | Money and Inflation | 29 | 1
+T Meaning and limitations of a barter system
+T Origin and development of the concept of money
+T * Meaning and functions of money: medium of exchange, store of value, measure of value
+T Types of money
+T * Meaning, definitions and characteristics of inflation
+T * Causes of inflation: increase in demand (demand-pull), increase in cost of production (cost-push)
+Q Who gave the definition "What is accepted universally in exchange of goods or services is money" ? | Marshall | Keynes | Pigou | Robertson | d
+Q What is the type of inflation called when there is an increase in demand ? | Demand-pull | Cost induced | Salary induced | Profit induced | a
+Q What is the value of money during constant and steady price increase ? | Increases | Decreases | Constant | Doesn't change | b
+Q What is the type of inflation when the government controls inflation via rules or laws ? | Suppressed | Open | Galloping | Hidden | a
+Q Which economist believes that the true inflation is caused when there is rise in prices even when there is full employment ? | Marshall | Crowther | Keynes | Pigou | c
+Q What is the economic system called that allows exchange of rice instead of clothes ? | Monetary system | Banking system | Barter system | Loan system | c
+Q Which of the following can be used as the best means for storage of value ? | Crops | Animals | Stones-minerals | Coins | d
+B Write the meaning of barter system. = Barter system is a system of exchange where goods or services are directly exchanged for other goods or services without using a medium of exchange, such as money. (p. 29)
+B Write the definition of money given by Marshall. = Money is that medium which is used as a means of exchange without any doubt or investigation regardless of time or place. (p. 31)
+B Normally what is inflation ? = In a simple sense, inflation means a rise in the general price level. (p. 32)
+B What is cost-push inflation ? = The inflation caused due to increase in production cost is called cost-push inflation or supply shock inflation. (p. 33)
+CH 4 | Banking and Monetary Policy | 35 | 1
+T Evolution and meaning of banks
+T * Commercial banks: functions, credit creation
+T * Central bank: Reserve Bank of India and its functions
+T * Monetary policy: quantitative (general) measures and selective (qualitative) measures
+Q What is the meaning of the word 'bank' ? | Money supply | Stock of money | Investment | Commerce | b
+Q How many major types of deposits exist in banks in India ? | 2 | 6 | 10 | 3 | d
+Q Short term lending in theoretical sense is for what period ? | Up to 1 year | 1 to 3 years | 1 to 5 years | 5 to 15 years | a
+Q What is a central bank ? | A private bank | An apex bank | A cooperative bank | A foreign bank | b
+Q What is the rate at which RBI borrows funds for very short term from the commercial banks called ? | Repo rate | Bank rate | Reverse repo rate | Open market rate | c
+B Give the meaning of a bank. = A bank is a commercial organization functioning for profit which accepts people's savings in the form of deposits and pays interest in return, ensures the safety of these deposits, lends money from these deposits to people who need money by charging interest and invests the surplus funds for development of the nation. (Glossary, p. 46)
+B Give the meaning of a commercial bank. = A commercial bank is a business unit which provides banking services for profit. (p. 36)
+B Give the meaning of a central bank. = Central bank is the apex bank of the country whose function is to aid, regulate and promote the entire money/financial market and the banking sector, as well as to maintain monetary/financial stability for overall economic good of the nation. (Glossary, p. 46)
+B Give the meaning of monetary policy. = The policy undertaken by the apex bank for regulating the supply of money in order to maintain economic stability, keeping into consideration the process of economic development and interest of the public, is called monetary policy. (Glossary, p. 46)
+B What is meant by quantitative tools of monetary policy ? = The quantitative measures are aimed at impacting the entire economy in a general/common way and hence these are also called general measures (bank rate, repo and reverse repo rate, CRR, SLR, open market operations). (p. 42)
+B What is meant by qualitative tools of monetary policy ? = Selective (qualitative) measures are used by the RBI to direct credit for development of certain sectors or sections of the economy; they have unique impact on some sectors and are not meant to impact all sectors similarly. (p. 44)
+CH 5 | Poverty | 47 | 1
+T Meaning of poverty
+T * Nature of poverty: absolute poverty and poverty line, relative poverty
+T * Indicators of poverty: malnutrition, life expectancy and infant mortality, literacy, toilets, housing
+T * Causes of poverty: economic and social reasons
+T * Measures to reduce poverty
+Q What amount of rupees are decided by Tendulkar committee in the year 2011-12 for deciding poverty line in urban areas ? | 816 | 916 | 1000 | 2000 | c
+Q Which state has the lowest poverty in the year 2013 in India ? | Gujarat | Rajasthan | Goa | Bihar | c
+Q According to the estimate for the year 2011-12, which of the following states falls in the category of 30-40% poverty ? | Punjab | Jammu & Kashmir | Karnataka | Odisha | d
+Q What is the percentage of malnourished people in India in 2014-16 ? | 23.7 | 15.2 | 11.2 | 20.5 | b
+B What is poverty line ? = A certain normative minimum level of per capita consumption expenditure required to ascertain minimum basic needs and services is called poverty line. (p. 48)
+B Explain the concept of relative poverty. = In the concept of relative poverty, income inequality existing in different groups of people living in society is considered; it exhibits the level of income inequality among different classes of people. (p. 51)
+B Which kind of expenditure is included by Tendulkar Committee for poverty line ? = Apart from consumption expenditure for minimum calories, expenditure on education and health was also included. (p. 49)
+B Which method is used to measure relative poverty ? = Formation of income groups, Lorenz curve and Gini co-efficient. (p. 51)
+CH 6 | Unemployment | 65 | 1
+T Meaning of unemployment
+T * Types of unemployment: open, disguised, seasonal, cyclical, frictional, technological, educated
+T * Causes of unemployment
+T * Measures to reduce unemployment
+T State efforts and schemes for employment
+Q A person is capable, willing and ready to work at current wage rate but not getting work is said to be | unemployed | poor | surplus | worker | a
+Q Compulsory nature of unemployment is seen in which context of labour supply ? | Active | Passive | Children | Elders | a
+Q Who presented four measuring rods of measuring types of unemployment ? | Raj Krishna | Mahalanobis | Keynes | Rodan | a
+Q Which type of unemployment arises due to lack of effective demand ? | Frictional | Seasonal | Cyclical | Disguised | c
+Q Which type of production technique increases unemployment ? | Labour intensive | Capital intensive | Agriculture oriented | Education oriented | b
+B Explain meaning of unemployment. = Unemployment is a situation where a person is ready and capable of working at current wage rate but does not get work. (p. 66)
+B Which type of unemployment is seen in developed nations ? = Cyclical and frictional unemployment, created by lack of effective demand resulting from trade cycles. (p. 66)
+B Define disguised unemployment. = In any activity if too many persons are employed at the given level of technology, and when a few persons are removed from work the total production does not change, then there exists disguised (hidden) unemployment. (p. 68)
+B Which depression is called world's great depression ? = The severe depression experienced by America during 1929-30, whose effect was faced by many countries of the world. (p. 68)
+B From where is information regarding extent of unemployment in India obtained ? = Planning Commission, Central Statistical Organisation, National Sample Survey and journals published by Employment Exchanges. (p. 69)
+B Which age group is called productive age group ? = 15 to 64 years (active work force). (p. 66)
+B Which industries should develop to solve the problem of unemployment ? = Cottage and small scale industries. (p. 74)
+B Which slogan is given by Prime Minister Agricultural Irrigation scheme ? = "Water to every field" (p. 76)
+B When was "Pandit Deendayal Upadhyay Shramev Jayate Yojana" started ? = 16th October, 2014 (p. 76)
+CH 7 | Population | 79 | 1
+T Meaning of population explosion
+T * Population trends in India: size and growth rate, male-female population, age-wise composition, rural and urban population
+T * Causes of rapid increase in population: birth-rate and death-rate
+T * Measures to control population
+Q Who was responsible for the introduction of population census for the first time in India ? | Jamshedji Tata | Swaminathan | Deendayal Upadhyay | Dadabhai Naoroji | a
+Q What is the estimated population of India between 2011-2025 ? | 155 crores | 130 crores | 139.98 crores | 180 crores | c
+Q In which year was the first population census undertaken in India ? | 1901 | 1951 | 1871 | 1921 | c
+Q How much was India's population in 1901 ? | 22.2 crores | 25.2 crores | 102.7 crores | 23.8 crores | d
+Q How much was India's population in the year 2011 ? | 36.1 crores | 54.8 crores | 121.02 crores | 23.8 crores | c
+Q In which year was planning started in India ? | 1901 | 1951 | 1950 | 2000 | b
+Q Which country in the world has the largest population ? | China | India | Australia | America | a
+Q Which state in India has the highest female population per 1000 males ? | Gujarat | Maharashtra | Kerala | Uttar Pradesh | c
+Q How much was the female population per 1000 male population in India in 2011 ? | 930 | 950 | 940 | 970 | c
+Q What was India's birth-rate in 2011 ? | 21.8 | 36.8 | 72.0 | 23.8 | a
+B What has been the basic cause for all the problems ? = Rise in population is the root cause of most of the problems in an economy. (p. 80)
+B What is meant by working and non-working population ? = Working population: out of the total population, the people working, i.e. contributing to economic production (e.g. age group 15-64). Non-working population: people who do not contribute anything to the productive activities of the country (e.g. women, children and old people). (Glossary, p. 92)
+B What was the population growth rate in 2011 ? = 1.64 % (average yearly growth, Table 7.1, p. 80)
+B Where does India stand in the world population order ? = Second (after China). (p. 81)
+B What was the female population per 1000 males in Gujarat in 2011 ? = 918 (p. 83)
+B What is meant by classification of population according to age group ? = Distribution of total population of the country in different age groups, e.g. 0-14 years, 15-64 years etc., is known as age composition of population. (Glossary, p. 92)
+B Which age group has the highest population in India ? = 15-64 years (65.30 % in 2014). (p. 84)
+B State the percentage of rural and urban population in India in the year 2011. = Rural 68 % (83.02 crores) and urban 32 % (38 crores). (p. 86)
+B What is meant by infant mortality rate ? = Infant mortality rate refers to the number of children who die in a given year for every 1000 live births before completing their first year. (Glossary, p. 92)
+CH 8 | Agriculture Sector | 93 | 1
+T * Importance of agriculture sector
+T * Present situation: contribution in national income, employment, export income, living standard
+T * Causes of low productivity in agriculture: institutional, technological and other factors
+T * Measures to increase agricultural productivity
+T * Modern agriculture: green revolution, multiple cropping, agriculture research
+Q How much percent population live in rural area as per 2011 census ? | 68.8 % | 72 % | 60 % | 74 % | a
+Q How much was the contribution of agriculture in national income of 2011-12 ? | 53.1 % | 42.3 % | 13.9 % | 59.9 % | c
+Q How much employment was provided by agriculture in the year 2014-15 ? | 72 % | 49 % | 26 % | 24 % | b
+Q When was NABARD constructed ? | 1947 | 1969 | 1975 | 1982 | d
+Q When was the utilization of green revolution applied on overall India ? | 1961 | 1966 | 1969 | 1991 | b
+Q How much is the use of pesticides per hectare in India ? | 0.5 kg | 2.5 kg | 6.6 kg | 7 kg | a
+Q Which is the institute of agriculture research ? | ICAR | CIBRC | Regional rural banks | RBI | a
+B When was the second five year plan started ? = 1956 (p. 94)
+B How much is the export income of agriculture ? = In the year 2013-14 the contribution of agriculture in the total export earnings was 14.2 %. (p. 95)
+B Give names of methods to collect land revenue under British rule. = Zamindari system, Mahalwari system and Ryotwari system. (p. 97)
+B Give examples of cash crops. = Cotton, jute, groundnut, oil seeds, sugarcane etc. (p. 95)
+B Which corporation was made to store agriculture product ? = National warehouse corporation and state warehouse corporations. (p. 99)
+CH 9 | Foreign Trade | 105 | 1
+T Meaning of domestic and international (foreign) trade
+T Reasons for international trade
+T * Nature of international trade; difference between domestic and international trade
+T Magnitude of world trade and India's share in global trade
+T * Size, composition (nature) and direction of India's foreign trade
+T * Concept of balance of payments: balance of trade, current and capital accounts
+T Concept of exchange rate
+Q What happens owing to trade ? | The mobility of factors of production declines. | The number of industries declines. | Production process slows down. | Diversification in production occurs. | d
+Q Which factor of production is least mobile in international trade ? | Capital | Labour | Entrepreneurship | Land | d
+Q Which significant change has occurred in India's foreign trade after 2005 ? | The size of trade has increased and India's rank in world trade has risen. | The size of trade has increased but India's rank in world trade has fallen. | India's balance of payments has continuously recorded a deficit. | The share of traditional exports in trade has increased. | a
+Q Which countries can be included in the list of India's traditional trade partners ? | England and Russia | Japan and China | Countries of Central Asia | Australia | a
+Q What is balance of trade ? | Balance of current account | Balance of capital account | Balance of merchandise (visible) trade | Balance of service (invisible) trade | c
+Q A balance of payments has how many accounts ? | 1 | 2 | 3 | 4 | b
+B What is meant by international trade ? = Trade activity taking place outside the geographical boundary of a country is called international trade (foreign trade). (p. 105)
+B What is meant by size of international trade ? = In simple terms, size of foreign trade means the total value and volume of merchandise imports and exports of a country. (Glossary, p. 120)
+B What is meant by nature of international trade ? = Nature of international trade means such special features and aspects of trade which give it a unique identity from other activities; it is determined by the circumstances affecting trade, policies and laws governing trade. (Glossary, p. 120)
+B What is meant by direction of international trade ? = Direction of foreign trade means the trade relations of a nation with various countries in different regions of the world. (Glossary, p. 120)
+B What is meant by exchange rate ? = The rate at which the currency of one country can be converted into currency of another country is called exchange rate; or exchange rate is the price of a foreign currency in terms of domestic currency. (Glossary, p. 120)
+CH 10 | Industrial Sector | 121 | 1
+T * Importance of industrial sector: national income, employment, export income
+T * Industrial structure: types of industries on the basis of investment, ownership and products
+T Measures taken by government for industrial development
+T * Special Economic Zones
+T * Importance of small scale industries
+Q How much was the contribution of industries in 2013-14 in national income of India ? | 16.6 % | 27 % | 40 % | 60 % | b
+Q What was the proportion of employment in industries in 2011-12 ? | 10 % | 24.3 % | 27 % | 49 % | b
+Q How much investment is needed in large scale industries ? | 2 crores | 5 crores | More than 10 crores | 100 crores | c
+Q What is public sector ? | Sector run by people | Sector run by government | Sector run on co-operation | International sector | b
+Q When was the implementation of special economic zones ? | 1947 | 1991 | 2000 | 2011 | c
+B Which type of production techniques are being utilized by small scale industries ? = Labour intensive production techniques. (p. 122)
+B What is medium scale industries ? = Industries which have investment of more than ₹ 5 crores and less than ₹ 10 crores, and utilise labour intensive or capital intensive production techniques, are known as medium scale industries; e.g. machinery, chemicals, electronic equipments. (p. 123)
+B Define public corporation. = Units which are owned by central or state government but whose administration is under independent control of the corporation, where administration and decision process is under strong influence of government, are known as public corporations; e.g. LIC, State Transport Corporation, Air India. (p. 124)
+B Australia is known as which type of nation in the world ? = A developed economy with agriculture as main occupation (developed agricultural economy). (p. 121)
+B How many special economic zones are in India ? = India has set up eight special economic zones (Santacruz, Kochin, Kandla, Surat, Chennai, Visakhapatnam, Falta and Noida); in addition new eighteen are proposed. (p. 126)
+CH 11 | Emerging Issues in Indian Economy | 130 | 1
+T * Migration: meaning, types, causes and effects
+T * Urbanisation: meaning, positive and negative effects
+T * Infrastructural services: education, health, electricity, railways, petroleum
+Q In which year were economic reforms introduced in India ? | 1990 | 1991 | 1999 | 2008 | b
+Q By 2050, how much of the world population will be in cities ? | 1/2 | 1/4 | 2/3 | 3/4 | c
+Q In which year was the definition of an urban area liberally given ? | in 1991 | in 1981 | in 1971 | in 1951 | d
+Q Approximately, what was the percentage of population living in cities in 2011 ? | 20 % | 32 % | 35 % | 25 % | b
+Q Which age group of children are eligible for compulsory and free education according to the Indian Constitution ? | 4-14 yrs | 5-15 yrs | 6-14 yrs | 7-15 yrs | c
+Q What was the extent of literacy in India in 2011 ? | 50 % | 60 % | 70 % | 74 % | d
+Q When was railway started for the first time in India ? | in 1953 | in 1853 | in 1975 | in 1901 | b
+Q In which year was ONGC set up ? | in 1947 | in 1951 | in 1955 | in 1959 | d
+B What is meant by internal migration ? = The movement of a person from one place to another within the geographical boundary of a country is known as internal migration. (p. 131)
+B What is meant by development based migration ? = The migration that takes place due to developmental activity, e.g. because of the Sardar Sarovar Yojana in Gujarat or when a National Park or afforestation is adopted, is called developmental migration. (p. 133)
+B What is meant by urbanisation ? = Urbanisation is that socio-economic process due to which the population in one area increases and gets concentrated, which converts into a town or a city. (p. 135)
+B What are the ways through which electricity can be produced ? = (1) Thermal power through coal (2) Hydro electric power through water (3) Nuclear power through nuclear energy (4) Others: windmill, biogas, solar energy etc. (p. 143)
+B Give the full form of ONGC. = Oil and Natural Gas Commission (Corporation) Limited (pp. 124, 145)
+A HDI = Human Development Index
+A HDR = Human Development Report
+A PQLI = Physical Quality of Life Index
+A UNDP = United Nations Development Programme
+A RBI = Reserve Bank of India
+A CRR = Cash Reserve Ratio
+A SLR = Statutory Liquidity Ratio
+A OMO = Open Market Operations
+A NABARD = National Bank for Agriculture and Rural Development
+A ICAR = Indian Council of Agricultural Research
+A FAO = Food and Agricultural Organisation
+A MGNREGA = Mahatma Gandhi National Rural Employment Guarantee Act
+A BoP = Balance of Payments
+A SEZ = Special Economic Zone
+A FDI = Foreign Direct Investment
+A ONGC = Oil and Natural Gas Commission (Corporation) Limited
+A HYVP = High Yielding Varieties Programme
+A IADP = Intensive Agricultural District Programme
