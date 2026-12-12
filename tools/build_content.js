@@ -2,11 +2,13 @@
      data/questions/<medium>/<std>/<subject>-tb.js   textbook MCQs (question bank; src "textbook", chapter number)
      data/notes/<medium>/<std>/<subject>.js          chapters (syllabus), Section B questions with answers, diagrams
    and lists them in data/questions/manifest.js. Question ids: <std><chapter 2 digits><number 2 digits>
-   (120105 = Std 12, chapter 1, MCQ 5); Gujarati medium adds 1000000.  Run: node tools/build_content.js */
+   (120105 = Std 12, chapter 1, MCQ 5), plus 200000 for Accountancy, 400000 Economics, 600000 Statistics (OCM 0);
+   Gujarati medium adds 1000000.  Run: node tools/build_content.js */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 const SUBJ = ['ac', 'bs', 'ec', 'st'];
+const ID_BASE = { bs: 0, ac: 200000, ec: 400000, st: 600000 };   // keeps textbook ids of different subjects apart
 
 function parse(file) {
   const out = { chapters: [], abbr: [] };
@@ -75,7 +77,7 @@ for (const med of ['en', 'gu']) {
     const data = parse(path.join(dir, f));
     const qs = [];
     for (const ch of data.chapters) ch.mcq.forEach((m, k) => {
-      qs.push({ id: (med === 'gu' ? 1000000 : 0) + Number(String(std) + String(ch.n).padStart(2, '0') + String(k + 1).padStart(2, '0')), s, med, std, sec: 'A', d: 'medium', q: m.q, o: m.o, a: m.a, src: 'textbook', ch: ch.n, imp: true });
+      qs.push({ id: (med === 'gu' ? 1000000 : 0) + ID_BASE[s] + Number(String(std) + String(ch.n).padStart(2, '0') + String(k + 1).padStart(2, '0')), s, med, std, sec: 'A', d: 'medium', q: m.q, o: m.o, a: m.a, src: 'textbook', ch: ch.n, imp: true });
     });
     const name = s + '-tb';
     fs.mkdirSync(path.join(ROOT, 'data/questions', med, String(std)), { recursive: true });
