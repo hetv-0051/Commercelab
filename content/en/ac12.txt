@@ -154,6 +154,14 @@ Q What is the type of realisation account ? | Balance sheet | Personal | Real | 
 Q Which is the first payment made from the realisation of assets, at the time of the dissolution of a firm ? | Dissolution expense | Loan of partner's wife | Liabilities towards third parties | Partners' loan | A
 Q Which of the following amount will be written at the credit side of realisation account, when there is balance of debtors ₹ 24,500 and bad debt reserve of ₹ 2500 in the balance sheet at the time of the dissolution of a firm ? | ₹ 24,500 | ₹ 2500 | ₹ 22,000 | ₹ 27,000 | B
 Q To which account credit balance of general reserve, workmen accident compensation fund, credit balance of profit and loss account is transferred at the time of the dissolution of a firm ? | Realisation A/c | Cash A/c | Profit and loss A/c | Partners' capital A/c | D
+B Explain the meaning of dissolution of partnership. = Dissolution of partnership means a change in the relation among partners, while the firm continues its business.
+B What is the dissolution of a partnership firm ? = Dissolution of a partnership firm means closing the business of the firm and ending the relation among all its partners.
+B What is voluntary dissolution ? = Voluntary dissolution is the dissolution of a firm by the agreement or consent of all its partners.
+B Who has to bear dissolution expense, at the time of dissolution of a firm ? = Dissolution expenses are borne by the firm and debited to the realisation account, unless a partner agrees to bear them.
+B How would you deal with the providend fund balance shown in the balance sheet at the time of dissolution ? = Provident fund is a liability towards employees, so it is transferred to the credit side of the realisation account and paid off.
+B How would you deal with bad debts return, which is written off earlier ? = Bad debts recovered are credited to the realisation account.
+B Explain the meaning of realisation account. = Realisation account is a nominal account opened at the time of dissolution to record the sale of assets and payment of liabilities and find the profit or loss on realisation.
+B Describe the methods of dissolution of a partnership firm. = A firm is dissolved in two ways: voluntary dissolution (by agreement of partners) and compulsory dissolution (by law or by order of the court).
 CH 8 | Accounting for Share Capital | 1 | 2
 T Types of companies
 T Share and share capital: meaning, nature and types

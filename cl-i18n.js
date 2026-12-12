@@ -97,14 +97,14 @@ CL.subjName = function (id) { const s = CL.SUBJECTS.find((x) => x.id === id); re
 Object.assign(CL.TEXT.en, {
   textbookMcqs: 'Textbook MCQs', tbSub: '{n} MCQs · {c} chapters', boardImp: 'Board important', allChapters: 'All chapters',
   mcqsN: '{n} MCQs', chN: 'Chapter {n}', stdN: 'Std {std}', impDiagrams: 'Most important diagrams', secBQs: 'Section B questions',
-  pageN: 'Textbook page {n}', pageShort: 'p. {n}', diagramsN: '{n} diagrams', diagram1: '1 diagram', secBN: '{n} Section B', notesReady: '{c} chapters · topics, diagrams, textbook MCQs, Section B',
-  notesChSub: 'Important topics, diagrams, textbook MCQs and Section B, chapter by chapter',
+  pageN: 'Textbook page {n}', pageShort: 'p. {n}', diagramsN: '{n} diagrams', diagram1: '1 diagram', secBN: '{n} Section B', notesReady: '{c} chapters · topics, diagrams, Section B',
+  notesChSub: 'Important topics, diagrams and Section B, chapter by chapter',
   impTopics: 'Important topics', formulas: 'Formulas', mostAsked: 'Most asked', abbreviations: 'Abbreviations', abbrSub: '{n} short forms used in the book', partN: 'Part {n}'
 });
 Object.assign(CL.TEXT.gu, {
   textbookMcqs: 'પાઠ્યપુસ્તકના MCQ', tbSub: '{n} MCQ · {c} પ્રકરણ', boardImp: 'બોર્ડ માટે મહત્ત્વના', allChapters: 'બધાં પ્રકરણ',
   mcqsN: '{n} MCQ', chN: 'પ્રકરણ {n}', stdN: 'ધોરણ {std}', impDiagrams: 'સૌથી મહત્ત્વની આકૃતિઓ', secBQs: 'વિભાગ B ના પ્રશ્નો',
-  pageN: 'પાઠ્યપુસ્તક પાન {n}', pageShort: 'પા. {n}', diagramsN: '{n} આકૃતિ', diagram1: '1 આકૃતિ', secBN: '{n} વિભાગ B', notesReady: '{c} પ્રકરણ · આકૃતિઓ, પાઠ્યપુસ્તકના MCQ, વિભાગ B',
-  notesChSub: 'પ્રકરણ પ્રમાણે મહત્ત્વના મુદ્દા, આકૃતિઓ, પાઠ્યપુસ્તકના MCQ અને વિભાગ B',
+  pageN: 'પાઠ્યપુસ્તક પાન {n}', pageShort: 'પા. {n}', diagramsN: '{n} આકૃતિ', diagram1: '1 આકૃતિ', secBN: '{n} વિભાગ B', notesReady: '{c} પ્રકરણ · મહત્ત્વના મુદ્દા, આકૃતિઓ, વિભાગ B',
+  notesChSub: 'પ્રકરણ પ્રમાણે મહત્ત્વના મુદ્દા, આકૃતિઓ અને વિભાગ B',
   impTopics: 'મહત્ત્વના મુદ્દા', formulas: 'સૂત્રો', mostAsked: 'સૌથી વધુ પુછાયેલ', abbreviations: 'સંક્ષિપ્ત રૂપો', abbrSub: 'પુસ્તકમાં વપરાયેલાં {n} સંક્ષિપ્ત રૂપો', partN: 'ભાગ {n}'
 });
