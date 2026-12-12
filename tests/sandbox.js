@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..');
 const ENGINE = ['cl-config.js', 'cl-store.js', 'cl-bank.js', 'cl-xp.js', 'cl-sync.js'];
-const BANK = ['ac', 'bs', 'ec', 'st'].map((s) => 'data/questions/en/' + s + '.js');
+const BANK = ['11', '12'].flatMap((std) => ['ac', 'bs', 'ec', 'st'].map((s) => 'data/questions/en/' + std + '/' + s + '.js'));
 
 /** opts: now (ms or ISO), storage (object of saved keys), fetch (async (url, init) => {ok,status,json}), bank (array) */
 function load(opts) {
@@ -36,8 +36,8 @@ function load(opts) {
   if (o.bank !== false) {
     if (Array.isArray(o.bank)) ctx.CL_BANK = o.bank;
     else for (const f of BANK) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
-    ctx.CL_BANK_FILES = { en: ['ac', 'bs', 'ec', 'st'], gu: [] };
-    ctx.CL.bankLoaded = { en: true };
+    ctx.CL_BANK_FILES = { en: { 11: ['ac', 'bs', 'ec', 'st'], 12: ['ac', 'bs', 'ec', 'st'] }, gu: { 11: [], 12: [] } };
+    ctx.CL.bankLoaded = { 'en|11': true, 'en|12': true };
   }
   const CL = ctx.CL;
   return {

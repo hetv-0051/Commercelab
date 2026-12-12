@@ -5,7 +5,10 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const v = require('./v35_read.js')();
 const ROOT = path.join(__dirname, '..');
 const ctx = { window: {} }; vm.createContext(ctx);
-for (const s of ['ac', 'bs', 'ec', 'st']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'data/questions/en/' + s + '.js'), 'utf8'), ctx);
+// Std 11 and Std 12 files: a question shown to both Std in v35 is in both files (same id); count it once.
+for (const std of ['11', '12']) for (const s of ['ac', 'bs', 'ec', 'st']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'data/questions/en', std, s + '.js'), 'utf8'), ctx);
+const both = new Set();
+ctx.window.CL_BANK = ctx.window.CL_BANK.filter((q) => { const n = ctx.window.CL_BANK.filter((x) => x.id === q.id); if (n.length > 1) both.add(q.id); return n[0] === q; });
 const dup = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/v35/duplicates-removed.json'), 'utf8')).map((d) => [d.src, d.keptAs]));
 const bank = ctx.window.CL_BANK;
 const bySrc = new Map(bank.map((q) => [q.src, q]));
@@ -35,7 +38,7 @@ if (new Set(bank.map((q) => q.id)).size !== bank.length) fail.push('duplicate id
 const prac = fs.readFileSync(path.join(ROOT, 'data/practicals.js'), 'utf8');
 const pctx = { window: {} }; vm.createContext(pctx); vm.runInContext(prac, pctx);
 for (const s of ['ac', 'st']) if (JSON.stringify(pctx.window.CL_PRACTICALS[s]) !== JSON.stringify(v.PRACTICAL_Q[s])) fail.push('practicals changed: ' + s);
-const by = {}; bank.forEach((q) => { const k = q.s + ' std' + (q.std || 'both'); by[k] = (by[k] || 0) + 1; });
+const by = {}; bank.forEach((q) => { const k = q.s + ' std' + (both.has(q.id) ? 'both' : q.std); by[k] = (by[k] || 0) + 1; });
 console.log('checked', checked, 'questions + 10 practicals | duplicates removed:', removedOk, '| SPCC left out:', spcc);
 console.log(by);
 if (fail.length) { console.log('FAILED:\n ' + fail.slice(0, 30).join('\n ')); process.exit(1); }

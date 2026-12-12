@@ -1,5 +1,5 @@
-/* Question banks: data/questions/<medium>/<subject>.js, listed in data/questions/manifest.js.
-   English-medium and Gujarati-medium students have separate banks. A question with std null is for both Std. */
+/* Question banks: data/questions/<medium>/<std>/<subject>.js, listed in data/questions/manifest.js.
+   English-medium and Gujarati-medium students have separate banks, and Std 11 and Std 12 have separate files. */
 'use strict';
 (function () {
   const loaded = {};
@@ -13,27 +13,31 @@
     return loaded[src];
   }
   CL.bankMedium = () => (CL.state.profile && CL.state.profile.medium) || 'en';
-  CL.isBankReady = () => !!(CL.bankLoaded && CL.bankLoaded[CL.bankMedium()]);
-  CL.bankHas = (med) => ((window.CL_BANK_FILES || {})[med] || []).length > 0;
+  /* Std 11 and Std 12 banks are separate files (data/questions/<medium>/<std>/<file>.js); only the student's own are loaded. */
+  const stdOf = () => String((CL.state.profile || {}).std || '12');
+  const bankKey = () => CL.bankMedium() + '|' + stdOf();
+  const filesFor = (list, med) => ((window[list] || {})[med] || {})[stdOf()] || [];
+  CL.isBankReady = () => !!(CL.bankLoaded && CL.bankLoaded[bankKey()]);
+  CL.bankHas = (med) => filesFor('CL_BANK_FILES', med).length > 0;
   CL.ensureBank = async function () {
-    const med = CL.bankMedium();
-    const files = (window.CL_BANK_FILES || {})[med] || [];
-    const notes = (window.CL_NOTE_FILES || {})[med] || [];
-    notes.forEach((n) => load('/data/notes/' + med + '/' + n + '.js').then(() => { if (CL.tab === 'notes' || CL.tab === 'syllabus') CL.render(); }));
-    const ok = await Promise.all(files.map((s) => load('/data/questions/' + med + '/' + s + '.js')));
+    const med = CL.bankMedium(), std = stdOf(), key = bankKey();
+    const files = filesFor('CL_BANK_FILES', med);
+    filesFor('CL_NOTE_FILES', med).forEach((n) => load('/data/notes/' + med + '/' + std + '/' + n + '.js').then(() => { if (CL.tab === 'notes' || CL.tab === 'syllabus') CL.render(); }));
+    const ok = await Promise.all(files.map((s) => load('/data/questions/' + med + '/' + std + '/' + s + '.js')));
     CL.bankLoaded = CL.bankLoaded || {};
-    CL.bankLoaded[med] = files.length > 0 && ok.every(Boolean);
-    return CL.bankLoaded[med];
+    CL.bankLoaded[key] = files.length > 0 && ok.every(Boolean);
+    return CL.bankLoaded[key];
   };
   /* All questions this student can practise (medium + Std), optionally for one subject / level. */
   CL.pool = function (opt) {
     const o = opt || {}, prof = CL.state.profile || {}, med = CL.bankMedium();
-    return (window.CL_BANK || []).filter((q) => (q.med || 'en') === med && (q.std == null || String(q.std) === prof.std) &&
+    return (window.CL_BANK || []).filter((q) => (q.med || 'en') === med && String(q.std) === String(prof.std) &&
       (!o.s || q.s === o.s) && (!o.d || q.d === o.d) && (!o.ids || o.ids.includes(q.id)));
   };
   /* Notes and syllabus of one subject for this student's medium and Std (null until loaded / not given yet). */
   CL.notesFor = (s) => (window.CL_NOTES || {})[CL.bankMedium() + '|' + s + '|' + ((CL.state.profile || {}).std || '')] || null;
-  CL.byId = (id) => (window.CL_BANK || []).find((q) => q.id === id);
+  // A question in both the Std 11 and Std 12 files has one id: prefer this student's Std copy.
+  CL.byId = (id) => { const all = (window.CL_BANK || []).filter((q) => q.id === id); return all.find((q) => String(q.std) === stdOf()) || all[0]; };
 
   /* Small seeded random generator, so "Today's 10" stays the same set all day. */
   CL.rand = function (seed) {

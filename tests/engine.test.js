@@ -48,17 +48,17 @@ test('answer check: right index; an option with the same text as the answer also
   assert.equal(CL.isRight(dup, 4), false); assert.equal(CL.isRight(dup, -1), false);
   assert.equal(CL.isRight(dup, '0'), false); assert.equal(CL.isRight(dup, null), false); assert.equal(CL.isRight(null, 0), false);
 });
-test('every question in the English bank: 4 options, a valid answer, ids unique numbers', () => {
+test('every question in the English bank: 4 options, a valid answer, ids unique numbers within each Std', () => {
   const { CL, ctx } = load();
   const B = ctx.CL_BANK, ids = new Set();
   for (const x of B) {
-    assert.ok(Number.isInteger(x.id) && x.id > 0 && !ids.has(x.id), 'id ' + x.id); ids.add(x.id);
+    assert.ok(Number.isInteger(x.id) && x.id > 0 && !ids.has(x.std + '|' + x.id), 'id ' + x.id); ids.add(x.std + '|' + x.id);
     assert.equal(x.o.length, 4, 'options of ' + x.id);
     assert.ok(Number.isInteger(x.a) && x.a >= 0 && x.a < 4, 'answer of ' + x.id);
     assert.ok(CL.isRight(x, x.a));
-    assert.ok(['ac', 'bs', 'ec', 'st'].includes(x.s) && CL.DIFF.includes(x.d) && x.med === 'en' && [11, 12, null].includes(x.std), 'fields of ' + x.id);
+    assert.ok(['ac', 'bs', 'ec', 'st'].includes(x.s) && CL.DIFF.includes(x.d) && x.med === 'en' && [11, 12].includes(x.std), 'fields of ' + x.id);
   }
-  assert.equal(B.length, 2065);
+  assert.equal(new Set(B.map((x) => x.id)).size, 2065, 'all 2065 v35 questions');
 });
 
 /* ── Recording answers, XP ─────────────────────────────────────────── */
@@ -140,15 +140,16 @@ test('week dots run Monday to Sunday in India time', () => {
 });
 
 /* ── Question pools ────────────────────────────────────────────────── */
-test('pool: only the student\'s medium and Std (null = both Std); subject and level filters', () => {
+test('pool: only the student\'s medium and Std (separate Std 11 / Std 12 banks); subject and level filters', () => {
   const s = load(), { CL, ctx } = s;
   CL.state.profile = profile('11');
   const p11 = CL.pool();
-  assert.ok(p11.length > 0 && p11.every((x) => x.std === 11 || x.std === null));
+  assert.ok(p11.length > 0 && p11.every((x) => x.std === 11));
   CL.state.profile = profile('12');
   const p12 = CL.pool();
-  assert.ok(p12.every((x) => x.std === 12 || x.std === null));
-  assert.equal(p11.length + p12.length - ctx.CL_BANK.filter((x) => x.std === null).length, ctx.CL_BANK.length);
+  assert.ok(p12.length > 0 && p12.every((x) => x.std === 12));
+  assert.equal(p11.length + p12.length, ctx.CL_BANK.length);
+  assert.equal(CL.byId(p12[0].id).std, 12, 'byId gives this Std\'s copy');
   assert.ok(CL.pool({ s: 'st', d: 'hard' }).every((x) => x.s === 'st' && x.d === 'hard'));
   CL.state.profile = profile('12', 'gu');
   assert.equal(CL.pool().length, 0, 'Gujarati medium never gets English questions');
@@ -161,7 +162,7 @@ test("Today's 10: 10 questions for this Std, 3 easy / 4 medium / 2 hard / 1 extr
   const set = CL.todaySet();
   assert.equal(set.ids.length, 10); assert.equal(new Set(set.ids).size, 10);
   const qs = set.ids.map(CL.byId);
-  assert.ok(qs.every((x) => x.std === 12 || x.std === null));
+  assert.ok(qs.every((x) => x.std === 12));
   const by = {}; qs.forEach((x) => { by[x.d] = (by[x.d] || 0) + 1; });
   assert.deepEqual(by, { easy: 3, medium: 4, hard: 2, extreme: 1 });
 });
@@ -203,7 +204,7 @@ test("Today's 10: not built before the questions load; another student on the ph
   CL.bankLoaded = {};
   assert.equal(CL.todaySet(), null);
   assert.equal(s.get('cl_today10'), undefined, 'an empty set is never saved');
-  CL.bankLoaded = { en: true };
+  CL.bankLoaded = { 'en|12': true };
   const mine = CL.todaySet(); CL.todayMark(mine.ids[0]);
   CL.state.uid = 'u9';
   assert.equal(CL.todaySet().done, 0);
