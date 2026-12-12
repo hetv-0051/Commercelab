@@ -46,6 +46,51 @@
   };
   CL.shuffle = function (arr, rnd) { const a = arr.slice(), r = rnd || Math.random; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+  /* ── Option engine ─────────────────────────────────────────────
+     Each time a question is shown its options come in a new order, so a student learns the answer, not its letter.
+     - An option like "All of the above" / "None of these" (English or Gujarati) stays last; the others still move.
+     - If an option or the solution names another option by letter ("both (a) and (b)", "answer is (c)"),
+       the order is kept as printed: moving them would make the question wrong.
+     - Across one quiz the correct answer is spread evenly over A–D, and a question never shows its
+       answer at the same letter as the last time this student saw it. */
+  const PIN_LAST = /^\s*(all|none|both|neither)\s+of\s+(the\s+)?(above|these|them|this)\b|^\s*(all|none)\s+the\s+above|ઉપર(ના|નાં|ની|નું)?\s*(બધા|બધાં|તમામ|બંને|એક પણ નહિ|એકપણ નહીં|એક પણ નહીં|પૈકી એક પણ નહિ)|ઉપરોક્ત\s*(બધા|બધાં|તમામ|બંને|એક પણ)|^\s*(આપેલ\s*)?(બધા|બધાં|તમામ)\s*(જ\s*)?(વિકલ્પ|સાચા)|^\s*એક પણ નહિ/i;
+  const LETTER_REF = /\b(both|only|either)\s*\(?[a-d]\)?\s*(and|or|&)\s*\(?[a-d]\)?|\(\s*[a-d]\s*\)\s*(and|&)\s*\(\s*[a-d]\s*\)|\(\s*[a-d]\s*\)\s*(અને|તથા)\s*\(\s*[a-d]\s*\)|\([અબકડ]\)\s*(અને|તથા)\s*\([અબકડ]\)/i;
+  const SOL_LETTER = /\b(option|opt\.?|choice|answer is|ans\.?)\s*[:\-]?\s*\(?[a-dA-D]\)?(?![a-z])|^\s*\(?[a-dA-D]\)\s|વિકલ્પ\s*\(?[a-dઅબકડ]\)?/i;
+  CL.optPinned = (q) => (q.o || []).map((o) => PIN_LAST.test(String(o)));
+  CL.canShuffle = function (q) {
+    if (!q || !Array.isArray(q.o) || q.o.length < 2 || q.noShuf) return false;
+    if (q.o.some((o) => LETTER_REF.test(String(o)))) return false;
+    return !SOL_LETTER.test(String(q.sol || ''));
+  };
+  const LAST_KEY = 'cl_optpos', LAST_MAX = 3000;
+  let lastPos = null;
+  const lastGet = () => lastPos || (lastPos = CL.LS && CL.LS.get(LAST_KEY, null) || {});
+  const lastSave = () => { if (!CL.LS) return; const k = Object.keys(lastPos); if (k.length > LAST_MAX) for (const x of k.slice(0, k.length - LAST_MAX)) delete lastPos[x]; CL.LS.set(LAST_KEY, lastPos); };
+  /* Order (original option indexes) for one question. want = preferred position of the correct answer, or null. */
+  CL.optOrder = function (q, want, rnd) {
+    const n = (q && q.o || []).length, idx = [...Array(n).keys()];
+    if (!CL.canShuffle(q)) return idx;
+    const r = rnd || Math.random, pin = CL.optPinned(q);
+    const free = idx.filter((k) => !pin[k]), fixed = idx.filter((k) => pin[k]);
+    if (pin[q.a] || free.length < 2) return CL.shuffle(free, r).concat(fixed);
+    const prev = lastGet()[q.id];
+    let at = want != null && want < free.length && want !== prev ? want : null;
+    if (at === null) { const ok = [...Array(free.length).keys()].filter((k) => k !== prev); at = ok[Math.floor(r() * ok.length)]; }
+    const rest = CL.shuffle(free.filter((k) => k !== q.a), r);
+    rest.splice(at, 0, q.a);
+    return rest.concat(fixed);
+  };
+  /* Orders for a whole quiz: correct answers spread evenly over the letters, in a random sequence. */
+  CL.quizOrders = function (list, rnd) {
+    const r = rnd || Math.random, slots = [];
+    while (slots.length < list.length) slots.push(...CL.shuffle([0, 1, 2, 3], r));
+    const out = list.map((q, i) => CL.optOrder(q, (q.o || []).length >= 4 ? slots[i] : null, r));
+    const lp = lastGet();
+    list.forEach((q, i) => { if (q && q.id != null && CL.canShuffle(q)) lp[q.id] = out[i].indexOf(q.a); });
+    lastSave();
+    return out;
+  };
+
   /* Today's 10: across all subjects, questions not seen before first, a mix of levels (3 easy, 4 medium, 2 hard,
      1 extreme when available). Same set all day for this student. doneIds = the ones already answered today. */
   const WANT = { easy: 3, medium: 4, hard: 2, extreme: 1 };

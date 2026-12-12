@@ -1,7 +1,7 @@
 /* Question screen (Section A). Two modes:
    practice — answer shows at once, with the explanation one tap away; time counts up.
    test     — timed; answers can be changed; nothing is shown until Submit (or time runs out).
-   No negative marking. Options are shown in a shuffled order. */
+   No negative marking. Options come in a new order each time (CL.optOrder in cl-bank.js). */
 'use strict';
 (function () {
   const $ = (id) => document.getElementById(id);
@@ -13,7 +13,7 @@
     if (!list.length) return CL.toast(t('noQuestions'), 'error');
     const o = opt || {};
     Q = { list, i: 0, kind, label, mode: o.test ? 'test' : 'practice', secs: o.secs || 0, start: Date.now(), xp: 0,
-      picks: [], done: [], showSol: false, wrongBySubj: {}, order: list.map((q) => CL.shuffle(q.o.map((_, k) => k))) };
+      picks: [], done: [], showSol: false, wrongBySubj: {}, order: CL.quizOrders(list) };
     CL.showOverlay('quiz-screen');
     clearInterval(tick); tick = setInterval(clock, 1000); clock();
     draw();

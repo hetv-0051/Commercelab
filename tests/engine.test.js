@@ -303,3 +303,35 @@ test('v35 progress on the phone is brought over once (OCM → BS, SPCC dropped)'
   assert.deepEqual(s.plain(CL.state.pendingProfile), { name: 'Meera', std: '11', medium: 'gu', city: '' });
   assert.equal(CL.importV35Local(), false, 'only once');
 });
+
+/* ── Option engine ─────────────────────────────────────────────────── */
+test('options: every order keeps all options, and the answer is still found by its index', () => {
+  const { CL } = load();
+  for (let i = 0; i < 200; i++) {
+    const x = q(i, 'ac', 'easy', { a: i % 4 }), ord = CL.optOrder(x);
+    assert.deepEqual(ord.slice().sort(), [0, 1, 2, 3]);
+    assert.ok(CL.isRight(x, ord[ord.indexOf(x.a)]));
+  }
+});
+test('options: "All of the above" / Gujarati "ઉપરના બધા" stay last; letter references are never moved', () => {
+  const { CL } = load();
+  const all = q(1, 'ac', 'easy', { o: ['x', 'y', 'z', 'All of the above'], a: 3 });
+  const gu = q(2, 'ac', 'easy', { o: ['x', 'y', 'z', 'ઉપરના બધા'], a: 0 });
+  const ref = q(3, 'ac', 'easy', { o: ['x', 'y', 'Both (a) and (b)', 'z'], a: 2 });
+  const sol = q(4, 'ac', 'easy', { sol: 'Answer is (c) because…', a: 2 });
+  for (let i = 0; i < 50; i++) {
+    assert.equal(CL.optOrder(all)[3], 3);
+    assert.equal(CL.optOrder(gu)[3], 3);
+    assert.deepEqual(CL.optOrder(ref), [0, 1, 2, 3]);
+    assert.deepEqual(CL.optOrder(sol), [0, 1, 2, 3]);
+  }
+});
+test('options: answers spread evenly over A–D in a quiz, and never at the same letter as last time', () => {
+  const { CL } = load();
+  const list = Array.from({ length: 40 }, (_, i) => q(i + 1, 'ac', 'easy', { a: 0 }));
+  const first = CL.quizOrders(list), count = [0, 0, 0, 0];
+  first.forEach((o, i) => count[o.indexOf(list[i].a)]++);
+  assert.deepEqual(count, [10, 10, 10, 10]);
+  const again = CL.quizOrders(list);
+  again.forEach((o, i) => assert.notEqual(o.indexOf(list[i].a), first[i].indexOf(list[i].a)));
+});
