@@ -1,5 +1,6 @@
 # Economics Std 12, English medium. Source: GSEB textbook (single part).
 # The textbook has no answer key: each MCQ answer was checked against the chapter text. MCQs whose answer the text does not settle are left out (ch5 Q1, Q6; ch11 Q2).
+# Q#n keeps the textbook's exercise number n where an earlier MCQ is left out (same id in both mediums).
 # B question = answer from the textbook (Glossary or the page shown)   A abbreviation = meaning (as expanded in the textbook)
 CH 1 | Graphs in Economics | 1 | 1
 T Meaning of a diagram and a graph
@@ -85,7 +86,7 @@ T * Nature of poverty: absolute poverty and poverty line, relative poverty
 T * Indicators of poverty: malnutrition, life expectancy and infant mortality, literacy, toilets, housing
 T * Causes of poverty: economic and social reasons
 T * Measures to reduce poverty
-Q What amount of rupees are decided by Tendulkar committee in the year 2011-12 for deciding poverty line in urban areas ? | 816 | 916 | 1000 | 2000 | c
+Q#2 What amount of rupees are decided by Tendulkar committee in the year 2011-12 for deciding poverty line in urban areas ? | 816 | 916 | 1000 | 2000 | c
 Q Which state has the lowest poverty in the year 2013 in India ? | Gujarat | Rajasthan | Goa | Bihar | c
 Q According to the estimate for the year 2011-12, which of the following states falls in the category of 30-40% poverty ? | Punjab | Jammu & Kashmir | Karnataka | Odisha | d
 Q What is the percentage of malnourished people in India in 2014-16 ? | 23.7 | 15.2 | 11.2 | 20.5 | b
@@ -195,7 +196,7 @@ T * Migration: meaning, types, causes and effects
 T * Urbanisation: meaning, positive and negative effects
 T * Infrastructural services: education, health, electricity, railways, petroleum
 Q In which year were economic reforms introduced in India ? | 1990 | 1991 | 1999 | 2008 | b
-Q By 2050, how much of the world population will be in cities ? | 1/2 | 1/4 | 2/3 | 3/4 | c
+Q#3 By 2050, how much of the world population will be in cities ? | 1/2 | 1/4 | 2/3 | 3/4 | c
 Q In which year was the definition of an urban area liberally given ? | in 1991 | in 1981 | in 1971 | in 1951 | d
 Q Approximately, what was the percentage of population living in cities in 2011 ? | 20 % | 32 % | 35 % | 25 % | b
 Q Which age group of children are eligible for compulsory and free education according to the Indian Constitution ? | 4-14 yrs | 5-15 yrs | 6-14 yrs | 7-15 yrs | c

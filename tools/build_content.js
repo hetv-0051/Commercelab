@@ -18,7 +18,11 @@ function parse(file) {
     if (!raw.trim() || raw.startsWith('#')) return;
     if (dg && /^ {2}/.test(raw)) { const depth = (raw.match(/^ */)[0].length / 2) - 1; dg.lines.push([depth, raw.trim()]); return; }
     dg = null;
-    const [tag, ...rest] = raw.split(' '), body = rest.join(' ').trim();
+    let [tag, ...rest] = raw.split(' '), body = rest.join(' ').trim();
+    // "Q#n ..." keeps the textbook's own exercise number n, so the same question gets the same id in
+    // both mediums even when one edition drops or adds a question
+    let num = 0;
+    if (/^Q#\d+$/.test(tag)) { num = +tag.slice(2); tag = 'Q'; }
     if (tag === 'A') {                       // abbreviation (for the whole subject)
       const k = body.indexOf(' = ');
       if (k < 0) throw new Error(at + 'A needs: short form = full form');
@@ -42,7 +46,9 @@ function parse(file) {
       const p = body.split(/(?<!\\)\|/).map((x) => x.replace(/\\\|/g, '|').trim());
       if (p.length === 6) p[5] = p[5].toUpperCase();
       if (p.length !== 6 || !/^[ABCD]$/.test(p[5]) || p.slice(0, 5).some((x) => !x)) throw new Error(at + 'Q needs: question | A | B | C | D | answer letter');
-      ch.mcq.push({ q: p[0], o: p.slice(1, 5), a: 'ABCD'.indexOf(p[5]) }); return;
+      const n = num || (ch.mcq.length ? ch.mcq[ch.mcq.length - 1].n + 1 : 1);
+      if (ch.mcq.some((m) => m.n === n)) throw new Error(at + 'MCQ number ' + n + ' used twice in this chapter');
+      ch.mcq.push({ n, q: p[0], o: p.slice(1, 5), a: 'ABCD'.indexOf(p[5]) }); return;
     }
     if (tag === 'B') {
       const k = body.indexOf(' = ');      // "B question" alone: the textbook gives no answer, so none is shown
@@ -77,8 +83,8 @@ for (const med of ['en', 'gu']) {
     if (!SUBJ.includes(s)) throw new Error(f + ': unknown subject');
     const data = parse(path.join(dir, f));
     const qs = [];
-    for (const ch of data.chapters) ch.mcq.forEach((m, k) => {
-      qs.push({ id: (med === 'gu' ? 1000000 : 0) + ID_BASE[s] + Number(String(std) + String(ch.n).padStart(2, '0') + String(k + 1).padStart(2, '0')), s, med, std, sec: 'A', d: 'medium', q: m.q, o: m.o, a: m.a, src: 'textbook', ch: ch.n, imp: true });
+    for (const ch of data.chapters) ch.mcq.forEach((m) => {
+      qs.push({ id: (med === 'gu' ? 1000000 : 0) + ID_BASE[s] + Number(String(std) + String(ch.n).padStart(2, '0') + String(m.n).padStart(2, '0')), s, med, std, sec: 'A', d: 'medium', q: m.q, o: m.o, a: m.a, src: 'textbook', ch: ch.n, imp: true });
     });
     const name = s + '-tb';
     fs.mkdirSync(path.join(ROOT, 'data/questions', med, String(std)), { recursive: true });
