@@ -1,0 +1,523 @@
+# OCM (BS) Std 11, English medium. Source: GSEB textbook "Organisation of Commerce and Management, Std.11".
+# Format: see content/en/bs12.txt. MCQ answers are the textbook's own answer key printed after each exercise. Section B answers are from the chapter text or its "What did you learn in this chapter" summary (page shown). Q#n = the textbook's own exercise number.
+CH 1 | Nature, Purpose and Scope of Business | 1
+T Economic and non-economic activity; difference
+T * Business: meaning, definition, characteristics
+T * Objectives of business: economic and social
+T * Business risks and their causes
+T * Profession and employment; comparison of business, profession and employment
+T * Trade, commerce and industry; types of trade; classification of industries
+Q#1 What is the objective of economic activity ? | Service | Financial return | Love | Emotion | b
+Q#2 What is necessary to continue the business ? | Non-economic activity | Service to country | Profit | Re-export | c
+Q#3 Which is the yard stick for the efficiency of business ? | Profit | Management | Production | Sales | a
+Q#4 Which utility is created when finished goods are manufactured from the raw material ? | Place | Time | Economic | Form | d
+Q#5 With what is the objective of benefit of maximisation of wealth of business connected ? | Manager | Employee | Owner | Customer | c
+Q#6 What is the reward of employment ? | Salary | Fees | Profit | Capital | a
+Q#7 What type of activity is trade ? | Economic | Non-economic | Religious | Social | a
+Q#8 What is meant by production by adding utility to the natural wealth ? | Trade | Auxiliary services | Commerce | Industry | d
+Q#9 Which types of industries are agriculture, animal-husbandry, fisheries ? | Primary | Secondary | Tertiary | Capital intensive | a
+Q#10 Which type of economic activity is performed by a government servant getting salary in return of his work ? | Business | Profession | Employment | Commerce | c
+B What is an economic activity ? = An activity carried out with the objective of economic benefit or monetary consideration. (p. 9)
+B Which utility is created when goods are carried from the place of production to the consumer ? = Place utility. (p. 3)
+B What is profession ? = A person with specialised skill, knowledge, training and professional education renders services and in return receives fees; it is called profession, e.g. chartered accountant, doctor. (p. 5)
+B What is employment ? = Employment means job: an economic activity performed in return for a fixed salary where work is assigned as per the contract, e.g. a teacher in a school. (p. 5)
+B What is required to be a professional ? = Specialised knowledge, skill, training and professional education, and membership of the respective professional association. (p. 5)
+B What is trade ? = Exchange of commodity or service in return of commodity, service or money with the motive of profit between two persons is called trade. (p. 6)
+B With what is primary industry connected ? = With sea, land and air; production relies on nature, e.g. agriculture, animal husbandry, poultry (land) and fisheries (sea). (p. 8)
+B Which industry is helpful to primary industry and secondary industry ? = Tertiary industry. (p. 8)
+B Why can business be called an economic activity ? = Because it is a legal activity undertaken with the motive of making profit through earnings. (pp. 2-3)
+B State any two characteristics of employment. = (1) Fixed salary is paid at fixed intervals in return of physical or mental work (2) it is a dependent activity, performed under the control of the employer as per the contract; no capital investment is made by the employee. (p. 5)
+B What is the objective of social responsibility of business ? = To take care of the interests of the different groups of society associated with business, such as owners, employees, customers, creditors and government, and to abide by laws on environment, employees' welfare, factories and consumer protection. (p. 4)
+B What is economic and non-economic activity ? Explain with illustration. = Economic activity is carried out for economic benefit or monetary consideration (business, profession, employment). Non-economic activity is without the objective of monetary return, motivated by service to country or society, e.g. social service by a social worker, nursing by a mother for her children, volunteers in relief camps. (pp. 2, 9)
+B Explain the meaning of profession and state its characteristics. = A person with specialised skill, knowledge, training and professional education renders services for fees. Characteristics: (1) specialised knowledge and professional education (2) fees for services (3) primary objective is service (4) independent activity (5) no relation with production (6) code of conduct of the professional association (7) uncertain monetary return. (p. 5)
+B Explain the difference between trade and commerce. = (1) Meaning: trade is exchange of goods or services for money; commerce includes trade and auxiliary services (2) scope: trade is limited, commerce is wider and includes trade (3) parties: in trade they are mostly known and near each other; in commerce they may be at distant places and unknown. (p. 8)
+B What is business ? State the objectives of business. = "Business means any legal economic activity with the motive of profit." Objectives: (A) economic: profit, maximisation of wealth, others (growth, market expansion, use of resources, modern technology); (B) social: social responsibility, employment opportunities, quality goods and services, fair trade practices, others. (pp. 2-4)
+B Explain the characteristics of business. = (1) Objective of profit (2) exchange of goods and services (3) risk and uncertainty (4) creation of form, place and time utility (5) continuance of activity (6) requirement of money (7) economic activity. (pp. 2-3)
+B What is business risk ? State the causes of business risk. = Uncertainty of profit or risk of loss in business; risks are natural or man-made. Causes: (1) change in technology (2) threat of substitute products (3) competition (4) legislation (5) uncertainty of demand (6) physical risk. (pp. 4-5)
+B Distinguish between business, profession and employment. = (1) Nature of work: goods and services supplied / services for fees / work as per contract (2) qualifications: none essential / education and training essential / as per job (3) reward: profit / fees / salary (4) capital: as per business / limited / none (5) risk: uncertain profit and loss / non-receipt of fees / less risk (6) code of conduct: legal provisions / professional association / agreement (7) transfer of ownership: possible / not possible / no title. (p. 6)
+B Give the meaning of industry and state its types. = A process of converting raw material into finished goods by adding utility to satisfy human needs is industry. Types: (1) primary (connected with sea, land and air) (2) secondary (natural wealth processed by machines and technology) (3) tertiary (makes products more consumable and gives services like banking, insurance, transport). (p. 8)
+B State the types of trade. = (1) Internal trade (wholesale and retail) within the boundaries of a country (2) international trade between two countries (import, export and re-export trade). (p. 7)
+CH 2 | Business Services-1 | 12
+T * Insurance: meaning, principles (utmost good faith, indemnity, insurable interest, subrogation)
+T * Types of insurance: life (whole life, endowment) and general (transit, fire, other)
+T Privatisation of insurance; IRDA
+T * Postal services: posts, parcels, speed post, savings schemes, money order
+T * Godown / warehouse: meaning and types
+T * Transportation services: types
+A IRDA = Insurance Regulatory and Development Authority
+A V.P.P. = Value Payable Post
+A N.S.C. = National Savings Certificate
+A K.V.P. = Kisan Vikas Patra
+A P.P.F. = Public Provident Fund
+A M.I.S. = Monthly Income Scheme
+A IMO = Instant Money Order
+A EMO = E-Money Order
+A BRTS = Bus Rapid Transit System
+Q#1 Which of the following principle is not an insurance principle ? | Principle of Utmost Good Faith | Principle of Indemnity | Principle of Insurable Interest | Principle of Profit | d
+Q#2 Which type of insurance is ancient and widely prevalent ? | Goods Transit Insurance | Marine Insurance | Air Insurance | Rail/Road Insurance | b
+Q#3 How much can Foreign Insurance Companies invest in Indian insurance companies (as per the textbook) ? | 25 % | 49 % | 74 % | 100 % | b
+Q#4 How much amount is paid for Kisan Vikas Patra on maturity ? | Double | Triple | Four Times | Five Times | a
+Q#5 Which type of insurance involves highest risk, out of the following ? | Goods transport Insurance | Marine Insurance | Air Insurance | Rail/Road Insurance | c
+Q#6 In which type of money order service does money not reach to the doorstep of the receiver ? | Ordinary Money Order | Instant Money Order (IMO) | E-Money Order | Special Money Order | b
+B What is insurance ? = A written contract between two parties through which the insuree pays premium and gets an undertaking from the insurer that he will be compensated for the financial loss as per the risk covered and the amount decided. (p. 12)
+B What is insurance policy ? = An insurance contract in a written form is known as insurance policy. (p. 12)
+B What is life insurance ? = Insurance in which the insurance company pays a pre-decided sum to the legal heir on the death of the insured (whole life) or to the insuree at the end of the policy period or to the heir on his death (endowment), against periodic premium. (p. 14)
+B Give the meaning of general insurance. = Insurance other than life insurance, which compensates for loss or damage to goods and property: goods transportation insurance, fire insurance and other general insurance. (p. 14)
+B State the fastest mode of transportation. = Airways. (p. 18)
+B Give the meaning of warehouse. = Godown (warehouse) is a service where products are stored so that their basic nature and quality are preserved with minimum change; it creates time utility. (p. 17)
+B What is multiple unit train ? = A train in which many coaches or all coaches have fuel engines. (p. 18)
+B State the principles of insurance. = (1) Principle of utmost good faith (2) principle of indemnity (3) principle of insurable interest (4) principle of subrogation. (p. 19)
+B Give a list of types of general insurance. = (A) Goods transportation insurance: marine, air, rail/road (B) fire insurance (C) other general insurance: e.g. health (mediclaim), accident, vehicle, third party, theft, animal, group, sports, credit, fidelity, natural calamities, employees' compensation insurance. (pp. 13-14)
+B Life insurance does not apply the loss-compensation principle. Why ? = Life is precious and no price can be decided for it; the insuree decides the value of his life, so the principle of indemnity cannot be applied at death and the full contracted amount is paid. (pp. 13-14)
+B Write a note on health insurance. = Mediclaim or medical insurance compensates for the huge medical expenses incurred by a person in the event of a health problem, against periodical premium paid to an insurance company. (p. 14)
+B Write a note on Public Provident Fund scheme. = Any individual can open a PPF account for 15 years with a minimum of ₹ 500 per annum; it can be extended by 5 years each time, cannot be closed before 15 years, deposits are exempt from income tax, and on death the amount goes to the nominee. (p. 16)
+B For what kind of products is pipeline transit most suitable ? = For liquid or gaseous products like fluid waste, water, petroleum and natural gas. (p. 19)
+B What is the principle of utmost good faith ? = The parties to an insurance contract must have mutual and complete faith and give all information that may affect the contract, even if not asked; if it is broken the policy becomes null and void, premium is not returned and the right of compensation is lost. (pp. 12-13)
+B Explain principle of indemnity. = The insuree gets only compensation for the actual loss and cannot earn profit. If the product is insured below its value, compensation is proportionate (e.g. value ₹ 5 lakh, insured ₹ 3 lakh, loss ₹ 2 lakh: compensation ₹ 1,20,000). It does not apply to life insurance. (p. 13)
+B Explain the principle of insurable interest. = The insuree must have financial interest in the product insured, e.g. the owner of a house has insurable interest in it, but a tenant does not. (p. 13)
+B "Insurance does not remove risk, but it compensates for the loss resulting from the risk." Justify. = Insurance cannot prevent the risk from happening; under the contract the insurer only compensates the insuree for the financial loss caused by that risk, as per the amount insured and the principle of indemnity. (pp. 12-13)
+B "Godown creates time utility." Discuss. = Every product cannot be sold or consumed immediately after production; goods with seasonal demand are produced throughout the year, stored in godowns with their quality preserved, and supplied when demanded. Thus godowns create time utility. (p. 17)
+B What are special godowns ? Explain with examples. = Godowns for products needing special care, treatment and maintenance, e.g. underground tanks for petroleum, special bricks for poisonous chemicals, cold storage for fruits, milk and vegetables, and storage for explosives, crackers and cooking gas. They are expensive and safety laws must be followed. (p. 18)
+B State and explain the types of life insurance. = (a) Whole life insurance: on the death of the insured a pre-decided sum is paid to the legal heir; premium is paid throughout life. (b) Endowment insurance: the policy amount is paid to the insuree at the end of the policy period, or to the legal heir on his death; premium is paid till the policy duration. (p. 14)
+B Write a note on Insurance Regulatory and Development Authority. = IRDA, set up in 1999, is a supreme autonomous legal institution that manages regulatory and development activities in insurance. The IRDA Act opened insurance to private and foreign companies (26%, raised to 49% in 2015). Objectives: more choice for policy holders, healthy competition and lower premium, mobilise resources, self-discipline among insurers, complaint redressal. (p. 15)
+B Show the classification of warehouses. = (A) Ownership: private and public godowns (B) payment of customs duty: customs duty paid godown and bonded godown (C) usefulness: general and special godowns. (p. 17)
+B What is a bonded godown ? = A godown storing imported goods on which customs duty has not been paid, located near ports and borders; it helps re-export by classification and repacking without changing the basic nature of the product. (p. 18)
+B State the types of transportation. = (1) Human operated (2) animal operated (3) airways (4) land transport: railways and roadways (5) waterways (6) pipeline. (pp. 18-19)
+CH 3 | Business Services-2 | 22
+T Bank: meaning and origin of the word
+T * Functions of bank: main and subsidiary
+T * Types of bank account: savings, current, recurring, fixed deposit
+T * Services of bank: draft, banker's cheque, RTGS, NEFT, overdraft, cash credit, loan
+T * E-banking: internet, core banking, mobile banking
+T ATM, credit card, debit card
+A RBI = Reserve Bank of India
+A ATM = Automated Teller Machine
+A KYC = Know Your Customer
+A DEMAT = Dematerialized
+A RTGS = Real Time Gross Settlement
+A NEFT = National Electronic Fund Transfer
+A IFSC = Indian Financial System Code
+A DNS = Different Net Settlement
+A CORE = Centralised Online Realtime Exchange
+A PIN = Personal Identification Number
+A IDRBT = Institute for Development and Research on Banking Technology
+Q#1 In which kind of account generally interest is not paid on the deposit ? | Savings account | Current account | Recurring account | Fixed deposit account | b
+Q#2 In which kind of account is it compulsory to deposit certain amount at certain time ? | Savings account | Current account | Recurring account | Fixed deposit account | c
+Q#3 In which kind of account does the bank give maximum rate of interest on the deposited amount ? | Current account | Fixed deposit account | Recurring account | Savings account | b
+Q#4 What is the name of the central bank (Monetary Authority) of India ? | State Bank of India | Central Bank of India | Reserve Bank of India | Bank of India | c
+Q#5 What is the facility of overdraft for a certain period called ? | Pay order | Cash credit | Demand draft | Over draft | b
+Q#6 What type of cheque is used by the bank to repay its debts ? | Traveller's cheque | Pay-order | Demand draft | Cash credit | b
+Q#7 Which facility of bank can be used against the risk of cash in travelling ? | Demand draft | Cheque | Pay-order | Traveller's cheque | d
+Q#8 Minimum how much amount can be transferred through RTGS ? | Any amount | 2 lakh | 5 lakh | 50,000 | b
+Q#9 In which kind of transaction does the central bank transact as per batch ? | NEFT | RTGS | CORE Banking | Call Money | a
+Q#10 How do the banks transact with one another to solve the problems of fund/money occurring at certain time ? | Call money | Pay-order | Over draft | Cash credit | a
+# Q11 (minimum amount through NEFT) left out: the key gives "2 lakh", but the chapter text (p. 26) says NEFT has no limit on minimum amount.
+Q#12 Which card is issued to the customer by the bank on the basis of his credit ? | Debit card | Credit card | Letter of credit | Demand draft | b
+B Write the meaning of 'Bank'. = According to the Reserve Bank of India, "Bank is an institute which collects deposits in order to lend them with condition to return it at the end of the fixed term or whenever it is demanded." (p. 22)
+B Which kind of account can be opened in the name of a business unit ? = Current account. (p. 25)
+B In which kind of account is the number of withdrawal transactions limited up to a certain limit ? = Savings account. (p. 25)
+B How much amount can be transacted in cash through NEFT ? = ₹ 50,000 or less, by depositing cash in the bank. (p. 26)
+B Within how much time is money transferred through NEFT ? = Money is credited to the receiver's account on the same day or within 48 hours. (p. 26)
+B In which kind of card can only the amount available in the account be spent ? = Debit card. (p. 28)
+B What is overdraft ? = When a current account holder (businessman) is given the facility to withdraw more money than the credit balance of his account, for a pre-determined limit and short duration, it is called bank overdraft; interest is paid only on the overdraft amount. (pp. 23, 26)
+B What is cash credit ? = A loan to a businessman for growth of his business considering the stock and due collection of money, with the stock of goods under hypothecation of the bank; it is overdraft for a pre-determined duration. (pp. 23, 27)
+B Define 'Traveller's cheque'. = A cheque obtained to avoid losing cash or getting it stolen during travel; the holder can withdraw money from another outstation bank or a foreign bank branch by signing as per his specimen signature. It is reliable and transferable. (p. 24)
+B Give two examples of non-financial transactions done through e-banking. = Getting account statement, cheque book request, PIN change, stop payment request. (p. 27)
+B Explain credit card, debit card and ATM. = Credit card: issued with a pre-decided limit after the bank studies the person's credit; purchases are paid by the bank and the card holder settles the statement within the prescribed time. Debit card: payment is debited from the card holder's account and only the available balance can be spent. ATM (Automated Teller Machine): the account holder withdraws money within daily limits using an ATM card and secret PIN. (p. 28)
+B Write a short note on call money. = When a bank faces shortage of money for a very short time, even less than 24 hours, unused money of another bank is provided to it through an agency appointed by the RBI; the amount received instantly is called call money, and the interest rate decided by demand and supply is the call money rate. (p. 24)
+B Write a short note on core banking. = CORE means Centralized Online Real-time Exchange. All branches of the bank are connected to a centralized server where all accounts are updated in real time, so an account holder can transact from any branch; he becomes the customer of the bank, not of a branch. Time and expenses are reduced. (pp. 27-28)
+B Write a short note on RTGS. = Real Time Gross Settlement: an RTGS member bank transfers money to another member bank anywhere in India, debited or credited in real time and gross settlement; both need IFSC code (11-digit alphanumeric, given by IDRBT, Hyderabad). Amounts of ₹ 2 lakh or more are transferred the same day; commission is charged from the sender only. (p. 26)
+B Write a short note on NEFT. = National Electronic Fund Transfer: an NEFT member bank transfers money online to another member bank using IFSC code; no minimum amount; transactions are settled batchwise through DNS, hourly by RBI; credited the same day or within 48 hours; ₹ 50,000 or less can be sent by cash; commission from the sender only. (p. 26)
+B Write a short note on M-banking. = Mobile banking allows financial transactions from anywhere through a mobile phone with internet: knowing balance, paying bills and taxes, transferring money, without going to the bank. The bank gives Login ID and password on application; security rules must be followed. (p. 28)
+B Explain: "The account holder is not the customer of a particular branch of the bank but of the bank." = Under core banking all branches are connected to a centralized server updated in real time, so the account holder can withdraw, deposit or do any transaction from any branch of the bank, not only his home branch. (pp. 27-28)
+B Explain functions of bank. = Main functions: (1) accept deposits (2) lend money: loans, overdraft, cash credit (3) invest money, e.g. in government securities (4) inter-banking transactions (call money). Subsidiary functions: (1) look after customers' financial transactions (2) foreign exchange transactions (3) letter of credit (4) traveller's cheque (5) demand draft (6) credit information (solvency certificate) (7) underwriting (8) ATM, DEMAT, safe deposit vault. (pp. 23-25)
+B Explain the types of bank account. = (1) Savings account: fixed interest, cheque book and ATM, minimum balance, limited withdrawals (2) current account: for individuals or business units, normally no interest, unlimited transactions (3) recurring account: certain amount deposited every month, interest higher than savings and lower than fixed deposit (4) fixed deposit: money kept for a fixed term, highest interest, reduced interest on premature withdrawal. (p. 25)
+B What is a demand draft ? = A cheque written by a bank in favour of its own branch or associate bank, ordering payment to the person named in it; it is a secured medium for sending money and, unlike a cheque, never bounces. (pp. 24-26)
+B What is pay order (banker's cheque) ? = A cheque issued by the bank against the payment accepted by it, which can be encashed only in the same city. (p. 26)
+B What is letter of credit ? = A letter written by one bank to another bank ensuring payment of a certain amount at a certain time by the person mentioned in it, after collecting deposit or guarantee from him; the bank earns commission. (p. 24)
+CH 4 | Communication, E-Commerce and Outsourcing | 32
+T Communication: meaning, definition and process
+T Meaning of internet and types of computer network
+T * E-commerce: meaning and scope (B2C, B2B, C2C, C2B)
+T Tools for e-commerce, online transactions, mode of payment
+T * Safety and security of online transactions
+T * Outsourcing: BPO and KPO
+A LAN = Local Area Network
+A CAN = Campus Area Network
+A MAN = Metropolitan Area Network
+A WAN = Wide Area Network
+A WWW = World Wide Web
+A COD = Cash On Delivery
+A BPO = Business Process Outsourcing
+A KPO = Knowledge Process Outsourcing
+Q#1 By which process is the customer provided the facility of purchase and sale by bidding for the product ? | Business to Customer | Business to Business | Customer to Customer | Customer to Business | c
+Q#2 Railway tickets are available from any place. Which network facilitates this ? | Enterprise WAN | LAN | MAN | CAN | a
+Q#3 Business units allot their works to an outside institution. This is known as : | E-Commerce | Outsourcing | E-mail | Net-banking | b
+Q#4 The process by which the whole process of understanding is created in the mind of the other person is known as : | Message | Communication | E-mail | E-Commerce | b
+Q#5 To type the message on computer screen and communicate with the help of computer through the internet is known as : | E-Commerce | Fax | Intranet | E-mail | d
+Q#6 The commercial transaction and distribution done with the help of electronic machines and media is known as : | Intranet | E-Commerce | E-mail | Internet | b
+Q#7 What is known as the 'super highway' of information ? | Internet service | Banking service | E-Commerce | Outsourcing | a
+B What is communication ? = Exchange of information, ideas, emotions, feelings or instructions between two or more persons; it is a two-way process of sending information from a source to the target. (pp. 32, 41)
+B Define communication. = Communication means exchange of thoughts, opinions and information through speech, writing or signs. (p. 32)
+B What is verbal communication ? = When messages are transmitted through words, i.e. by use of language, in written or oral form, it is verbal communication. (p. 32)
+B What is non-verbal communication ? = Passing information without using words: through signals, physical expressions, gestures, postures, facial and eye expressions, or in an artistic way such as music, dance, pictures, maps, cannon salute, siren. (p. 32)
+B Explain the steps of the communication process. = (1) Creation of message (oral, written, verbal or non-verbal) (2) selection of medium (3) sending the message (4) receiving (accepting) the message (5) interpretation of the message (6) reply to the message. E.g. asking by telephone at what time after 8 pm a bus from Rajkot to Vadodara is available. (p. 33)
+B What is Enterprise WAN ? = A wide area network of the computers of a big organisation at various places, established for that organisation; it is known as Intranet, e.g. Indian Railways connects all its office computers this way. (p. 34)
+B What is computer network ? = When a group of computers is connected with hardware and software to share information and resources, it is called a network. (p. 34)
+B Give the full form of WWW. = World Wide Web. (p. 34)
+B What is Global WAN ? = A large network with no geographical boundaries, spread across countries and continents, one collective network of various organisations; it is called WWW (World Wide Web). (p. 34)
+B Give the meaning of internet. = The word internet comes from 'interconnection' and 'network'. Internet means a network of computers' networks which establishes communication with or without telephone cable or through satellite; it is the largest computer operated system in the world, also called the net, information super highway or cyber space. (pp. 34, 41)
+B Explain the four main types of computer network. = (1) LAN: computers at a certain place connected with or without wire (2) CAN: computers of a campus connected (3) MAN: computers of a city connected (4) WAN: computers connected globally without physical boundaries; WAN is Enterprise WAN or Global WAN. (p. 34)
+B Explain the three major functions of internet. = (1) Contact with other persons: e-mail and chat with anyone in the world (2) receiving information about any field easily and immediately (3) connection with other computer systems, e.g. online banking, railway tickets from any place, observation of GSHSEB exam centres. (p. 34)
+B Explain the steps of searching information on the internet. = (1) Select and open a browser (2) open a search engine by typing its website name (3) enter the required information in the search box (4) select a website from the list shown (5) open it to get the required information as text, images or video. (pp. 35-37)
+B Give the meaning of e-commerce. = Electronic commerce, in which trading (purchase, selling, advertisement, comparison of products, transfer of money) is done by electronic gadgets and media like internet, computer network, e-mail, credit and debit cards. (pp. 37, 41)
+B Explain the scope of e-commerce services. = (1) B2C: seller sells directly to the independent customer through a website, e.g. online shopping, online banking (2) B2B: both parties are traders; e-relationship with suppliers and distributors (3) C2C: customer sells directly to customer, e.g. e-auction sites (4) C2B: customer gets wide choice at reasonable price and decides terms of payment. Government to business, citizen and government are other arrangements. (p. 38)
+B Give the names of tools required for successful implementation of e-commerce. = (1) Website (2) computer with internet connectivity (3) credit card or debit card. (pp. 38-39)
+B What is a website ? = The address of a firm on the World Wide Web; not a physical address but an organised form of information provided by a firm and made available online. (p. 38)
+B Explain the steps of the process of online transaction. = Stages: pre-buying/selling (advertisement, information), conditions of buying/selling (price and terms), delivery of goods/payment. From the customer's view: (i) registration with personal details and a password (ii) placing the order using the shopping cart (iii) payment by cash on delivery, cheque, net banking, credit/debit card or digital cash. (p. 39)
+B What is shopping cart ? = A list of products selected by the buyer while shopping online. (p. 39)
+B How is payment made in e-commerce ? = By cash on delivery, cheque, net banking transfer, credit card or debit card, or digital cash. (pp. 39, 42)
+B Write a short note on digital cash. = A currency existing only in cyber space with no physical form; the customer pays the bank the same amount of real money, the bank sends special software, and the digital cash received in the customer's account can be used for online shopping. (p. 39)
+B Write a short note on safety and security of transactions. = Risks: (1) risk of transaction (order not placed, goods not received or of poor quality): verify identity and address at registration and buy from reliable websites (2) risk of data: virus or hacking can change or steal data; use anti-virus software (3) intellectual property and privacy: keep e-mail, account number and password confidential and change the password periodically. (p. 40)
+B What is virus ? = A computer programme that creates clones or replicas, damaging data in the computer system; it can stop the computer working or damage files or the whole system. (p. 40)
+B Give the meaning of outsourcing. = When miscellaneous work or a process is handed over by a business to another group as per contract for a prescribed time, it is called outsourcing. (p. 40)
+B What is BPO ? = Business Process Outsourcing: getting the contractual services of an external company or group to complete special work or processes of a company, e.g. call centres, data entry. (p. 40)
+B Explain the requirement of BPO. = (1) Cost cutting (2) focus on principal works of the company (3) benefit of efficiency (4) to cater to dynamic demand (5) increase in profit. (p. 40)
+B State the scope of BPO. = (1) Back office outsourcing: billing, purchases, data entry (2) front office outsourcing: customer oriented services like marketing and technical assistance. (p. 40)
+B Write the meaning of KPO. = Knowledge Process Outsourcing: outsourcing of knowledge based processes that need advanced knowledge and skill. BPO is work oriented while KPO is knowledge oriented. (p. 41)
+B Explain the requirement of KPO. = (1) Achievement of the best skills (2) maximum use of sources (3) solution of complex problems (4) special attention to principal functions (5) maximum use of money (6) reduction of expenditure (7) reduction in risk. (p. 41)
+B State the scope of KPO. = Business and market research, legal services, medical services, training and guidance, research and development, computer programming, animation and design. (p. 41)
+CH 5 | Forms of Business Organisation-1 | 44
+T * Sole proprietorship: meaning, characteristics, advantages, limitations
+T * Business run by Hindu Undivided Family (HUF)
+T * Partnership: meaning, characteristics, advantages, limitations
+T * Types of partners
+T Types of partnership firm
+T Registration of partnership firm and partnership deed
+A HUF = Hindu Undivided Family
+Q#1 Which is the oldest form of business enterprise ? | Sole proprietorship | Partnership | Co-operative society | Company | a
+Q#2 In which form are the owner, establisher and manager only one person ? | Joint enterprise | Government company | Co-operative society | Sole proprietor | d
+Q#3 By whom is the firm of a Hindu Undivided Family managed ? | Owner | Karta | Manager | Partner | b
+Q#4 In the firm of a Hindu Undivided Family, how does one get membership ? | By agreement | By birth | By investing capital | By managing | b
+Q#5 When did the Indian Partnership Act come into existence ? | 1932 | 1956 | 1960 | 2013 | a
+Q#6 What is the minimum number of partners in a partnership firm ? | 2 | 3 | 5 | 7 | a
+Q#7 What is the maximum number of members in a partnership firm at present (as per the textbook) ? | 20 | 30 | 15 | 50 | d
+Q#8 According to the Indian Partnership Act, registration of a partnership firm is ...... | Compulsory | Not compulsory | Not essential for interest | Not in the interest of the firm | b
+Q#9 Partnership created for doing business with a time limit means ...... | Firm with limited liability | Voluntary partnership | Inactive partnership firm | Partnership firm with time limit | d
+Q#10 The firm whose life span depends upon the wishes of the partners means ...... | Time limit partnership | Voluntary partnership | Nominee partnership | Inactive partnership | b
+B Who is called a sole proprietor ? = The one person who owns, manages and controls the firm, invests the capital and alone bears the profit and loss of the business. (p. 44)
+B Define sole proprietorship. = According to Louis and Henry, "Sole proprietorship is such a form of business organisation in which there is only one person at the top, who is responsible, who directs activities of business and bears the risk of failure only by himself." (p. 44)
+B How is the liability of the owner in sole proprietorship ? = Unlimited: if business funds are insufficient, creditors can claim the personal properties of the sole proprietor for payment of debts. (p. 45)
+B In sole proprietorship, how is unlimited liability harmful to the owner ? = If borrowings exceed business assets, the owner has to sell his personal properties to pay business debts, so he alone bears all the risk of business. (p. 46)
+B How is it possible to maintain secrecy in sole proprietorship ? = As only one person, the owner, has all authority, he can keep business transactions, accounts and key factors secret. (pp. 45-46)
+B What is unlimited liability ? = For payment of business debts, creditors can put claim on the personal properties of the owner (or partners) in a court of law, when business funds are insufficient. (p. 45)
+B Give the meaning of sole proprietorship and explain its characteristics. = A form in which the firm is owned, managed and controlled by one person. Characteristics: (1) easy to establish (2) capital invested by the owner (3) owner holds power of administration (4) freedom of work and quick decisions (5) unlimited liability (6) maintenance of secrecy (7) personal contact (8) centralisation of ownership and management. (pp. 44-45)
+B Explain the advantages of sole proprietorship. = (1) Easy establishment process (2) less capital (3) maintenance of secrecy (4) quick decisions (5) personal contact (6) flexibility (7) less tax burden (8) less legal restrictions. (pp. 45-46)
+B Explain the limitations of sole proprietorship. = (1) Limited capital (2) unlimited liability (3) short duration (ends on death, insolvency or insanity of the owner) (4) limited work capacity (5) possibility of wrong decisions (6) lack of advantage of large scale business. (p. 46)
+B Who is called Karta ? = The head (senior most person) of a Hindu Undivided Family, in whose hands the administration of the HUF firm lies. (p. 46)
+B In a Hindu Undivided Family, how is the liability of the Karta ? = The Karta's liability is unlimited, whereas the liability of other members is limited. (p. 47)
+B State the meaning of Hindu Undivided Family business and clarify its characteristics. = Business acquired by inheritance under Hindu law by a Hindu Undivided Family. Characteristics: (1) existence by law (2) management by the Karta (3) independent field of operation of the Karta (4) membership by birth (5) financial control with the Karta (6) Karta's liability unlimited, others' limited (7) business continues on death of the Karta or a member (8) difficulty in raising funds (9) on insolvency family members except minors are declared insolvent. (pp. 46-47)
+B Give the definition of partnership according to the Partnership Act 1932. = "Partnership is a relation between such persons, who have agreed to share the profit of business, which is run by all or by one person on behalf of all." (p. 47)
+B Give the meaning of partnership firm and list its characteristics. = A business system owned by more than one person, managed by all or by one or more on behalf of all, with results borne by all partners. Characteristics: (1) relation by agreement (2) simple establishment (3) registration not compulsory (4) minimum 2, maximum 50 partners (5) purpose to earn profit (6) capital as per deed (7) management by partners (8) unlimited liability (9) transfer of ownership only with consent of all (10) legal status under the 1932 Act (11) limited life span. (pp. 47-48)
+B How are decisions taken in a partnership firm ? = After discussion, noting the opinion of each partner, a decision is taken by consent in the interest of the business. (p. 48)
+B Who manages the partnership firm ? = All partners can manage the firm jointly, or any one or more partners as shown in the partnership deed. (p. 48)
+B Explain the advantages of partnership. = (1) Easy and less expensive establishment (2) efficient management (3) increase in goodwill and credit worthiness (4) more capital (5) division of labour (6) proper decisions (7) flexibility (8) protection of the interest of minority (9) direct relation with customers (10) decentralisation of economic power (11) less burden of income tax. (pp. 48-49)
+B Explain the limitations of partnership firm. = (1) Limited capital (2) unlimited liability (3) possibility of disagreement (4) difficulty in maintaining secrets (5) difficulty in share transfer (6) delay in decision making (7) short life span. (p. 49)
+B Who is an active partner ? = A partner who takes keen part in the management and gets his agreed share in profit and loss; for the activities of the firm he is an agent of the other partners. (p. 49)
+B Who is a sleeping (dormant) partner ? = A partner by the deed who bears profit or loss but does not take active part in management; his liability is unlimited like other partners. (pp. 49-50)
+B Who is called a nominal partner ? = A well-known person who allows his name to be used by the firm to increase its goodwill; he does not bring capital, but his liability is unlimited. (p. 50)
+B Who is a partner in profit only ? = A person made a partner for his special skill, knowledge and experience; he may or may not bring capital and shares profit but not loss. (p. 50)
+B Who is called the partner by estoppel ? = A person who has not signed the deed, brings no capital and does not share profit, but whom a third party, from his behaviour, assumes to be a partner; his liability to that party becomes unlimited. (p. 50)
+B When can a minor become a partner ? = If a partner dies, his minor child can be made a minor partner; he has no liability for the firm's debts, and on becoming adult he can become a full partner if he wishes. (p. 50)
+B Explain the types of partnership firm according to time limit. = (1) Partnership at will: no time limit, depends on the wishes of partners (2) term partnership: time limit mentioned in the deed, dissolved after it (3) partnership for a specific work: dissolved on completion, e.g. construction of a bridge, road or canal. (pp. 50-51)
+B Explain the types of partnership firm according to liability and registration. = Liability: (1) limited liability firm (all partners except one can have limited liability) (2) unlimited liability firm. Registration: (1) registered firm, which can approach the court to recover debts (2) unregistered firm, for which recovery through court is difficult. (p. 51)
+B State the details included in the registration form of a partnership firm. = (1) Name and address of the firm (2) branches (3) name, address and telephone numbers of partners (4) date of admission of each partner (5) profit and loss ratio (6) capital of partners (7) duration of the firm. (p. 51)
+B Explain the advantages of registration of a partnership firm. = (1) The firm can file a claim in court to recover dues (2) a partner can file a case against other partners or the firm (3) a partner can demand justice for his right and share (4) a retiring partner can free himself from liabilities by public notice (5) the firm's existence becomes public. (p. 52)
+B What is a partnership deed ? = The written or oral agreement from which the partnership relation originates; a written deed is preferable. In its absence the Partnership Act applies automatically. (pp. 52-53)
+B State the details to be included in a partnership deed. = Name and address of firm; names, addresses, age and phone numbers of partners; purpose and type of business; date of establishment and duration; capital and interest on capital; drawings and interest; interest on partners' loans; profit-loss ratio; work distribution; salary or commission; accounting provisions; bank account powers; valuation of goodwill; intermediary for disputes; signing authority; admission and retirement; rights and duties; admission of minor; settlement on dissolution. (p. 52)
+B Clarify the difference between sole proprietorship and a partnership firm. = Members: one vs minimum 2 (maximum 50). Capital: by owner vs as per deed. Establishment: any person vs by oral or written agreement. Decisions: quick vs delayed. Profit-loss: owner alone vs shared as per deed. Registration: no provision vs possible but not compulsory. Secrecy: maintained vs less. Transfer: at owner's will vs with consent of all. Risk: owner alone vs shared. (p. 53)
+CH 6 | Forms of Business Organisation-2 | 58
+T * Co-operative society: meaning, characteristics, advantages, limitations
+T * Joint stock company: meaning, characteristics, advantages, limitations
+T * Types of company
+T * Procedure of formation of company; certificate of incorporation
+T Differences: partnership and company; private and public company; co-operative society and company
+A SEBI = Securities and Exchange Board of India
+A CIN = Corporate Identification Number
+A PSU = Public Sector Undertaking
+A BHEL = Bharat Heavy Electricals Limited
+A MTNL = Mahanagar Telephone Nigam Limited
+Q#1 In a co-operative society a member ...... | can vote per share | can vote per member | can vote in proportion of capital | can vote as per efficiency | b
+Q#2 Co-operative society is called a training school for what ? | Service | Splendour | Autocracy | Democracy | d
+Q#3 Co-operative society ...... | is the institution of capitalists | has the motive of service to members | has the motive of profit | encourages speculation | b
+Q#4 How many persons are required for the formation of a co-operative society ? | 10 | 20 | 30 | 50 | a
+Q#5 The upliftment of the members predominates in ...... | Sole proprietorship | Private company | Public company | Co-operative society | d
+Q#6 Co-operative society ...... | cannot pay dividend | can pay dividend in any proportion | can pay dividend subject to the law | can pay dividend subject to permission of State and Central government | c
+Q#7 Which is considered the engine of economic growth ? | Sole proprietorship | Partnership | Co-operative society | Company | d
+Q#8 Which Companies Act is in force in India at present ? | 1912 | 1932 | 1956 | 2013 | d
+Q#9 How does a company express its consent ? | By name | By common seal | By memorandum | By artificial identity | b
+Q#10 In which document does a company state the liability of its members ? | Memorandum of Association | Articles of Association | Membership letter | Contract letter | a
+Q#11 What is the important feature of the company form ? | Large scale capital | Legal identity | Perpetual entity | Easy transfer of share | d
+B State the meaning of co-operative society. = A form of business organisation in which individuals get associated voluntarily for the upliftment of their economic interests on equal basis. (pp. 58, 70)
+B What is the main objective of a co-operative society ? = To serve its members; profit is a secondary objective. It aims at economic upliftment of members, raising their living standard and making them self reliant. (p. 59)
+B When does a co-operative society get separate legal identity ? = On registration with the Registrar of Co-operative Societies under the Co-operative Society Act. (p. 58)
+B Which type of co-operative society provides day to day consumable goods to its members at fair price ? = Consumers' co-operative society. (p. 60)
+B What is meant by 'vote per member' in a co-operative society ? = Each member gets a single vote regardless of the number of shares he holds (one member one vote). (p. 59)
+B Why is a co-operative society called a training school of democracy ? = It is managed by representatives elected by members on one member one vote; any member can contest election and take part in management; importance is given to man, not capital. (pp. 58, 60)
+B Under what circumstances can non co-operation arise in a co-operative society ? = When there is doubt, discord, conflict, groupism or selfishness among the members. (p. 60)
+B How is profit distributed in a co-operative society ? = Excess income is distributed among members subject to the provisions of law, and residual profit is used for the welfare of members. (p. 59)
+B Explain the meaning of co-operative society and describe its characteristics. = Voluntary association of persons for economic upliftment on equal basis. Characteristics: (1) voluntary association (2) easy formation (minimum 10 persons) (3) equality of members (4) separate identity (5) democratic management (6) main motive of service (7) fair distribution of profit (8) low price of share (9) voting right per member (10) separate from politics and religion (11) unrestricted number of members. (pp. 58-59)
+B State the advantages of co-operative society. = (1) Easy formation (2) perpetual existence (3) open membership (4) limited liability of members (5) government assistance (6) democratic management (7) less administrative expenses (8) special class of customers (9) strong competitor against trading institutions (10) welfare activities (11) training school for democracy (12) economic upliftment of members. (pp. 59-60)
+B Clarify the limitations of co-operative society. = (1) Limitation of capital (2) lack of efficient management (3) political interference (4) non co-operation among members. (p. 60)
+B Why is a company called the engine of economic growth ? = Trade and industry got rapid momentum with the company form; large capital, modern machinery, expert services and research give the benefits of large scale production at low cost. (pp. 60, 62)
+B Give the meaning of company. = An artificial person coming into existence by law, with common goals; artificial, invisible and intangible in the eyes of law. Companies Act 2013: "Company means company registered under this Act or under any former Act." (p. 60)
+B Give the meaning of company and state its characteristics. = An artificial legal person. Characteristics: (1) legal personality (2) perpetual existence (3) capital divided into shares (4) easy transfer of shares (5) common seal (6) management by board of directors (7) status of member (8) number of members (9) liability of members (10) no fundamental rights (11) voting right per share. (pp. 60-61)
+B How do ownership and management differ in the company form ? = Shareholders are owners; they elect directors, and the board of directors manages the company, so ownership and management are separate. (p. 61)
+B What is the minimum number of members in a public company and a private company ? = Public company: minimum 7, no maximum. Private company: minimum 2, maximum 200. (p. 61)
+B What does limited liability of the members of a company mean ? = In a company limited by shares, members' liability is limited to the face value of shares held; on winding up they need not pay more than that. (pp. 61-62)
+B What is vote per share in a company ? = Members cast votes according to the number of shares they hold. (p. 61)
+B Give the full form of SEBI. = Securities and Exchange Board of India. (p. 62)
+B What are the benefits to society and nation by a company ? = Savings are encouraged; investors get dividend and interest; large scale production benefits society; employment increases; some companies spend profit on art, gardens, schools, colleges; crores paid as taxes are used for development. (p. 62)
+B Clarify the advantages and limitations of a company. = Advantages: huge capital, easy transfer of shares, limited liability, separate identity and perpetual life, large scale advantages, efficient management, democratic management, benefits to society and nation. Limitations: lengthy and expensive incorporation, legal restrictions, higher administrative expense, autocratic management, difficulty in secrecy, delay in policy decisions, less flexibility, encouragement to speculation, disadvantages to society. (pp. 61-62)
+B What is a statutory company ? = A company that comes into existence by a special law of Parliament or legislative assembly, e.g. Reserve Bank of India, LIC. (p. 63)
+B What is meant by one person company ? = A company in which one person is the member; a private company can be a one person company under the Companies Act 2013 (no such provision in the 1956 Act). (p. 64)
+B What is a government company ? = A company in which minimum 51% of the paid up capital is held by the Central government, State government(s), or both, e.g. BHEL, MTNL, Ashok Hotels. (p. 64)
+B What are holding and subsidiary companies ? = A holding company holds more than 50% shares of another company and has the right to appoint the majority of its directors; that other company is the subsidiary company. (p. 64)
+B Explain the types of company. = (A) Statutory company (B) by number of members: public company, private company, one person company; public and private each limited by shares, by guarantee or unlimited (C) by control: government, holding, subsidiary company (D) by place of registration: Indian company, foreign company. (pp. 63-64)
+B Explain the procedure for getting the certificate of incorporation. = Submit to the Registrar of Companies: (1) Memorandum of Association with name, registered office, object, liability, capital and association clauses (2) Articles of Association (3) list of directors (at least one woman director) (4) written consent of directors (5) declaration of interest in other company (6) statement of fulfilment of provisions of law, with fees. The Registrar issues the certificate and allots the CIN. (pp. 65-66)
+B What is the object clause ? = The most important clause of the Memorandum, stating the objective and type of business of the company; the company cannot act beyond it. (p. 66)
+B What are the Articles of Association ? = The document of rules of internal administration of the company within the boundary of the Memorandum, e.g. members' rights, share instalments, forfeiture, powers of directors. (p. 66)
+B Distinguish between co-operative society and company. = Motive: service vs profit. Members: minimum 10, no maximum vs 7 (public) or 2-200 (private). Formation: easier vs lengthy. Management: one member one vote vs vote per share. Shares: equal rights only vs preference and equity. Transfer: none, member redeems shares vs transferable. Profit: dividend and welfare of members vs part as dividend. (p. 69)
+B Distinguish between private company and public company. = Members: 2-200 vs minimum 7, no maximum. Transfer of shares restricted vs easy. Cannot invite public or issue prospectus vs can. Can be one person company vs cannot. Directors minimum 2 vs minimum 3 with one woman. Name 'Private Limited' vs 'Limited'. Minimum subscription not applicable vs applicable. (p. 68)
+B Distinguish between partnership and company. = Establishment easy vs lengthy with compulsory registration; members 2-50 vs 7+ or 2-200; less vs large capital; transfer needs consent vs free; unlimited vs limited liability; managed by partners vs elected directors; short vs long life; secrecy possible vs difficult; flexible vs not; personal contact vs lacking. (p. 67)
+CH 7 | Public Sector, Private Sector and Global Enterprises | 74
+T * Public sector: meaning and characteristics
+T * Government department, public corporation, government company and their comparison
+T Changing role of public sector
+T * Private sector: meaning, characteristics, difference from public sector
+T * Global enterprise: meaning and characteristics
+T Joint venture, public-private partnership, public utility
+A CAG = Comptroller and Auditor General
+A PPP = Public-Private Partnership
+A R&D = Research and Development
+Q#1 Which of the following is not a type of public sector ? | Government department | Individual ownership | Public corporation | Government company | b
+Q#2 In which of the following types are the employees governed by government rules ? | Government department | Public corporation | Government company | Private company | a
+Q#3 Which of the following is considered the oldest form of business ? | Public enterprise | Private enterprise | Global enterprise | Public-private partnership | b
+Q#4 Which of the following statements is wrong for a private global enterprise ? | Active at international level | Massive size and sales | Direct control of Parliament/Legislative Assembly | Political supremacy due to strong economic capability | c
+Q#5 Which of the following is incorrect for public-private partnership ? | Necessary land is to be purchased by them from the government | For a prescribed period fee is collected from the beneficiaries | Infrastructure is created from their own investment | After the stipulated period the infrastructure is handed over to the government | a
+B Define public enterprise. = Any enterprise which is owned, managed and controlled by the government is called a public sector enterprise. (p. 74)
+B Give the names of types of public sector. = (1) Government department (2) public corporation (3) government company. (p. 75)
+B What is the minimum share proportion of the government in government companies ? = At least 51% of the capital. (p. 77)
+B In whose name are shares held in a government company ? = In the name of the President of India. (p. 77)
+B Which is the oldest form of business ? = Private sector (private enterprise). (pp. 78-79)
+B State the meaning of global enterprise. = Any business unit that expands its activities outside the political boundaries of its country is known as a global enterprise. (p. 80)
+B What is public-private partnership ? = An arrangement in which the government gives land for infrastructure, the private sector invests and collects fees from beneficiaries for a stipulated period while maintaining it, and then hands it over to the government, e.g. Ahmedabad-Vadodara Express Highway. (p. 82)
+B Give a list of various types of business unit. = Individual ownership (sole proprietorship), partnership, Hindu Undivided Family, co-operative society and joint stock company. (pp. 74, 79)
+B How can balanced regional development be achieved through public sector enterprises ? = The government invests in backward areas where private enterprises do not, e.g. iron and steel plants at Rourkela, Bokaro and Bhilai developed those areas. (p. 75)
+B What is government department ? Explain with an example. = A public sector unit managed by the government authority, whose workers are government employees, under central or state government rules, e.g. Postal Department, Railways. (p. 75)
+B "The only objective of private enterprise is to earn profit" - Discuss. = The main objective of the private sector is profit, but it has also accepted social responsibilities such as environmental protection, women empowerment and literacy. (p. 79)
+B State the importance of private enterprises in the economy. = Economic development is mainly due to the private sector; a lion's share of national income comes from it; it is the oldest form, adapts to change, exists in all countries and gives maximum employment. (pp. 78-79)
+B What is the importance of global enterprises in the Indian economy ? = After liberalisation in 1991 their entry became faster; foreign companies like Coca-Cola, Nokia, Sony and Indian ones like Infosys, Reliance, Tata Steel spread business across countries; they are effective because of huge capital, good image and modern technology. (p. 81)
+B What is public sector ? Explain its characteristics. = Enterprises owned, managed and controlled by the government. Characteristics: (1) establishment of basic industries (2) elimination of monopoly (3) balanced regional development (4) objective of social welfare (5) low level of profit (6) maintenance of national interest (7) employment generation (8) economic development (9) social and economic justice (10) ideal wages and facilities. (pp. 74-75)
+B What is departmental management ? State its features. = Public sector unit run as a government department. Features: (1) financial allocation through the budget, income to treasury (2) accounts audited by CAG (3) employees are government employees (4) management and control by the minister and civil servants (5) minister responsible to Parliament or Legislative Assembly. (pp. 75-76)
+B After giving the meaning of public corporation, explain its features. = Created by a special Act of Parliament or Legislative Assembly, e.g. LIC, FCI, Gujarat State Textbook Board. Features: (1) establishment by special Act (2) government ownership (3) capital from government (4) separate identity (5) managerial autonomy (6) own service rules (7) management by board of directors (8) answerable to Parliament/Legislative Assembly. (p. 76)
+B Define government company and write a note on its features. = A company under the Companies Act in which government holds at least 51% of the capital. Features: (1) set up under the Companies Act (2) separate identity (3) at least 51% government capital (4) management per the Act (5) employees under company rules (6) directors appointed by government (7) auditors appointed by government (8) capital from government and private shareholders (9) policy decisions by ministers. (p. 77)
+B Compare the three types of public enterprise. = Establishment: department / special Act / Companies Act. Legal entity: none / separate / separate. Capital: budget / government investment / minimum 51% shares. Autonomy: none / exists / exists. Employees: government employees / corporation rules / company rules. Management: IAS officers / board and MD / board appointed by government. Control: minister / Parliament / ministry. (pp. 77-78)
+B State the changing role of public enterprise. = Till 1990 it built infrastructure and key industries with five year plan support. After 1991 (liberalisation, privatisation, globalisation) it competes with the private sector, profitability got importance, loss-making units were restructured or closed, and shares were sold to the public or private companies. (p. 78)
+B Prepare a note on the meaning and characteristics of private enterprise. = Business managed by an individual or group to earn profit. Characteristics: (1) oldest form (2) big share in economy (3) changes according to requirement (4) priority to profit with social responsibility (5) exists in all countries (6) includes multinational corporations (7) employment generation. (p. 79)
+B State the points of difference between public and private sector. = Ownership: government vs individuals. Control: easily by government vs through laws. Objective: welfare vs profit. Profitability: not keen vs keen on profit maximisation. Nature: departments, corporations, government companies vs proprietorship, partnership, HUF, co-operative, company. (p. 79)
+B After giving the meaning of global enterprises, state their characteristics. = Units that expand activities beyond their country's political boundaries. Characteristics: (1) business in more than one country (2) priority to regional aspects (3) huge size and sales (4) strong economic capability (5) political supremacy (6) loyalty to parent nation (7) emerge in developed countries (8) massive R&D expenditure (9) changes in life style. (pp. 80-81)
+B Give a detailed explanation of the meaning and characteristics of joint enterprise. = A business unit that joins hands with other units for mutual benefit. Characteristics: (1) profitable for both parties (2) more resources and capabilities (3) new technology (4) development of new market (5) innovation (6) low production cost (7) increase in business credit. (pp. 81-82)
+B What is public utility ? Explain its features. = Essential services like water supply, electricity, transport, communication, gas and sewerage provided continuously and efficiently. They reach every citizen regularly, at the nearest point, at low cost and without discrimination; they are controlled by the government, now with competition allowed, and run by panchayats, municipalities, state and central bodies. (pp. 82-83)
+B "Public-private partnership is an arrangement due to the need of time." - Explain. = After 1991 globalisation the country needed infrastructure like airports and roads requiring huge investment the government could not make, while handing it permanently to the private sector risked monopoly; so the government gives land, the private sector invests, collects fees for a fixed period and maintains it, then hands it to the government. (p. 82)
+CH 8 | Sources of Business Finance | 86
+T Meaning, need and importance of business finance
+T * Owner's funds: equity share (ordinary, sweat, other) and preference share
+T * Difference between equity share and preference share
+T * Retained profit (ploughing back of profit): advantages and limitations
+T * Borrowed funds: debentures, bonds, public deposits
+T Loans from financial institutions, commercial banks, trade credit, inter corporate deposits
+T Difference between owner's funds and borrowed funds
+A IFCI = Industrial Finance Corporation of India
+A IDBI = Industrial Development Bank of India
+A ICICI = Industrial Credit and Investment Corporation of India
+A GSFC = Gujarat State Finance Corporation
+A GIIC = Gujarat Industrial Investment Corporation
+A C.C. = Cash Credit
+A O.D. = Over Draft
+Q#1 Which of the following is not a source of ownership capital ? | Ordinary equity share | Sweat equity share | Preference share | Debenture | d
+Q#2 Who are called the true owners of a company ? | Equity shareholders | Preference shareholders | Debenture holders | Bond holders | a
+Q#3 Which shares are offered to managers at a discount or in place of cash ? | Ordinary equity share | Sweat equity share | Bonus share | Right share | b
+Q#4 Who has the first right to receive dividend from the profit of a company ? | Preference shareholders | Debenture holders | Equity shareholders | Creditors | a
+Q#5 At the time of liquidation, who gets capital first ? | Preference shareholders | Ordinary equity shareholders | Promoters | Debenture holders | d
+Q#6 The capital invested in the permanent assets of business is known as which capital ? | Working capital | Short term capital | Current capital | Fixed capital | d
+Q#7 What are the debenture holders of a company called ? | Owners | Debtors | Creditors | Promoters | c
+Q#8 ...... is the internal source to satisfy the long term finance requirements of a business unit. | Ordinary equity share | Preference share | Public deposits | Ploughing back of profits | d
+Q#9 Which companies can plough back profits ? | Newly established company | Running company | Financially sound company | Loss making company | c
+Q#10 How does the government get finance to implement long term projects ? | By ordinary equity share | By bond | By debentures | By public deposits | b
+Q#11 The proper source of getting short term working capital is ...... | Preference share | Bond | Financial institutions | Trade credit | d
+B Give the meaning of capital from the view of commerce. = Capital includes the amount invested by the owner and the funds borrowed from different financial sources; in broad meaning it is the funds raised to satisfy the various financial requirements of the business. (pp. 86-87)
+B Explain the factors deciding the need of capital. = (1) Establishing the business (research, documents, legal and registration fees) (2) purchase of fixed assets (3) current assets / working capital (4) modernisation and expansion (5) accidental requirements such as strikes, policy changes, trade cycles, natural disasters. (p. 87)
+B Explain the importance of finance in a business firm. = Finance is the axis around which all financial activities rotate and is like blood in the human body; without it business is impossible; shortage delays payments, hurts credit worthiness and makes the firm miss profitable investments and cash discounts. (p. 87)
+B Which shareholders are the true owners of business ? = Equity shareholders, because they take more risk than preference shareholders. (p. 88)
+B Define share and explain the characteristics of equity share. = Capital of a company is divided into small parts, each called a share. Equity shares get dividend and capital last. Characteristics: (1) true owners (2) right to vote (3) dividend not fixed (4) profit related (5) attend general meeting (6) capital not repaid during existence (7) repaid last on liquidation (8) share of qualification (9) capital benefits like right and bonus shares (10) listed on stock exchange. (p. 88)
+B Why is ordinary equity share called a risky share ? = Dividend is not certain and its rate is not fixed, and on liquidation these shareholders are repaid capital last, after all debts. (p. 88)
+B What is called sweat equity share ? = Shares allotted by a company to its directors, persons with special knowledge and employees at a discount or for consideration other than cash. (p. 88)
+B Who has the first right to receive dividend from company's profit ? = Preference shareholders. (p. 89)
+B Why are preference shares called shares of preference ? = They have the first right to receive dividend at a fixed rate from profit and the first right over equity shareholders for repayment of capital on liquidation. (p. 89)
+B Give the meaning of preference share and explain its characteristics. = Shares with first right to dividend and to repayment of capital on liquidation. Characteristics: (1) fixed rate dividend first (2) vote only on matters of their interest (3) preferred for steady income and security (4) steady market price (5) less risk (6) capital repaid before equity. (p. 89)
+B State the types of preference share. = (1) Redeemable preference shares to be redeemed before 20 years (2) redeemable preference shares to be redeemed after 20 years. (p. 89)
+B Distinguish between equity share capital and preference share capital. = Issue: compulsory vs not compulsory. Dividend: not fixed vs fixed. Rights: attend meetings, vote, elect vs vote only on own interests. Risk: more vs less. Investors: risk takers vs those wanting fixed income and safety. Market price: fluctuates vs steady. Capital can grow via right and bonus shares vs cannot. (p. 89)
+B What is ploughing back of profit ? Explain its advantages and limitations. = Keeping part of profit as reserves and reinvesting it instead of distributing all as dividend. Advantages: useful in recession, for future plans, to buy new assets, stable dividend policy, assets free of charge, repay borrowed capital, lower cost of capital, no interest. Limitations: encourages monopoly, promotes speculation, difficult for weak and new companies, no benefit to small investors. (p. 90)
+B "Ploughing back of profit is not possible for every company" - Explain. = It is not possible for financially weak and new companies, because they do not earn enough surplus profit to retain. (p. 90)
+B State the sources of borrowed capital. = Debentures, bonds, public deposits, loans from financial institutions, commercial banks (loan, cash credit, overdraft), trade credit and inter corporate deposits. (pp. 90-93)
+B Give the meaning of debenture and explain its types. = A debt of the company; debenture holders are creditors paid interest at a fixed rate and time, repaid or converted at the end of the term. Types: (A) secured (mortgaged) debentures with a floating charge on assets (B) convertible debentures, converted into shares wholly or partly (C) non-convertible debentures, repaid in money. (pp. 90-91)
+B What is a convertible debenture ? = A debenture that at a specific time and as per conditions can be converted wholly or partly into shares. (p. 91)
+B What is a floating charge ? = A charge created on the company's assets as security for debenture holders while the company can still use those assets. (p. 91)
+B Write a short note on bond. = A borrowed capital for long term needs; bond holders are creditors paid interest at fixed rate and time; issued for a fixed period by government, municipal corporations and companies for large projects, e.g. Sardar Sarovar Bond; basic price usually higher than debentures. (p. 91)
+B What is the main difference between bond and public deposits ? = Bonds meet long term financial needs for large projects, while public deposits (6 to 36 months) meet short term working capital needs. (p. 91)
+B What are public deposits ? Explain their advantages and limitations. = Deposits accepted from the public for 6 to 36 months for short term working capital. Advantages: easy to get, less expense, no charge on assets, interest is a tax deductible expense, used as working capital. Limitations: uncertainty, insecurity to investors, fair weather friends, difficult for new and weak companies. (pp. 91-92)
+B "Public deposits are known as fair weather friends" - Explain. = When the company's financial condition worsens or rumours spread, depositors rush to withdraw before maturity, creating financial problems for the company. (p. 92)
+B Explain the terms IFCI, IDBI, ICICI, GSFC and GIIC. = IFCI: Industrial Finance Corporation of India; IDBI: Industrial Development Bank of India; ICICI: Industrial Credit and Investment Corporation of India; GSFC: Gujarat State Finance Corporation; GIIC: Gujarat Industrial Investment Corporation. They provide long term borrowed capital. (p. 92)
+B Explain the functions of financial institutions. = (1) Finance by buying shares and underwriting (2) loans against mortgage (3) direct payment for technological services (4) providing guarantee (5) other services like help in establishment, market research and foreign market information. (p. 93)
+B Explain the lending policy of commercial banks. = Banks lend deposits for short term working capital in three ways: (1) loan after evaluating needs, repaying capacity, accounts and profitability, against mortgage at a fixed rate (2) cash credit against stock or personal property, interest on amount and time used (3) overdraft beyond current account balance within a limit. (p. 93)
+B Write a short note on trade credit. = Buying raw materials, goods or tools from producers or traders on credit for some period; creditors do not give capital directly but meet working capital needs by giving goods or services on credit. (p. 93)
+B Write a short note on inter corporate deposits. = A deposit given by one company to another company in need of funds, usually between a major and a minor company or within one group; interest and term decided by agreement; easy borrowing. (p. 93)
+B Distinguish between ownership capital and borrowed capital. = Meaning: invested by shareholders vs borrowed from others. Source: equity shares, retained profit, reserves vs debentures, banks, financial institutions. Return: dividend, uncertain rate vs interest at fixed rate. Repayment: last vs earlier than owner's fund. (p. 94)
+CH 9 | Internal Trade | 100
+T Internal trade: meaning and classification of trading activities
+T * Wholesale trade: services of wholesaler to producer and retailer
+T * Retail trade: services, advantages, limitations
+T * Types of retail trade: mobile shops, fixed shops, other methods of selling
+T * Departmental store and chain store
+T Terminology of trade: COD, FOB, CIF, E&OE
+A COD = Cash On Delivery
+A FOB = Free On Board
+A CIF = Cost, Insurance and Freight
+A E&OE = Errors and Omissions Excepted
+Q#1 The link between wholesaler and customers refers to ...... | Producer | Broker | Retailer | Customer | c
+Q#2 The link between producer and retailer refers to ...... | Customer | Wholesaler | Retailer | Broker | b
+Q#3 Who is the first middleman in the channel of distribution of goods ? | Wholesaler | Producer | Retailer | Customer | a
+Q#4 The trader in direct contact with customers refers to ...... | Broker | Wholesaler | Producer | Retailer | d
+Q#5 In which type of shop do middlemen not exist ? | Departmental stores | Mail order shop | Chain stores | Wholesaler's shop | b
+Q#6 For which type of goods are mail order shops not suitable ? | Valuable | Low in weight | Perishable | Durable | c
+Q#7 Which is the shop where various types of goods are available at the same place ? | Franchise | Chain stores | Mail order shop | Shopping mall | d
+Q#8 A shop that, by contract with a company having a particular brand or trade mark, sells that company's product or manufactures and sells it is known as ...... | Super market | Franchise | Shopping mall | Chain stores | b
+Q#9 Why can goods and services be supplied to customers at fair price by telemarketing ? | Due to large number of customers | Due to wholesale sales | Due to objective of service | Due to absence of middlemen | d
+B Give the meaning of internal trade. = Trade within the geographical boundaries of a country, where currency, weights, measures, trade practices and legal matters are common. (p. 100)
+B How are trading activities classified ? = By boundary: internal and foreign trade (internal into wholesale and retail); by distribution: direct and indirect; by payment: credit and cash; by delivery: spot and future (forward) trade. (p. 101)
+B What is wholesale trade ? = A trader buys goods in large quantity from producers and sells them in small quantities to retailers as required; the wholesaler is the link between producer and retailer. (p. 101)
+B "A wholesaler is a link between producer and retailer" - Explain. = He buys in large quantity from producers, stores the goods and sells to retailers in small quantities as required, and passes market information from retailers to producers. (p. 101)
+B Giving the meaning of wholesale trade, explain the services of the wholesaler to the producer. = (1) Orders in large quantity (2) market information (3) freedom from storage (4) freedom from worry of sales (5) relief in capital through advance payment (6) freedom from risk of wastage or destruction. (p. 101)
+B Explain the services of the wholesaler to the retailer. = (1) Goods as per requirement (2) goods on credit (3) decrease in advertisement expense (4) redressal of complaints (5) freedom from risk (6) guidance on price, use and sale. (p. 102)
+B Giving the meaning of retail trade, explain the services of the retailer to wholesaler and producer. = Buying from wholesaler or producer and selling to customers as required; the retailer is the link between wholesaler and customer. Services: (1) market information (2) help in advertisement through sign boards, pamphlets, samples (3) increase in credibility. (p. 102)
+B Explain the advantages and limitations of retail trade. = Advantages: opportunity of selection, home delivery, redressal of complaints, sales on credit, after sales services, help in purchase decision, freedom from storage, guidance. Limitations: more capital investment, deterioration of perishable goods, goods getting outdated, risk of loss, shortage or price fluctuation, bias. (pp. 102-103)
+B Which types of risks are borne by the retailer ? = Deterioration of perishable goods, goods getting outdated, damage or loss of goods, shortage of goods and price fluctuations. (p. 103)
+B State the types of mobile shop. = (A) Hawkers (B) temporary traders (C) fixed day traders (Gujari or Hat) (D) street sellers. (p. 104)
+B Who are temporary traders ? = Traders selling certain goods during occasions, festivals or seasons, e.g. kite sellers during Uttarayan, cracker sellers during Diwali, traders at fairs. (p. 104)
+B State the types of big shops. = Departmental stores, chain stores, mail order shops, franchises, super markets and shopping malls. (pp. 103-105)
+B What is a departmental store ? Explain its characteristics. = A large scale retail store with a separate department for each type of goods under single ownership. Characteristics: (1) large scale sales (2) separate department for each item (3) single ownership and management (4) in urban areas (5) trained employees (6) high expenses (7) facilities like restaurant and wifi (8) guidance to customers. (p. 104)
+B What is a chain store ? Explain its characteristics. = Large scale retail stores opened by a single owner at different places, selling limited essential items of the same class with the same external layout. Characteristics: (1) single owner (2) similar layout (3) trained employees (4) centralised management from head office (5) common identification. (pp. 104-105)
+B Write a short note on mail order shops. = Orders are received by sending catalogues through post; goods are delivered and payment is collected through post at delivery, reaching customers in far away areas; suited to light, durable and costly products. (p. 105)
+B Which types of goods are suitable for selling through mail order shops ? = Goods that are light in weight, durable and costly. (p. 105)
+B Write a short note on franchise. = A contract giving the special right to sell or manufacture and sell a branded company's product or service; methods, quality and shop decoration follow the parent company, which supplies material, guidance, training and its brand in return for royalty at a fixed rate. (p. 105)
+B Write a short note on super market. = A large scale retail shop in big cities and towns selling all products of daily requirement at reasonable price by buying in large quantity from reputed producers. (p. 105)
+B Write a short note on shopping mall. = Larger than a super market, with many small and big shops under one or more owners offering branded daily and luxury goods at one place, competition among identical products, sales promotion schemes and facilities like restaurants, children's entertainment, Wi-fi and auditorium. (p. 105)
+B Write a short note on automatic vending machine. = A machine for retail sale of products like newspapers, cold drinks, ice-cream, coffee by inserting coins; it works 24 x 7 and saves salesmen's salary; found at malls, airports and stations. (p. 106)
+B Who invented the automatic vending machine ? = The Greek engineer and mathematician Hero of Alexandria. (p. 106)
+B Which types of goods and services are useful for telemarketing ? = Telephonic marketing is useful for loans, financing, insurance and credit cards; television marketing for home appliances, luxury and comfort products. (p. 106)
+B How is payment made in television marketing ? = (1) Advance payment by credit or debit card or (2) cash when the product is delivered at home. (p. 106)
+B Explain telemarketing and internet marketing. = Telephonic marketing: customers are contacted by phone and visited by appointment. Television marketing: products are demonstrated and ordered by phone or website, delivered home. Internet marketing: products are advertised on e-mail, portals or own websites; customers compare, order and pay online or cash on delivery. All are cheaper due to absence of middlemen. (p. 106)
+B Explain the terms COD, FOB, CIF and E&OE. = COD: payment of cash when goods are delivered. FOB: exporter bears expenses till goods reach the importer's port. CIF: invoice includes cost, insurance and freight. E&OE: accounting or calculation mistakes are acceptable to the issuer of the receipt. (pp. 106-107)
+B State the difference between departmental store and chain store. = Objective: all goods at one place vs reaching customers at various places. Method: departments at one place vs branches at different places. Risk: greater vs less. Sales: cash or instalment vs cash. Selection: wider vs less (limited products of the same class). (p. 107)
+B State the difference between retailer and wholesaler. = Capital: less vs more. Buys small or large quantity and sells to customers vs buys large and sells small to retailers. Link between customer and wholesaler vs between retailer and producer. Sells products of many producers vs of limited producers. Retailers are more in number vs wholesalers fewer. (p. 107)
+CH 10 | International Trade | 111
+T International trade: concept and importance
+T * Incentives for export trade; SEZ and EPZ
+T * Import procedure
+T * Export procedure
+T Role of WTO and GATT
+T * Problems of international trade; internal vs international trade
+A SEZ = Special Economic Zone
+A EPZ = Export Processing Zone
+A OGL = Open General Licence
+A L/C = Letter of Credit
+A D/A = Documents against Acceptance
+A D/P = Documents against Payment
+A WTO = World Trade Organisation
+A GATT = General Agreement on Trade and Tariff
+A FTZ = Free Trade Zone
+Q#1 What is the trade of a country with another country ? | Local trade | Regional trade | National trade | International trade | d
+Q#2 What is the letter on which the importer describes the details of the order known as ? | Input | OGL | L/C | Indent | d
+Q#3 By which type of trade can foreign exchange be received ? | Export trade | Import trade | Internal trade | Regional trade | a
+Q#4 Who issues the bill of lading to the exporter ? | Insurance company | Shipping company | The captain of the ship | Bank | b
+Q#5 Name the certificate that states the country in which the goods were produced. | Consular invoice | Certificate of origin | Shipping order | Letter of credit | b
+Q#6 Who issues the shipping order ? | The captain of the ship | Shipping company | Owner of the ship | Central bank | b
+Q#7 Which bank holds control over foreign exchange in India ? | Local bank | Merchant bank | Reserve Bank | Agriculture bank | c
+Q#8 What kind of receipt does the captain of the ship issue to the exporter when the goods are not properly packed ? | Foul receipt | Clean receipt | Incomplete receipt | Torn out receipt | a
+Q#9 Which of the following media provides export incentives ? | World Bank | Merchant bank | Merchant (trade) agreement | Merchants | c
+Q#10 Name the document that the bank issues to the importer against payment of the bill as per the exporter's instructions. | D/A | D/P | OGL | LOC | b
+Q#11 Name the agreement made between the shipping company and the exporter to book the whole ship on rent. | Internet agreement | Credit agreement | Charter party agreement | Export agreement | c
+B What is international trade ? = When the people or institutions of a country trade with the people or institutions of another country, it is international (foreign) trade. Thomas: "Exchange of the products of one country with another country means foreign trade." (p. 111)
+B What is import ? = When goods are bought into India from a foreign country, it is called import for India. (p. 114)
+B What is export ? = When goods are sent from India to foreign countries, it is called export for India. (p. 114)
+B Give the meaning of foreign trade and explain its importance. = Trade between people or institutions of different countries. Importance: (1) division of labour and specialisation (2) development of under developed countries (3) maximum utilisation of resources (4) development of auxiliary services (5) price stability (6) high standard of living (7) exchange of culture, fashion and knowledge (8) helpful in calamities (9) world as a market. (pp. 111-112)
+B Explain briefly the different incentives for export trade. = (1) Trade agreements (2) financial and economic rewards: direct reward, tax and duty exemptions, cheap inputs (3) collective and systematic encouragement: land, factories, free trade zones (4) financial facilities and services (5) non-economic facilities: information, training, awards (6) Special Economic Zones (7) Export Processing Zones. (pp. 112-114)
+B Explain the term SEZ. = Special Economic Zone: a geographical area where economic laws are more liberal, with exemptions from customs, excise, service tax etc. to attract domestic and foreign investment; the law was passed in 2005 and implemented from 10 February 2006. (p. 113)
+B Explain the term EPZ. = Export Processing Zone (synonym of free trade zone): zones like Kandla, Santa Cruz, Falta, Noida, Cochin, Chennai, Vishakhapatnam, Kosindra and Dahej with liberal duties and laws and assured infrastructure to earn foreign exchange through exports. (p. 114)
+B Explain the term OGL. = Open General Licence: an easier licence for importing goods listed by the government; goods outside the list need an import licence from the Comptroller of import trade. (p. 114)
+B Describe the import procedure. = (1) Obtain import licence (2) obtain foreign exchange through RBI (3) place an order (indent) (4) send letter of credit (5) receive documents through D/A or D/P (6) obtain order to receive goods via endorsed bill of lading (7) pay import duty using bill of entry (8) pay dock charges (dock receipt) (9) take possession of the goods from the bonded warehouse in time. (pp. 114-115)
+B Explain steps of the export procedure. = (1) Get order (2) export licence (3) collect goods (4) foreign exchange formalities with RBI (5) letter of credit (6) shipping order (7) pay excise duty with shipping bill (8) packing and marking (9) insurance (cover note) (10) carting order (11) mate receipt (12) bill of lading (13) certificate of origin (14) consular invoice (15) send documents (16) collect money through D/A or D/P. (pp. 115-117)
+B What is a shipping order ? = An order issued by the shipping company to the captain of the ship to accept the exporter's goods. (p. 116)
+B What is charter party agreement ? = The agreement between the shipping company and the exporter to keep the whole ship on rent. (p. 116)
+B What is mate receipt ? = A receipt issued by the captain of the ship or his representative (mate) certifying that the goods have been loaded on the ship. (p. 117)
+B "Sometimes the captain of the ship issues a foul receipt." Explain. = If the captain finds the packing improper and the goods unsuitable for transport, he remarks it on the receipt; this foul receipt means the shipping company is not responsible for damage in transit. If all is proper, a clean receipt is issued. (p. 117)
+B What is bill of lading ? = An agreement between the shipping company and the exporter assuring transport of the goods from one port to another; it shows ownership of goods and three copies are made, one of which reaches the importer to receive the goods. (p. 117)
+B Why is the certificate of origin required in foreign trade ? = It states where the goods were produced; it is needed to get relief in import duty under agreements between countries. (p. 117)
+B What is called consular invoice ? = A certificate about the price of goods obtained by the exporter from the consul of the importing country working in the exporting country; duty is collected on its basis. (p. 117)
+B Explain the terms D/A and D/P. = D/A (Documents against Acceptance): the bank releases documents once the importer accepts the bill of exchange. D/P (Documents against Payment): documents are given only after full payment of the bill. (p. 117)
+B Explain the role of WTO in international trade. = WTO, working from 1 January 1995 with India a member from the start, gives a common platform for international trade and widens globalisation; service sectors like insurance, banking and transport grew, world markets developed, exports were promoted and foreign universities entered India. (p. 118)
+B Write a note on GATT in international trade. = General Agreement on Trade and Tariff: in 1948 an agreement among 23 nations was made at Geneva to move international trade towards free trade, increase it and encourage regional division of labour. (p. 118)
+B Explain 'world - a global village'. = Due to WTO, boundary lines were erased in insurance, banking and transport and world markets developed, so the entire world has become a global village. (p. 118)
+B Describe the problems of international trade. = (1) Currency (2) diversity of language (3) distance (4) restrictions and controls (5) risk at sea (6) difference in laws (7) lack of traders' contact (8) different weighing scales. (pp. 118-119)
+B State the difference between internal and international trade. = Within vs beyond the country; same vs different currency and laws; no vs language problem; less vs more government control; low vs high risk; short vs long distance; insurance not compulsory vs compulsory; easy low vs complex high excise; limited vs wide market. (p. 119)
+CH 11 | Social Responsibility of Business | 123
+T * Social responsibility: concept, definition, Companies Act 2013 provisions
+T Four levels of social responsibility
+T * Social responsibility towards owners, investors, employees, customers, suppliers, government, society
+T * Business unit and environment preservation
+T * Business ethics and its elements
+A USA = United States of America
+A WBCSD = World Business Council for Sustainable Development
+Q#1 As per the Companies Act 2013, performing social responsibility is mandatory for which company ? | Yearly turnover worth ₹ 5 crore | Yearly turnover worth ₹ 50 crore | Yearly turnover worth ₹ 500 crore | Yearly turnover worth ₹ 1000 crore | d
+Q#2 As per the Companies Act 2013, how much expenditure must a company make as part of its social responsibility ? | Minimum 2% of its average yearly profit | Minimum 5% of its average yearly profit | Maximum 2% of its average yearly profit | Maximum 5% of its average yearly profit | a
+Q#3 Select the stake-holding group which is included in the external stake-holding groups of a company. | Employee | Investor | Owner | Customer | d
+Q#4 Social responsibility of a business means ...... | Responsibility of the society towards a business | Responsibility of the consumer towards society | Responsibility of a business towards the society | Responsibility of the society towards a consumer | c
+Q#5 Towards how many stake-holding groups does a business have social responsibility ? | Five | Six | Seven | Eight | c
+Q#6 Who is the king of the market in regard to social responsibility ? | Investor | Consumer | Owner | Employee | b
+Q#7 Obscenity or discrimination is not to be shown in advertisement as it is a ...... | Political responsibility | Religious responsibility | Financial responsibility | Social responsibility | d
+Q#8 How is implementation of business ethics done ? | As per Companies Act | As per Partnership Act | Voluntarily | As per Co-operative Societies Act | c
+Q#9 The subject which interprets the ethical behaviour of humans is ...... | Sociology | Psychology | Political Science | Ethics | d
+Q#10 Under which section of the Companies Act 2013 has social responsibility been made mandatory ? | 135 | 143 | 153 | 137 | a
+B Give the meaning of social responsibility. = The duties of a business towards society arising from the services and contributions given by various segments of society and organisations in its establishment and development. (p. 124)
+B Explain the concept of social responsibility of business. = Business is an integral part of society and earns its income from various classes of society, so it is its moral responsibility to contribute a part of its income to social services. (p. 123)
+B What do the Companies Act 2013 provisions say about social responsibility ? = Under section 135, from 1 April 2014, companies with yearly turnover above ₹ 1000 crore, net worth above ₹ 500 crore or profit above ₹ 5 crore must spend at least 2% of the average profit of the previous 3 years on social responsibility (or report reasons) and form a committee of three directors. (p. 124)
+B State the four levels of social responsibility of a business. = (1) Financial responsibilities (towards owners, investors and employees) (2) legal responsibilities (towards government) (3) ethical responsibilities (towards consumers and society) (4) responsibilities by choice (towards different segments of society). (p. 124)
+B Who are internal and external stake-holders ? = Internal: interest groups directly associated with the management and part of the unit. External: interest groups indirectly associated with the management of the unit. (p. 125)
+B Describe the social responsibility of a business towards owners. = (1) Participation of shareholders in decision making (2) capital security and growth (3) protecting owners' long term interests (4) priority to owners, e.g. right shares, when raising capital for development. (p. 125)
+B Explain the social responsibility of a business towards investors. = (1) Timely payment of returns (2) providing necessary information (3) growth in investment value (4) security of money (5) welcoming their suggestions. (p. 125)
+B Explain the social responsibility of a business towards employees. = (1) Timely reasonable remuneration to maintain standard of living (2) proper atmosphere and facilities (3) social security: PF, pension, insurance (4) recognition to employee union (5) compromising attitude of top management (6) motivation through increments, promotion, rewards (7) participation, information, children's education. (pp. 125-126)
+B 'Timely and appropriate wages become the social responsibility of a unit' - Describe. = Remuneration is the main purpose of an employee's work; improper or late pay causes dissatisfaction, so the unit must not exploit employees and must pay reasonable wages on time to maintain their standard of living. (p. 126)
+B "Social responsibility towards employees eliminates displeasure from the unit." How ? = Reasonable timely pay, good working atmosphere and facilities, social security, recognising unions, a compromising attitude treating employees like family, and motivation boost morale and remove dissatisfaction. (p. 126)
+B Explain the social responsibility of a business towards customers. = The customer is the king of the market. (1) Proper quality products in proper packing and weight without adulteration (2) reasonable price (3) continuity of supply without artificial scarcity (4) no misleading advertisements (5) after sales services. (pp. 126-127)
+B What is a reasonable price ? = A price that gives the customer proper satisfaction and the producer a proper return, rather than recovering more from consumers. (p. 126)
+B 'Protecting the interest of consumers increases the reputation of a unit' - Explain. = When a unit voluntarily gives quality goods at reasonable price, continuous supply, honest advertising and after sales service with freedom to return goods, its social status rises; if forced by law, its status diminishes. (pp. 126-127)
+B Explain the social responsibility of a business towards suppliers. = (1) Information in advance about supply requirements (2) clarity of quality and skills needed (3) timely payments as per terms. (p. 127)
+B Explain the social responsibility of a business towards the government. = (1) Abide by the laws (2) pay taxes honestly and in time (3) participate in government programmes, e.g. Clean India Campaign (4) participate in implementing the industrial policy. (p. 127)
+B Describe the social responsibility of a business towards society. = (1) Preservation of environment (2) contribution to national development (3) importance to research (4) help during emergencies (5) conservation of social and cultural heritage (6) social encouragement of weaker sections (7) employment opportunities (8) maintaining human rights. (pp. 127-128)
+B Explain in detail the sectors a business unit should serve regarding environment. = (1) Land and forest preservation: plant trees in proportion to those cut, protect fertile land from waste (2) water resources: dispose of waste so surface and underground water is not polluted (3) air and other gases: control air pollution and toxic gas leakage (4) noise pollution: layout of machinery and factory to reduce noise. (p. 128)
+B Give the meaning of business ethics. = A set of accepted principles and standards for behaviour and character that decides what is right and wrong in human relations, e.g. avoiding fraud and bribery. (p. 128)
+B Explain the difference between ethics and law. = Ethical principles cannot be enforced by an authority, while legal regulations can be implemented by authority. (p. 128)
+B "Implementation of business ethics is not possible by law." Explain. = Ethical principles are adopted voluntarily and cannot be enforced by authority; units that maintain ethical standards survive longer and grow well. (pp. 128-129)
+B Which elements are included in business ethics ? = (1) Commitment of top level management (2) publishing directional rules (3) structural formation (4) participation in decisions (5) evaluation of results. (p. 129)
+B "A business unit can increase its goodwill by performing social responsibilities." Explain. = When a unit voluntarily fulfils its responsibilities to customers, employees and society, e.g. after sales service and freedom to return goods, its social and business status increases. (p. 127)
