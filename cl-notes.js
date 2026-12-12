@@ -35,7 +35,10 @@
     hub: (L) => '<div class="dg-hub"><span class="dg-n root">' + esc(L[0][1]) + '</span>' + L.slice(1).map(([, x], i) => '<span class="dg-n p' + i + '">' + esc(x) + '</span>').join('') + '</div>',
     flow: (L) => '<div class="dg-flow">' + L.map(([, x]) => '<div class="dg-row">' + side(x) + '</div>').join('<div class="dg-arrow">' + ic('down') + '</div>') + '</div>'
   };
-  CL.diagram = (d) => '<figure class="card dg"><figcaption>' + esc(d.title) + '</figcaption>' + (DRAW[d.kind] || DRAW.tree)(d.lines) + '</figure>';
+  DRAW.img = (L, d) => '<img class="dg-img" src="/' + esc(d.src) + '" alt="' + esc(d.title) + '" loading="lazy">';
+  const most = () => '<span class="tag hot">' + esc(t('mostAsked')) + '</span>';
+  CL.diagram = (d) => '<figure class="card dg"><figcaption>' + esc(d.title) + (d.most ? most() : '') + '</figcaption>' + (DRAW[d.kind] || DRAW.tree)(d.lines, d) + '</figure>';
+  const where = (c) => [c.part ? t('partN', { n: c.part }) : '', c.page ? t('pageN', { n: c.page }) : ''].filter(Boolean).join(' · ');
 
   /* ── Helpers ── */
   const tbPool = (s, ch) => CL.pool({ s }).filter((q) => q.src === 'textbook' && (!ch || q.ch === ch)).sort((a, b) => a.id - b.id);
@@ -75,11 +78,20 @@
   CL.renderNotes = function () {
     const el = document.getElementById('tab-notes'), v = CL.state.notesView;
     const n = v && CL.notesFor(v.s);
+    if (n && v.ch === 'abbr') {
+      el.innerHTML = back('notesBack') + '<div class="page-h">' + esc(t('abbreviations')) + '</div><div class="page-sub">' + esc(CL.subjName(v.s)) + '</div>' +
+        '<div class="card nlist">' + n.abbr.map(([a, b]) => '<div class="ab"><b>' + esc(a) + '</b><span>' + esc(b) + '</span></div>').join('') + '</div>';
+      return;
+    }
     if (n && v.ch) {
       const c = n.chapters.find((x) => x.n === v.ch);
       if (c) {
         const mcq = tbPool(v.s, c.n);
-        el.innerHTML = back('notesBack') + '<div class="page-h">' + esc(t('chN', { n: c.n })) + ' · ' + esc(c.t) + '</div><div class="page-sub">' + esc(CL.subjName(v.s)) + (c.page ? ' · ' + esc(t('pageN', { n: c.page })) : '') + '</div>' +
+        el.innerHTML = back('notesBack') + '<div class="page-h">' + esc(t('chN', { n: c.n })) + ' · ' + esc(c.t) + '</div><div class="page-sub">' + esc([CL.subjName(v.s), where(c)].filter(Boolean).join(' · ')) + '</div>' +
+          ((c.topics || []).length ? '<div class="sec-h">' + ic('cap') + esc(t('impTopics')) + '</div><div class="card nlist">' +
+            c.topics.map(([x, m]) => '<div class="tp">' + esc(x) + (m ? most() : '') + '</div>').join('') + '</div>' : '') +
+          ((c.formulas || []).length ? '<div class="sec-h">' + ic('bulb') + esc(t('formulas')) + '</div><div class="card nlist">' +
+            c.formulas.map(([a, b]) => '<div class="fm"><b>' + esc(a) + '</b><code>' + esc(b) + '</code></div>').join('') + '</div>' : '') +
           (c.diagrams.length ? '<div class="sec-h">' + ic('bulb') + esc(t('impDiagrams')) + '</div>' + c.diagrams.map(CL.diagram).join('') : '') +
           (mcq.length ? '<div class="sec-h">' + ic('practice') + esc(t('textbookMcqs')) + '<button class="sec-btn" data-act="notesPractise">' + esc(t('practise')) + '</button></div><div class="card nlist">' +
             mcq.map((q, i) => '<div class="nq"><div class="nq-q"><span class="num">' + (i + 1) + '.</span> ' + esc(q.q) + '</div><ol class="nq-o">' +
@@ -91,7 +103,8 @@
     }
     if (n) {
       el.innerHTML = back('notesBack') + '<div class="page-h">' + esc(CL.subjName(v.s)) + '</div><div class="page-sub">' + esc(t('notesChSub')) + '</div>' +
-        n.chapters.map((c) => chRow(c, 'notesCh', c.n, esc([c.diagrams.length ? t(c.diagrams.length === 1 ? 'diagram1' : 'diagramsN', { n: c.diagrams.length }) : '', t('mcqsN', { n: c.mcq }), t('secBN', { n: c.secB.length })].filter(Boolean).join(' · ')))).join('');
+        n.chapters.map((c) => chRow(c, 'notesCh', c.n, esc([c.part ? t('partN', { n: c.part }) : '', c.diagrams.length ? t(c.diagrams.length === 1 ? 'diagram1' : 'diagramsN', { n: c.diagrams.length }) : '', t('mcqsN', { n: c.mcq }), c.secB.length ? t('secBN', { n: c.secB.length }) : ''].filter(Boolean).join(' · ')))).join('') +
+        ((n.abbr || []).length ? '<button class="card row" data-act="notesCh" data-arg="abbr"><span class="ch-no num">' + ic('notes') + '</span><span class="row-m"><b>' + esc(t('abbreviations')) + '</b><small>' + esc(t('abbrSub', { n: n.abbr.length })) + '</small></span>' + ic('chev', 'i chev') + '</button>' : '');
       return;
     }
     CL.state.notesView = null;
@@ -105,7 +118,7 @@
       }).join('') + (have.length ? '' : '<div class="card soon">' + ic('notes') + '<div>' + esc(t('notesSoon')) + '</div></div>');
   };
   CL.actions.notesSubj = (el) => { CL.state.notesView = { s: el.getAttribute('data-arg') }; CL.render(); window.scrollTo(0, 0); };
-  CL.actions.notesCh = (el) => { CL.state.notesView.ch = +el.getAttribute('data-arg'); CL.render(); window.scrollTo(0, 0); };
+  CL.actions.notesCh = (el) => { const a = el.getAttribute('data-arg'); CL.state.notesView.ch = a === 'abbr' ? a : +a; CL.render(); window.scrollTo(0, 0); };
   CL.actions.notesBack = () => { const v = CL.state.notesView; if (v && v.ch) delete v.ch; else CL.state.notesView = null; CL.render(); window.scrollTo(0, 0); };
   CL.actions.notesPractise = () => { const v = CL.state.notesView; CL.startQuiz(tbPool(v.s, v.ch), 'textbook', t('textbookMcqs') + ' · ' + t('chN', { n: v.ch })); };
 
@@ -114,6 +127,6 @@
     const n = CL.notesFor(s);
     if (!n) return '';
     return '<div class="card syl">' + n.chapters.map((c) => '<div class="syl-r"><span class="ch-no num">' + c.n + '</span><span class="syl-t">' + esc(c.t) + '</span>' +
-      (c.page ? '<small class="num">' + esc(t('pageShort', { n: c.page })) + '</small>' : '') + '</div>').join('') + '</div>';
+      (c.page ? '<small class="num">' + esc((c.part ? t('partN', { n: c.part }) + ' · ' : '') + t('pageShort', { n: c.page })) + '</small>' : '') + '</div>').join('') + '</div>';
   };
 })();

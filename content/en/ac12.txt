@@ -1,0 +1,329 @@
+# Accountancy (Elements of Accounts) Std 12, English medium. Source: GSEB textbook Part 1 and Part 2.
+# CH n | title | textbook page | part
+# T topic (from the chapter's contents list)   Q question | A | B | C | D | answer (textbook answer key)
+# B question = answer (one-sentence answer)   A abbreviation = meaning
+CH 1 | Introduction to Partnership | 1 | 1
+T Meaning and definition of partnership
+T Characteristics of partnership
+T Partnership deed
+T Provisions of the Indian Partnership Act, 1932 in absence of a partnership deed
+T Capital accounts of partners: fixed and fluctuating capital methods
+T Difference between fixed and fluctuating capital account methods
+T Drawings accounts of partners and interest on drawings
+T Profit and loss appropriation account
+T Difference between profit-loss account and profit-loss appropriation account
+Q What is the interest on partners' capital for a partner ? | An expense | Liability | Income | Loss | C
+Q Under which method, the interest on capital keeps on changing during the year due to the changes in the capital ? | Fluctuating capital accounts method | Fixed capital accounts method | Current accounts method | None of the above | A
+Q In which account and on which side the share of partners' share profit is recorded under the fluctuating capital account method ? | Debit to capital account | Credit to capital account | Debit to current account | Credit to current account | B
+Q At the end of the year where will you transfer drawings account, in fixed capital account method ? | To capital account | To current account | To profit and loss account | To profit and loss appropriation account | B
+Q How would you consider the interest on debit balance of partners' current account for firm ? | An expense | Liability | Income | Loss | C
+Q What is the interest on drawings of partners for a partner ? | An expense | Liability | Income | Loss | A
+Q Debit balance of profit and loss appropriation account means .......... . | gross profit | gross loss | divisible profit | divisible loss | D
+Q What percentage of interest will be paid, when no provision is made pertaining to interest on capital in the partnership deed ? | 6% | 9% | 12% | No interest | D
+Q What percentage of interest will be paid on the loan lent by the partner to the firm, when no such provision is made in the partnership deed ? | 6% | 9% | 12% | No interest | A
+Q The capital proportion of A, B and C is 3:2:1 respectively. The divisible profit is ₹ 66,000. What will be the amount of profit of C ? | ₹ 11,000 | ₹ 22,000 | ₹ 33,000 | ₹ 66,000 | B
+B What is partnership ? = Partnership is the relation between persons who have agreed to share the profit of a business carried on by all or any one of them acting for all (Section 4, Indian Partnership Act, 1932).
+B What is maximum and minimum limit of partners to constitute a partnership firm ? = A partnership firm needs at least 2 partners and can have at most 50 partners.
+B What is a partnership deed for a firm ? = A partnership deed is the written agreement between the partners that sets out the terms of the partnership.
+B Describe the objectives to prepare a partnership deed. = A partnership deed is prepared to fix the partners' rights, duties, capital, profit-sharing ratio and interest terms clearly, so that disputes are avoided.
+B How are the administrative problems solved, when no written agreement is signed between the partners ? = They are solved according to the provisions of the Indian Partnership Act, 1932.
+B Describe partners' capital account methods of a partnership firm. = Partners' capital accounts are kept by the fixed capital account method or the fluctuating capital account method.
+B Profit of a partner is credited to which account under fixed capital account method ? = It is credited to the partner's current account.
+B Additional capital introduced by partner on permanent basis is credited to which account in the fixed capital accounts method ? = It is credited to the partner's capital account.
+B The debit balance of current account of partners' is shown on which side of balance sheet ? = It is shown on the assets side of the balance sheet.
+B Write a journal entry to transfer drawings account to the capital account, at the end of the year. = Partner's Capital A/c ...Dr To Partner's Drawings A/c.
+B Profit and loss appropriation account is a part of which account ? = It is a part (extension) of the profit and loss account.
+CH 2 | Final Accounts (Financial Statements) of Partnership Firm | 34 | 1
+T Objectives of the final accounts of partnership
+T Final accounts of a partnership firm
+T Adjustments in final accounts of a partnership firm
+Q In which year partnership act was implemented in India ? | 1923 | 1932 | 1947 | 1956 | B
+Q In which proportion profit-loss will be shared between the partners if no provision is made in the partnership deed ? | Capital proportion | Gaining ratio | Sacrificing ratio | Equal proportion | D
+Q Credit balance of trading account represents .......... . | gross profit | net profit | gross loss | net loss | A
+Q Goods returned debit means .......... . | purchase | purchase return | sales | sales return | B
+Q Goods returned credit means .......... . | purchase return | sales return | purchase | sales | B
+Q Which balance is represented by bank overdraft ? | Debit balance | Credit balance | Debit and Credit | None of the above | B
+Q Where will you disclose the credit balance of profit and loss account which is shown in the trial balance ? | Trading A/c | Profit and loss A/c | Profit and loss appropriation A/c | Capital/current A/c | C
+Q Which transaction is shown at the debit side of the profit and loss appropriation account ? | Interest on drawings | Interest on debit balance of current A/c | Net profit | Amount to be transferred to general reserve | D
+Q Generally, which balance is maintained by current account ? | debit | credit | debit or credit | None of the above | C
+Q The financial position of business is disclosed by .......... . | Trial balance | Trading A/c | Balance sheet | Profit and loss A/c | C
+CH 3 | Valuation of Goodwill | 89 | 1
+T Meaning of goodwill
+T Factors affecting the valuation of goodwill
+T Need for valuation of goodwill
+T Methods of valuation of goodwill: average profit, weighted average profit, super profit, capitalisation
+Q 'Goodwill' is which type of asset ? | Tangible asset | Intangible asset | Current asset | Fictitious asset | B
+Q Goodwill depends on which aspect ? | On employee of business enterprise | On management of business enterprise | On assets of business enterprise | On future maintainable profit | D
+Q Goodwill is a financial value of .......... . | investment | prestige of business enterprise | fixed assets | competition | B
+Q Goodwill is .......... where individual skill is important. | more | less | zero | negative | B
+Q Which method is appropriate for the computation of goodwill when every year profit is increasing ? | Simple average | Weighted average | Annual growth rate | Compound growth rate | B
+Q Expected profit = .......... | Capital employed × Expected rate of return | Average profit × Expected rate of return | Weighted average profit × Expected rate of return | Assets × Expected rate of return | A
+Q Super profit means .......... . | Capital employed − Expected profit | Expected profit − Capital employed | Average profit − Expected profit | Expected profit − Average profit | C
+B What is goodwill ? = Goodwill is the money value of the good name, reputation and business connections of a firm, which help it earn more profit than normal.
+B What is revaluation of goodwill ? = Revaluation of goodwill means finding the present value of goodwill again at the time of reconstruction of the firm.
+B Which type of asset is 'goodwill' ? = Goodwill is an intangible asset.
+B Under which head goodwill is shown in the balance sheet ? = It is shown under non-current assets as an intangible (fixed) asset.
+B What is capitalised profit ? = Capitalised profit is the capital that would be needed to earn the given profit at the normal rate of return (Profit × 100 ÷ Normal rate of return).
+B What is super profit ? = Super profit is the excess of average (actual) profit over the expected (normal) profit.
+B What is average profit ? = Average profit is the total of the profits of past years divided by the number of years.
+B What is weighted average profit ? = Weighted average profit is the total of each year's profit multiplied by its weight, divided by the total of the weights.
+CH 4 | Reconstruction of Partnership | 107 | 1
+T Changes in profit and loss sharing ratio between continuing partners
+T Sacrificing ratio and gaining ratio
+T Revaluation of assets and liabilities and its accounting effects
+T Distribution of reserves and accumulated profits
+T Goodwill at the time of reconstruction
+Q At the time of the reconstruction of a partnership firm .......... is prepared. | trading account | revaluation account | realisation account | profit-loss appropriation account | B
+Q Where are the effects given when the value of assets increase at the time of the reconstruction of a partnership firm ? | Addition in assets value and the revaluation account will be credited. | Addition in assets value and the revaluation account will be debited. | Subtract from assets value and the revaluation account will be credited. | Subtract from assets value and the revaluation account will be debited. | A
+Q Where are the effects given when the value of liabilities decrease at the time of the reconstruction of a partnership firm ? | Subtract from such liabilities and the revaluation account will be credited. | Subtract from such liabilities and the revaluation account will be debited. | Addition in such liabilities and the revaluation account will be credited. | Addition in such liabilities and the revaluation account will be debited. | A
+Q Revaluation account is also known as .......... . | Capital reserves account | Profit-loss appropriation account | Profit-loss adjustment account | Profit-loss account | C
+Q In which ratio profit or loss of revaluation account is distributed between the partners ? | Sacrifice ratio | Gain ratio | New profit-loss ratio | Old profit-loss ratio | D
+Q Where is the accumulated profit as per the balance sheet is shown at the time of the reconstruction of a partnership firm ? | Credit side of revaluation account | Credit side of profit-loss appropriation account | Credit side of partners' capital account | Debit side of partners' capital account | C
+Q In the reconstruction of partnership firm, sacrifice = .......... . | New profit-loss share × Old profit-loss share | New profit-loss share − Old profit-loss share | Old profit-loss share − New profit-loss share | Old capital share − New capital share | C
+Q In the reconstruction of a partnership firm, gain ratio = .......... . | New profit-loss share − Old profit-loss share | Old profit-loss share − New profit-loss share | New capital ratio − Old capital ratio | Old capital ratio − New capital ratio | A
+Q At the time of the reconstruction of a partnership firm, investments are shown at .......... value in the balance-sheet after the revaluation. | Book value - market value | Cost value | Market value | Face value | C
+Q Where is the worker profit sharing fund shown in balance sheet at the time of the reconstruction of a partnership firm ? | Credit side of revaluation account | Liabilities of balance sheet after reconstruction | Credit side of partners' capital account | Debit side of partners' capital account | B
+B What is reconstruction of a partnership firm ? = Reconstruction is a change in the existing agreement among partners, such as a change in profit-sharing ratio, admission, retirement or death of a partner.
+B What is revaluation account ? = The revaluation account is a nominal account prepared to record the increase or decrease in the values of assets and liabilities at the time of reconstruction.
+B What is sacrifice ratio ? = Sacrifice ratio is the ratio in which partners give up their share of profit (Old share − New share).
+B What is gain ratio ? = Gain ratio is the ratio in which partners gain an extra share of profit (New share − Old share).
+B How is the consolidated profit distributed ? = Accumulated profits and reserves are distributed among the partners in their old profit-loss sharing ratio.
+B In which account revaluation account's profit-loss is transferred ? = It is transferred to the partners' capital accounts in their old profit-loss sharing ratio.
+B At which value assets-liabilities are shown in the balance sheet after revaluation ? = They are shown at their revalued (new) values.
+B Which is the other name known for the revaluation account ? = It is also known as the profit and loss adjustment account.
+CH 5 | Admission of a Partner | 143 | 1
+T Effects of admission of a new partner
+T New profit sharing ratio and sacrificing ratio
+T Accounting treatment of goodwill as per Accounting Standard-26
+T Revaluation of assets and reassessment of liabilities
+T Distribution of reserves and accumulated profit-losses
+T Adjustment of capital accounts and new balance sheet
+Q Balance of general reserve and credit balance of profit and loss account is transferred to .......... account at the time of the admission of a new partner. | capital account of newly admitted partner | all partners' capital accounts including new partner | old partners' capital accounts | revaluation account | C
+Q Goodwill appearing in the books of the firm at the time of admission of the new partner is recorded as .......... . | debited to old partners' capital accounts in their old profit-loss sharing ratio and goodwill account is credited | credited to all partners' capital accounts including new partner in their new profit-loss sharing ratio and goodwill account is debited | admitted partners' capital A/c Cr, Goodwill A/c Dr | credited to old partners' capital accounts in their old profit-loss sharing ratio and goodwill account debited | A
+Q Premium for goodwill brought by the partner is recorded on .......... side. | debit side of old partners' capital accounts in old profit-loss sharing ratio | credit side of old partners' capital accounts in their old profit-loss sharing ratio | debit side of old partners' capital accounts in their sacrificing ratio | credit side of old partners' capital accounts in their sacrificing ratio | D
+Q Revaluation account is .......... type of account. | personal | nominal | real | temporary | B
+Q When new partner brings his share of goodwill in cash, .......... account is credited. | cash | premium for goodwill | goodwill | his capital account | B
+Q As per accounting standard-26 .......... goodwill can not be shown in the books. | goodwill for which some amount is paid for consideration | internally generated | (a) and (b) both | neither of (a) and (b) | B
+Q Revaluation account is also known as .......... . | profit-loss account | profit and loss adjustment account | profit and loss appropriation account | profit and loss suspense account | B
+Q When only old profit-loss sharing ratio is given; sacrificing ratio of old partners = .......... . | equal | old ratio | old share − new share | can not be calculated | B
+Q Old partner is also required to give his share in goodwill to other old partner, when .......... . | his capital is less | his new share in new profit-loss ratio is more than his old share | his new share in new profit-loss ratio is less than his old share | his new share in new profit-loss ratio is equal to old share | B
+Q Profit or loss of revaluation account is transferred to .......... account in .......... ratio. | old partners, equal | all partners, new profit-loss sharing ratio | old partners, sacrificing ratio | old partners, old ratio | D
+B How is a new partner admitted in a firm ? = A new partner is admitted with the consent of all the existing partners (Section 31 of the Indian Partnership Act, 1932).
+B For what purpose a new partner is admitted in a firm ? = A new partner is admitted to bring in more capital, skill or experience for the growth of the business.
+B State necessary accounting adjustments at the time of the admission of a new partner. = New and sacrificing ratio, goodwill, revaluation of assets and liabilities, reserves and accumulated profits, and capital adjustment.
+B State rights of a new partner. = A new partner gets the right to share the profits and the assets of the firm and to take part in its business.
+B Why assets and liabilities are revalued at the time of the admission of a new partner ? = So that the profit or loss due to changes in their values, which belongs to the old partners, is given to the old partners only.
+B Why a new partner is required to give his share in goodwill ? = Because he gets a share in the future profits earned from the goodwill built up by the old partners, who sacrifice their share for him.
+B What is sacrificing ratio ? How it is calculated ? = It is the ratio in which old partners give up their share of profit for the new partner; Sacrifice = Old share − New share.
+B Explain with reasons the accounting treatment of reserves and accumulated profit and loss appearing in the books of the firm at the time of the admission of a new partner. = They belong to the old partners, so they are transferred to the old partners' capital accounts in their old profit-loss sharing ratio.
+B When revaluation account is debited and credited ? = It is debited for a decrease in assets or an increase in liabilities, and credited for an increase in assets or a decrease in liabilities.
+B State provision for the goodwill as per accounting standard-26. = As per AS-26, only purchased goodwill (for which consideration is paid) is recorded in the books; internally generated goodwill is not recorded.
+CH 6 | Retirement / Death of a Partner | 216 | 1
+T Circumstances of retirement of a partner
+T New profit and loss sharing ratio and gaining ratio
+T Accounting treatment of goodwill
+T Revaluation of assets and liabilities
+T Distribution of reserves and accumulated profit-losses
+T Amount payable to the retiring partner
+T Amount payable to the deceased partner's executor
+Q Debit balance of profit and loss account shown in the balance sheet at the time of retirement of a partner is .......... . | recorded on the debit side of all partners' capital accounts including the retiring partner in their old profit-loss sharing ratio | recorded on the credit side of all partners' capital accounts including the retiring partner in their old profit-loss sharing ratio | credit side of the retiring partners' capital account only | debit side of the remaining partners' capital accounts in their gaining ratio | A
+Q Goodwill shown in the balance sheet at the time of the retirement of a partner is recorded .......... . | shown in new balance sheet, if decided by partners | debit side of all partners' capital accounts in their old profit-loss sharing ratio | credit side of all partners' capital accounts in their old profit-loss sharing ratio | debit side of retiring partners' capital account only | B
+Q Goodwill payable to the retiring partner is recorded as .......... . | credit side of all partners' capital accounts, in their old profit-loss sharing ratio | credit side of all partners' capital accounts, in their gaining ratio | debit side of continuing partners' capital accounts, in their gaining ratio | debit side of continuing partners' capital accounts, in their new profit-loss sharing ratio | C
+Q When only old profit-loss sharing ratio is given, gaining ratio of remaining partners will be .......... . | 1:1 | old ratio | capital ratio | can not be calculated | B
+Q A partner, except the retiring partner also receives goodwill when .......... . | his capital is more | new share in new profit-loss sharing ratio is more than his old share | new share in new profit-loss sharing ratio is less than his old share | new share and old share are equal | C
+Q Loss of revaluation account at the time of retirement or death is recorded in .......... account in .......... ratio on .......... side of the capital accounts. | remaining partners, new profit-loss sharing, debit | all partners, old profit-loss sharing, credit | all partners, old profit-loss sharing, debit | all partners, equal proportion, debit | C
+Q If partnership deed is silent, interest is payable at .......... on unpaid amount payable to the retiring partner. | 10 % p.a. | 12 % p.a. | 6 % p.a. | zero | C
+Q Accounting year ends on 31-3-2016. A partner dies on 30-6-2016. Deceased partners' share in profit is 1/3. Profit share payable to the partner is to be calculated on the basis of last year's profit ₹ 24,000. .......... amount will be paid as share in profit at the time of death. | ₹ 8000 | ₹ 24,000 | ₹ 1333 | ₹ 2000 | D
+Q Sweta, Geeta and Jyoti are equal partners. Gita retires. Gita's share is gained by Sweta and Jyoti equally. New profit and loss sharing ratio of Sweta and Jyoti will be .......... . | 3:1 | 2:1 | 1:2 | 1:1 | D
+Q Workmen profit sharing fund is recorded as .......... at the time of the retirement of a partner. | a liability in new balance sheet | credited to all partners' capital account in their old profit-loss sharing ratio | debited to all partners' capital account in their old profit-loss sharing ratio | credited to the retiring partners' capital account | A
+B State the circumstances of the retirement of a partner. = A partner may retire because of old age, ill health, disagreement with other partners, or as provided in the partnership deed.
+B Which important accounting aspects are considered at the time of the retirement or death of a partner ? = New and gaining ratio, goodwill, revaluation of assets and liabilities, reserves and accumulated profits, and the amount payable to the partner.
+B Which balances are credited to all partners' capital accounts in their old profit-loss sharing ratio ? = General reserve, credit balance of profit and loss account, other reserves and profit on revaluation.
+B Which balances are debited to all partners' capital accounts in their old profit-loss sharing ratio ? = Debit balance of profit and loss account, old goodwill, fictitious assets and loss on revaluation.
+B Explain accounting treatment of old goodwill appearing in the balance sheet of the firm at the time of the retirement of a partner. = Old goodwill is written off by debiting all partners' capital accounts in their old profit-loss sharing ratio.
+B Explain accounting treatment of the new goodwill of the firm valued at the time of the retirement of a partner. = The retiring partner's share of goodwill is credited to his capital account and debited to the gaining partners' capital accounts in their gaining ratio.
+B When and why the profit and loss adjustment account is prepared ? = It is prepared at the time of reconstruction to record the profit or loss arising from the revaluation of assets and liabilities.
+B Who gives the share in goodwill to the retiring or deceased partner ? Why ? = The continuing partners give it in their gaining ratio, because they gain his share of future profits.
+CH 7 | Dissolution of Partnership Firm | 275 | 1
+T Meaning of dissolution
+T Dissolution of firm and dissolution of partnership
+T Accounting treatment of dissolution: realisation account
+Q How many methods are there for dissolution of a partnership firm ? | One | Three | Two | Four | C
+Q Which of the following account is opened to incorporate the accounting effect of assets and liabilities of the partnership firm at the time of dissolution ? | Profit and loss account | Profit and loss appropriation account | Revaluation account | Realisation account | D
+Q What is the type of realisation account ? | Balance sheet | Personal | Real | Nominal | D
+Q Which is the first payment made from the realisation of assets, at the time of the dissolution of a firm ? | Dissolution expense | Loan of partner's wife | Liabilities towards third parties | Partners' loan | A
+Q Which of the following amount will be written at the credit side of realisation account, when there is balance of debtors ₹ 24,500 and bad debt reserve of ₹ 2500 in the balance sheet at the time of the dissolution of a firm ? | ₹ 24,500 | ₹ 2500 | ₹ 22,000 | ₹ 27,000 | B
+Q To which account credit balance of general reserve, workmen accident compensation fund, credit balance of profit and loss account is transferred at the time of the dissolution of a firm ? | Realisation A/c | Cash A/c | Profit and loss A/c | Partners' capital A/c | D
+CH 8 | Accounting for Share Capital | 1 | 2
+T Types of companies
+T Share and share capital: meaning, nature and types
+T Steps for issue of equity shares
+T Over subscription and under subscription of shares
+T I.P.O. and F.P.O.
+T Calls-in-arrears and calls-in-advance
+T Issue of shares at premium
+T Forfeiture and reissue of forfeited shares
+T Pro-rata allotment of shares
+T Issue of shares for consideration other than cash
+T Presentation of share capital in the company's vertical balance sheet
+Q At what minimum price per share company can issue shares according to current provisions of Companies Act ? | ₹ 100 | ₹ 1000 | ₹ 1 | ₹ 0.50 | C
+Q For public issue of shares company has to take a permission from whom ? | Central government | SEBI | State government | Reserve Bank | B
+Q As per SEBI guidelines, the minimum amount on each share called by company on application must be at least .......... % of the issue price. | 25 | 30 | 5 | 20 | A
+Q If the company does not receive subscription for at least .......... of the public issue, then share issue would be cancelled. | 50 % | 75 % | 90 % | 100 % | C
+Q At what maximum rate of percentage for premium on the face value of shares can be declared by the company on their issue shares ? | 10 % | 100 % | 25 % | No limit | D
+Q When shares are forfeited then amount called up on forfeited shares is .......... . | debited to share forfeiture A/c | credited to share forfeiture A/c | credited to share capital A/c | debited to share capital A/c | D
+Q What is the maximum rate of interest charged by company on calls-in-arrears as per schedule I of Table F ? | at 15 % p.a. | at 10 % p.a. | at 2 % p.m. | at 1 % p.m. | B
+Q When all the forfeited shares are reissued then balance of share forfeiture account is transferred to .......... account. | share capital | profit-loss | capital reserve | general reserve | C
+Q If premium amount has not been received on forfeited shares then proportionate amount of premium is .......... . | debited to securities premium account | credited to securities premium account | credited to capital reserve account | debited to share capital account | A
+Q Which of the following is not shown under the heading 'Share Capital' in a balance sheet ? | Authorised capital | Issued capital | Reserve capital | Subscribed capital | C
+B What is share and share capital ? = A share is the smallest unit of the capital of a company, and the total capital raised by issuing shares is called share capital.
+B What is securities premium ? = Securities premium is the amount received over and above the face value of a share.
+B What is meant by share forfeiture ? = Share forfeiture means cancelling the shares of a shareholder who fails to pay the called-up amount, and taking back the amount already paid.
+B In which circumstances do companies issue shares for consideration other than cash ? = When a company buys assets or a business from vendors, or pays promoters or others for their services, it may issue shares instead of paying cash.
+B What is under-subscription and over-subscription of shares ? = Under-subscription is when applications are received for fewer shares than offered; over-subscription is when they are received for more shares than offered.
+B What is pro-rata allotment of shares ? = Pro-rata allotment means allotting shares to applicants in proportion to the shares applied for, when the issue is over-subscribed.
+B Give any two uses of amount of securities premium reserve. = It can be used to issue fully paid bonus shares and to write off preliminary expenses or discount on issue of shares or debentures.
+CH 9 | Accounting for Debentures | 64 | 2
+T Important points relating to debentures
+T Types of debentures
+T Procedure and accounting for issue of debentures
+T Issue of debentures for consideration other than cash
+T Issue of debentures as collateral security
+T Interest on debentures
+T Redemption of debentures: sources of finance and methods
+T Difference between shares and debentures
+Q Debenture is .......... for a company. | capital | receivable | liability | asset | C
+Q Company gives .......... on their debentures to debentureholders. | dividend | interest | share in profit | both interest and dividend | B
+Q At what rate debentures would be issued at discount ? | 10 % | 5 % | 20 % | rates as decided by board of directors | D
+Q The issued debentures by the company are shown under which head in the balance sheet ? | Non-current liabilities | Share capital and reserves | Current liabilities | Investments | A
+Q The amount of premium received on issuing debentures at premium is transferred to which account ? | Capital reserve A/c | General reserve A/c | Securities premium reserve A/c | Statement of profit and loss A/c | C
+Q The amount of premium received on issuing debentures at premium is .......... . | revenue profit | capital loss | revenue loss | capital profit | D
+Q When full amount of the debenture is called on application by the company then, that amount is credited to which account ? | Debenture application A/c | Debenture application and allotment A/c | Debenture allotment A/c | Debentureholders A/c | B
+Q Before the company decides to redeem the debentures out of capital, the company has to transfer .......... % of total face value of issued debentures to debenture redemption reserve A/c. | 10 | 25 | 100 | 15 | B
+Q Before the company decides to redeem the debentures out of profit, the company has to transfer .......... % of total face value of issued debentures to debenture redemption reserve A/c. | 10 | 25 | 100 | 15 | C
+Q As per companies rules 2014, the amount that is at least .......... % of face value of the debentures to be redeemed by the end of financial year i.e. 31st March, should be invested at the beginning of the year i.e. upto 30th April. | 25 | 15 | 100 | 10 | B
+B What is debenture ? = A debenture is a written acknowledgement of debt issued by a company under its common seal, on which a fixed rate of interest is paid.
+B Who is called debentureholder ? = A person who holds the debentures of a company, and is thus its creditor, is called a debentureholder.
+B According to Companies Act, 2013, for what duration can a company issue debentures ? = Under the Companies Act, 2013, debentures are generally issued for a period of up to 10 years.
+B Under which head 'Securities premium reserve account' appears in the balance sheet ? = It appears under the head 'Reserves and Surplus' in shareholders' funds.
+B What is meant by debenture discount ? = Debenture discount is the amount by which the issue price of a debenture is less than its face value.
+B Give the provision for writing off the amount of discount on debentures. = Discount on issue of debentures is written off from securities premium reserve or from the statement of profit and loss during the life of the debentures.
+B What is meant by 'Issue of debentures for consideration other than cash' ? = It means issuing debentures to vendors in payment for assets or a business purchased, instead of paying cash.
+B What is meant by 'Loss on issue of debentures' ? = It is the discount on issue and/or the premium payable on redemption, which is a capital loss for the company.
+B What are the arrangements by the company to fulfil the required amount for the redemption of debentures. = The company creates a debenture redemption reserve and invests the required percentage in specified securities.
+B Explain the methods of redemption of debentures. = Debentures are redeemed in a lump sum at the end of the period, in instalments, by purchase in the open market, or by conversion into shares.
+CH 10 | Company Final Accounts | 116 | 2
+T Meaning of financial statements
+T Financial year
+T Characteristics and objectives of financial statements
+T Form of balance sheet and general instructions (Schedule III)
+T Form of statement of profit and loss and general instructions
+Q Financial statements of a company includes .......... . | statement of profit and loss and balance sheet | cash flow statement and statement showing changes in equity | notes to the accounts | all of above | D
+Q It is compulsory to prepare statement of profit and loss and balance sheet in .......... form as per schedule III of Companies Act, 2013. | horizontal or T | vertical | statement of profit and loss is horizontal and balance sheet vertical | statement of profit and loss is vertical and balance sheet horizontal | B
+Q .......... is/are compulsory to prepare in specified form as per schedule III of Companies Act, 2013. | Balance sheet | Statement of profit and loss | Balance sheet and statement of profit and loss both | Neither balance sheet nor statement of profit and loss | C
+Q For .......... it is compulsory to prepare statement of profit and loss and balance sheet in specified vertical form. | sole proprietorship | partnership | all companies | companies except insurance company, electricity company and banking company | D
+Q Balance sheet is prepared .......... while statement of profit and loss is prepared .......... . | for a particular accounting period, as at particular date | as at particular date, for a particular accounting period | as at particular date, as at particular date | for a particular accounting period, for a particular accounting period | B
+Q .......... shows financial position of a company while .......... shows financial performance of a company. | Statement of profit and loss, cash flow statement | Balance sheet, cash flow statement | Statement of profit and loss, balance sheet | Balance sheet, statement of profit and loss | D
+Q Assets and liabilities of a company are classified into .......... and .......... as per Companies Act, 2013. | current, fixed | fixed, fixed | for short-term, for long-term | current, non-current | D
+Q .......... assets is considered as current asset. | Convertible into cash during 12 months after the date of balance sheet | Realisable during 12 months after the date of balance sheet | Consumable within 12 months after the date of balance sheet | All of above | D
+Q A machine to be sold during 12 months after the date of balance sheet is considered as .......... as per Companies Act, 2013. | fixed asset | non-current asset | current asset | expense | C
+B What is financial statements ? = Financial statements are the statements that show a company's financial performance for a period and its financial position on a date.
+B What is included in financial statements ? = Balance sheet, statement of profit and loss, cash flow statement, statement of changes in equity and notes to accounts.
+B State characteristics of financial statements. = They are prepared for a fixed period, based on recorded facts, accounting conventions and personal judgement, and in the form given in Schedule III.
+B State objectives of preparing financial statements. = To find the profit or loss for the year and to show the financial position of the company on a date.
+B State main headings of equity and liabilities side of balance sheet as per schedule-III of Companies Act, 2013. = Shareholders' funds, share application money pending allotment, non-current liabilities and current liabilities.
+B Show the classification of non-current liabilities. = Long-term borrowings, deferred tax liabilities (net), other long-term liabilities and long-term provisions.
+B Show the classification of current liabilities as per schedule-III of Companies Act, 2013. = Short-term borrowings, trade payables, other current liabilities and short-term provisions.
+B What is current asset and non-current asset ? = A current asset is expected to be realised, sold or used within 12 months (one operating cycle); all other assets are non-current assets.
+B What is current liability and non-current liability ? = A current liability is payable within 12 months (one operating cycle); a liability payable after that is non-current.
+B Show the classification of current assets as per schedule-III of Companies Act, 2013. = Current investments, inventories, trade receivables, cash and cash equivalents, short-term loans and advances, and other current assets.
+CH 11 | Analysis of Financial Statements | 153 | 2
+T Meaning, objectives and types of financial statements
+T Meaning, types, objectives and uses of financial analysis
+T Users and limitations of analysis of financial statements
+T Stages and tools of analysis of financial statements
+T Comparative statements
+T Common size statements
+Q Which of the following analysis shows stakeholder-based classification ? | External analysis | Horizontal analysis | Short-term analysis | Vertical analysis | A
+Q How many assets are analysed in the financial statement analysis ? | 1 | 2 | 3 | 4 | D
+Q The information regarding the use of assets gives the analysis of .......... . | profitability | liquidity | solvency | efficiency | D
+Q The analysis of the financial statements .......... . | presents only results | provides historical information | makes interpretation | none of the above | C
+Q The expenses of the current year of a company is ₹ 6,00,000; and if it is increased by 20 % compared to the previous year, what would be the expenses of the previous year ? | ₹ 1,20,000 | ₹ 5,00,000 | ₹ 7,20,000 | None of these | B
+B What is financial analysis ? = Financial analysis is the study of the relationship between items of financial statements to judge the profitability and financial position of a business.
+B Describe the types of financial analysis on the basis of parties. = On the basis of parties, financial analysis is internal analysis or external analysis.
+B Describe the types of financial analysis on the basis of time. = On the basis of time, financial analysis is short-term analysis or long-term analysis.
+B What is horizontal analysis ? = Horizontal analysis compares the same items of financial statements over two or more years.
+B What is vertical analysis ? = Vertical analysis studies the relationship of items in the financial statements of one year to a common base.
+CH 12 | Accounting Ratios and Analysis | 210 | 2
+T Characteristics, objectives and limitations of ratio analysis
+T Presentation and classification of ratios
+T Profitability ratios
+T Liquidity ratios
+T Solvency ratios
+T Efficiency ratios
+Q Which of the following is correct for accounting ratios ? | Comparison with ratios developed by the firm | Comparison with ratios of industry | Comparison with ratios of competitors | All of the above | D
+Q In which terms ratios are presented ? | Proportion | Percentage | Time | All of the above | D
+Q For which of the following items the ratio is computed in days ? | For total purchase | For credit sales | For credit purchase | Both (b) and (c) | D
+Q Which of the following ratios are included in traditional classification ? | Composite ratios | Liquidity ratios | Profitability ratios | Solvency ratios | A
+Q Which of the following ratios is revenue based profitability ratio ? | Gross profit ratio | Net profit ratio | Operating ratio | Both (a) and (b) | D
+Q A company has the purchase of ₹ 90,000, the purchase expenses of ₹ 15,000, the changes in stock (₹ 15,000) and sales of ₹ 1,50,000. Determine the gross profit ratio. | 40 % | 13.33 % | 20 % | None of the above | A
+Q Which of the following is not included in operating expense ? | Loss on sale of asset | Loss due to fire | Interest paid | All of the above | D
+Q The cost of goods sold of a company is ₹ 10,00,000. Operating expenses are ₹ 2,00,000. Non-operating expenses are ₹ 3,00,000. Financial expenses are ₹ 1,00,000. If total sales is ₹ 20,00,000, determine operating profit ratio. | 20 % | 40 % | 30 % | 28 % | B
+Q Liquidity ratio is .......... . | measurement of solvency | measurement of short-term profitability | measurement of profitability | measurement of liquidity | D
+Q Which of the following is not included to compute current ratio ? | Debtors | Stock | Bills receivables | Furniture | D
+Q Working capital means .......... . | difference between current assets and non-current assets | difference between current liabilities and non-current assets | difference between current assets and non-current liabilities | difference between current assets and current liabilities | D
+Q To arrive at liquid assets which of the following is deducted from current assets ? | Stock | Cash and cash equivalent | Debtors | Bills receivables | A
+B What is ratio ? = A ratio is the mathematical relationship between two accounting figures.
+B When ratio is useful ? = A ratio is useful when it is compared with past ratios of the firm, ratios of other firms or industry standards.
+B In which forms ratios can be presented ? = Ratios can be presented as a proportion, a percentage or a number of times (or days).
+B What is the cost of goods sold ? = Cost of goods sold = Opening stock + Purchases + Direct expenses − Closing stock.
+B The gross profit ratio and the net profit ratios are revenue based ratios or expense based ratios ? = They are revenue based ratios.
+B When the changes in stock is positive, whether it will be added to cost of goods sold or deducted ? = A positive change in stock is added to the cost of goods sold.
+B Give one illustration of financial expense. = Interest paid on debentures or loans is a financial expense.
+B Are financial expenses included to determine operating ratio ? = No, financial expenses are not included in operating ratio.
+B What is indicated by liquidity ratios ? = Liquidity ratios show the firm's ability to pay its short-term liabilities.
+B Will the current ratio increase or decrease when the current assets increase and the current liabilities remain unchanged ? = The current ratio will increase.
+B What is the shareholders' funds ? = Shareholders' funds = Equity share capital + Preference share capital + Reserves and surplus.
+B What is indicated by interest coverage ratio ? = It shows how many times the profit before interest and tax covers the interest payable.
+B Which is better out of high interest coverage ratio and low interest coverage ratio ? = A high interest coverage ratio is better.
+B By which ratios efficiency is measured ? = Efficiency is measured by turnover (activity) ratios, such as stock, debtors, creditors and working capital turnover ratios.
+B In order to arrive at trade receivables is bad debts reserve deducted from debtors ? = No, trade receivables are taken before deducting the provision for bad debts.
+CH 13 | Cash Flow Statement | 250 | 2
+T Meaning of cash, cash equivalents and cash flow
+T Classification of cash flow activities
+T Special activities
+T Cash flow statement
+T Cash flow from operating, investing and financing activities
+Q How many activities are there in cash flow statement ? | Five | Four | Three | Two | C
+Q Cash equivalent has .......... . | higher liquidity | higher solvency | higher profitability | all of the above | A
+Q Decrease in current assets and increase in current liabilities .......... . | are cash inflow and cash outflow respectively | are cash outflow and cash inflow respectively | both are cash inflows | both are cash outflows | C
+Q Increase in current assets and decrease in current liabilities .......... . | both are cash outflows | both are cash inflows | are cash outflow and cash inflow respectively | are cash inflow and cash outflow respectively | A
+Q Collection of debtors and bills receivable is .......... . | cash inflow of operating activity | cash outflow of operating activity | cash inflow of financing activity | cash inflow of investing activity | A
+Q Which of the following transaction is always transaction of operating activity ? | Interest paid on loan | Dividend received | Dividend paid | Salary expense | D
+Q Dividend or interest received on investment is .......... . | added to cash flow of operating activity | deducted from cash flow of financing activity | added to cash flow of investing activity | deducted from cash flow of investing activity | C
+Q Bank overdraft .......... . | is current liability but considered as financing activity | is current liability but considered as operating activity | is current liability but considered as investing activity | is not activity of cash flow statement | A
+Q Rent received .......... . | is added to operating activity and deducted from financing activity | is added to operating activity and added to financing activity | is added to operating activity and added to investing activity | is deducted from operating activity and added to investing activity | D
+Q Reduction in goodwill in current year as compared to previous year is .......... . | sale of goodwill | purchase of goodwill | written off goodwill | all of the above | C
+Q Cash deposited in bank is .......... . | cash outflow of operating activity | cash outflow of financing activity | cash outflow of investing activity | not cash flow | D
+Q Which of the following is included in financial expense ? | Factory expenses | Administrative expenses | Sales expenses | Interest expenses | D
+Q Payment of interim dividend is .......... . | deducted from operating statement and added to financing activity | deducted from operating statement and added to investing activity | added to operating statement and deducted from financing activity | none of the above | C
+B What is cash flow ? = Cash flow means the inflow and outflow of cash and cash equivalents.
+B What is cash and cash equivalent ? = Cash means cash in hand and demand deposits with banks; cash equivalents are short-term, highly liquid investments easily convertible into known amounts of cash.
+B What is cash flow statement ? = A cash flow statement shows the inflows and outflows of cash and cash equivalents from operating, investing and financing activities during a period.
+B What is operating activities ? = Operating activities are the main revenue-producing activities of the enterprise.
+B What is investing activities ? = Investing activities are the purchase and sale of long-term assets and investments.
+B What is financing activities ? = Financing activities are those that change the size and composition of the owners' capital and borrowings of the enterprise.
+B Which transactions are always operating activities ? = Cash sales, collection from debtors, payment to creditors, and payment of salaries and other operating expenses.
+B Which transactions are always investing activities ? = Purchase and sale of fixed assets and long-term investments.
+B Which transactions are always financing activities ? = Issue and redemption of shares and debentures, raising and repaying long-term loans, and payment of dividend.
+B Give illustration of such transaction from where two activities are taking place. = Payment of a loan instalment with interest: the instalment is a financing activity and the interest (for a non-finance company) is also shown under financing, while for a finance company the interest is operating.
+B Give illustration of 'is cash transaction but not cash flow'. = Cash deposited into the bank or withdrawn from the bank is a cash transaction but not a cash flow.
+B Where are the self constructed assets recorded ? = Expenses on self-constructed assets are recorded as cash outflow of investing activities.
+B To which activity increase/decrease of bank overdraft is recorded ? = It is recorded under financing activities.
+B For which activity underwriting commission paid is considered ? = It is considered a financing activity.
+B As which activity income tax payment and income tax refund are considered ? Why ? = They are considered operating activities, because tax arises from the operating profit of the enterprise.
+B Give illustration of any two operating incomes. = Revenue from sale of goods and commission received.
+B Where addition in general reserve is recorded ? = Transfer to general reserve is added back to net profit while finding cash flow from operating activities, because it is not a cash outflow.
+B Describe whether cash flow would increase or decrease due to following transactions ? (i) Increase in current assets (ii) Decrease in current assets (iii) Increase in current liabilities (iv) Decrease in current liabilities = (i) decrease (ii) increase (iii) increase (iv) decrease.
+B In which activity the received dividend and interest are recorded ? = For a non-finance company, they are recorded under investing activities.
+B In which activity the paid dividend and interest are recorded ? = For a non-finance company, they are recorded under financing activities.

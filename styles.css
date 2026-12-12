@@ -293,3 +293,12 @@ small{font-size:12px}
 .dg-row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
 .dg-flow>.dg-row:first-child .dg-n,.dg-flow>.dg-row:last-child .dg-n{background:var(--accent);border-color:var(--accent);color:var(--onAccent)}
 .dg-arrow{color:var(--accentText);height:22px}.dg-arrow .i{width:18px;height:18px}
+/* Notes: important topics, formulas, abbreviations, textbook diagram images */
+.tp{padding:9px 12px;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:13.5px}
+.tp:last-child,.fm:last-child,.ab:last-child{border-bottom:0}
+.fm{padding:10px 12px;border-bottom:1px solid var(--border);display:flex;flex-direction:column;gap:4px;font-size:13px}
+.fm code{font-family:inherit;font-weight:600;color:var(--accentText);background:var(--accentBg);padding:6px 8px;border-radius:7px;white-space:pre-wrap}
+.ab{padding:9px 12px;border-bottom:1px solid var(--border);display:grid;grid-template-columns:minmax(64px,30%) 1fr;gap:10px;font-size:13px}
+.dg figcaption{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.dg-img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+body.dark .dg-img{filter:invert(.92) hue-rotate(180deg) contrast(.95)}
