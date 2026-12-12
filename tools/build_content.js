@@ -38,14 +38,15 @@ function parse(file) {
       ch.formulas.push([body.slice(0, k).trim(), body.slice(k + 3).trim()]); return;
     }
     if (tag === 'Q') {
-      const p = body.split('|').map((x) => x.trim());
+      // "\|" inside a question or option is a literal bar (e.g. modulus |x − 3|); the answer letter may be a–d or A–D
+      const p = body.split(/(?<!\\)\|/).map((x) => x.replace(/\\\|/g, '|').trim());
+      if (p.length === 6) p[5] = p[5].toUpperCase();
       if (p.length !== 6 || !/^[ABCD]$/.test(p[5]) || p.slice(0, 5).some((x) => !x)) throw new Error(at + 'Q needs: question | A | B | C | D | answer letter');
       ch.mcq.push({ q: p[0], o: p.slice(1, 5), a: 'ABCD'.indexOf(p[5]) }); return;
     }
     if (tag === 'B') {
-      const k = body.indexOf(' = ');
-      if (k < 0) throw new Error(at + 'B needs: question = answer');
-      ch.secB.push([body.slice(0, k).trim(), body.slice(k + 3).trim()]); return;
+      const k = body.indexOf(' = ');      // "B question" alone: the textbook gives no answer, so none is shown
+      ch.secB.push(k < 0 ? [body.trim(), ''] : [body.slice(0, k).trim(), body.slice(k + 3).trim()]); return;
     }
     if (tag === 'D') {                       // D kind | title | [most]   or   D img | title | img/textbook/x.png | [most]
       const [kind, title, ...more] = body.split('|').map((x) => x.trim());

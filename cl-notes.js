@@ -93,7 +93,7 @@
             c.formulas.map(([a, b]) => '<div class="fm"><b>' + esc(a) + '</b><code>' + esc(b) + '</code></div>').join('') + '</div>' : '') +
           (c.diagrams.length ? '<div class="sec-h">' + ic('bulb') + esc(t('impDiagrams')) + '</div>' + c.diagrams.map(CL.diagram).join('') : '') +
           (c.secB.length ? '<div class="sec-h">' + ic('notes') + esc(t('secBQs')) + '</div><div class="card nlist">' +
-            c.secB.map(([q, a], i) => '<div class="nb"><div class="nb-q"><span class="num">' + (i + 1) + '.</span> ' + esc(q) + '</div><div class="nb-a">' + esc(a) + '</div></div>').join('') + '</div>' : '');
+            c.secB.map(([q, a], i) => '<div class="nb"><div class="nb-q"><span class="num">' + (i + 1) + '.</span> ' + esc(q) + '</div>' + (a ? '<div class="nb-a">' + esc(a) + '</div>' : '') + '</div>').join('') + '</div>' : '');
         return;
       }
     }
