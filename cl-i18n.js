@@ -35,13 +35,22 @@ CL.TEXT = {
     overall: 'Overall', bySubject: 'By subject', byLevel: 'By level', recent: 'Recent practice', nothingYet: 'Nothing yet. Start with Today’s 10.',
     std: 'Std', medium_: 'Medium', english: 'English', gujarati: 'Gujarati', settings: 'Settings', dark: 'Dark mode', language: 'Screen language',
     editSetup: 'Change Std / medium', signOut: 'Sign out', leaderboard: 'Leaderboard',
-    welcome: 'Practise smart. Score more in Section A & B.', google: 'Continue with Google', useEmail: 'Use email instead',
+    welcome: 'Practise smart. Score more in Section A & B.', google: 'Continue with Google', useEmail: 'Sign in with email',
     email: 'Email', password: 'Password', name: 'Your name', signIn: 'Sign in', signUp: 'Create account', forgot: 'Forgot password?',
     haveAccount: 'Already have an account? Sign in', newHere: 'New here? Create account', resetSent: 'Password reset link sent to your email',
     setupTitle: 'Set up your study', pickStd: 'Which Std are you in?', pickMedium: 'Your medium', city: 'City (optional)', letsGo: "Let's start",
     guEmpty: 'Gujarati-medium questions are being added. You can practise in English medium meanwhile.', switchEn: 'Use English medium',
     offline: 'You are offline. Practice still works.', saved: 'Saved', blocked: 'This account is blocked. Contact CommerceLab support.',
-    verifyEmail: 'Check your email to verify your account.', moved: 'Your old CommerceLab progress has been brought over.'
+    verifyEmail: 'Check your email to verify your account.', moved: 'Your old CommerceLab progress has been brought over.',
+    authTag: 'GSEB · Std 11 & 12 · Commerce', googleNote: 'New here? The same button creates your account.', or: 'or',
+    createFree: 'Create an account', signInGo: 'Sign in →', noAccount: 'New here?', emailPh: 'you@example.com', passwordPh: 'Your password',
+    newPassPh: 'At least 6 characters', namePh: 'Full name', emailHint: 'We use it only for sign-in and password reset.', signUpGo: 'Create account →',
+    haveAcc: 'Already have an account?', resetTitle: 'Reset password', resetHelp: 'Enter your account email. We will send a link to set a new password.',
+    show: 'Show', hide: 'Hide', serverErrT: 'Signed in, but the app could not load your account', tryAgain: 'Try again',
+    f1t: 'Section A practice', f1s: 'Textbook MCQs, chapter-wise, with explanations', f2t: 'Section B answers', f2s: 'Model answers from the textbook, with page numbers',
+    f3t: 'Tests and progress', f3s: 'Timed tests, streaks, XP and your weak chapters', f4t: 'English and Gujarati', f4s: 'Accounts, Statistics, Economics, OCM',
+    installT: 'Add to Home Screen', installS: 'Open CommerceLab like an app', authFoot: 'Made for GSEB Commerce students',
+    netErr: 'Could not reach the CommerceLab server. Check your internet and try again.'
   },
   gu: {
     back: 'પાછા', sendLink: 'રીસેટ લિંક મોકલો', setupSub: 'GSEB કોમર્સ · 20 સેકન્ડ લાગશે', prev: 'પાછળ', skipped: 'છોડેલા', submit: 'ટેસ્ટ સબમિટ કરો',
@@ -76,13 +85,22 @@ CL.TEXT = {
     overall: 'કુલ', bySubject: 'વિષય પ્રમાણે', byLevel: 'લેવલ પ્રમાણે', recent: 'તાજેતરની પ્રેક્ટિસ', nothingYet: 'હજી કંઈ નથી. આજના 10 થી શરૂ કરો.',
     std: 'ધોરણ', medium_: 'માધ્યમ', english: 'અંગ્રેજી', gujarati: 'ગુજરાતી', settings: 'સેટિંગ્સ', dark: 'ડાર્ક મોડ', language: 'સ્ક્રીનની ભાષા',
     editSetup: 'ધોરણ / માધ્યમ બદલો', signOut: 'સાઇન આઉટ', leaderboard: 'લીડરબોર્ડ',
-    welcome: 'સ્માર્ટ પ્રેક્ટિસ કરો. વિભાગ A અને B માં વધુ ગુણ મેળવો.', google: 'Google થી ચાલુ રાખો', useEmail: 'ઇમેઇલ વાપરો',
+    welcome: 'સ્માર્ટ પ્રેક્ટિસ કરો. વિભાગ A અને B માં વધુ ગુણ મેળવો.', google: 'Google થી ચાલુ રાખો', useEmail: 'ઇમેઇલથી સાઇન ઇન',
     email: 'ઇમેઇલ', password: 'પાસવર્ડ', name: 'તમારું નામ', signIn: 'સાઇન ઇન', signUp: 'એકાઉન્ટ બનાવો', forgot: 'પાસવર્ડ ભૂલી ગયા?',
     haveAccount: 'એકાઉન્ટ છે? સાઇન ઇન કરો', newHere: 'નવા છો? એકાઉન્ટ બનાવો', resetSent: 'પાસવર્ડ બદલવાની લિંક ઇમેઇલ પર મોકલી છે',
     setupTitle: 'તમારો અભ્યાસ સેટ કરો', pickStd: 'તમે કયા ધોરણમાં છો?', pickMedium: 'તમારું માધ્યમ', city: 'શહેર (વૈકલ્પિક)', letsGo: 'શરૂ કરીએ',
     guEmpty: 'ગુજરાતી માધ્યમના પ્રશ્નો ઉમેરાઈ રહ્યા છે. ત્યાં સુધી અંગ્રેજી માધ્યમમાં પ્રેક્ટિસ કરી શકો છો.', switchEn: 'અંગ્રેજી માધ્યમ વાપરો',
     offline: 'તમે ઑફલાઇન છો. પ્રેક્ટિસ ચાલુ રહેશે.', saved: 'સાચવ્યું', blocked: 'આ એકાઉન્ટ બંધ કરેલ છે. CommerceLab સપોર્ટનો સંપર્ક કરો.',
-    verifyEmail: 'એકાઉન્ટ ચકાસવા તમારો ઇમેઇલ તપાસો.', moved: 'તમારી જૂની CommerceLab પ્રગતિ લાવવામાં આવી છે.'
+    verifyEmail: 'એકાઉન્ટ ચકાસવા તમારો ઇમેઇલ તપાસો.', moved: 'તમારી જૂની CommerceLab પ્રગતિ લાવવામાં આવી છે.',
+    authTag: 'GSEB · ધોરણ 11 અને 12 · કોમર્સ', googleNote: 'નવા છો? આ જ બટનથી એકાઉન્ટ બની જશે.', or: 'અથવા',
+    createFree: 'એકાઉન્ટ બનાવો', signInGo: 'સાઇન ઇન →', noAccount: 'નવા છો?', emailPh: 'you@example.com', passwordPh: 'તમારો પાસવર્ડ',
+    newPassPh: 'ઓછામાં ઓછા 6 અક્ષર', namePh: 'પૂરું નામ', emailHint: 'ફક્ત સાઇન ઇન અને પાસવર્ડ રીસેટ માટે વપરાશે.', signUpGo: 'એકાઉન્ટ બનાવો →',
+    haveAcc: 'એકાઉન્ટ છે?', resetTitle: 'પાસવર્ડ રીસેટ', resetHelp: 'તમારો એકાઉન્ટ ઇમેઇલ લખો. નવો પાસવર્ડ રાખવાની લિંક મોકલીશું.',
+    show: 'બતાવો', hide: 'છુપાવો', serverErrT: 'સાઇન ઇન થયું, પણ એકાઉન્ટ ખૂલી શક્યું નહીં', tryAgain: 'ફરી પ્રયત્ન કરો',
+    f1t: 'વિભાગ A પ્રેક્ટિસ', f1s: 'પાઠ્યપુસ્તકના MCQ, પ્રકરણ પ્રમાણે, સમજૂતી સાથે', f2t: 'વિભાગ B જવાબ', f2s: 'પાઠ્યપુસ્તકમાંથી નમૂનારૂપ જવાબ, પાના નંબર સાથે',
+    f3t: 'ટેસ્ટ અને પ્રગતિ', f3s: 'સમયબદ્ધ ટેસ્ટ, સ્ટ્રીક, XP અને નબળા પ્રકરણ', f4t: 'અંગ્રેજી અને ગુજરાતી', f4s: 'નામાના મૂળતત્ત્વો, આંકડાશાસ્ત્ર, અર્થશાસ્ત્ર, વાણિજ્ય વ્યવસ્થા',
+    installT: 'હોમ સ્ક્રીન પર ઉમેરો', installS: 'CommerceLab ને ઍપ જેમ ખોલો', authFoot: 'GSEB કોમર્સ વિદ્યાર્થીઓ માટે',
+    netErr: 'CommerceLab સર્વર સુધી પહોંચી શકાયું નહીં. ઇન્ટરનેટ તપાસી ફરી પ્રયત્ન કરો.'
   }
 };
 CL.lang = function () { return (CL.state && CL.state.ui && CL.state.ui.lang) || 'en'; };

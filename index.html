@@ -28,45 +28,78 @@
 <!-- SPLASH -->
 <div id="splash" class="screen active">
   <img src="/img/logo.png" width="96" height="96" alt="" class="splash-logo"/>
-  <div class="wordmark">Commerce<span>Lab</span></div>
+  <div class="wordmark"><span class="wm-a">Commerce</span><span class="wm-b">Lab</span></div>
   <div class="splash-sub" data-t="tagline">GSEB Std 11 &amp; 12 Commerce</div>
   <div class="loader"><i></i></div>
 </div>
 
 <!-- SIGN-IN -->
 <div id="auth-screen" class="screen">
+  <div class="auth-bg" aria-hidden="true"><span class="ab ab1"></span><span class="ab ab2"></span><span class="ab ab3"></span><span class="ab-rule"></span></div>
   <div class="auth-wrap">
-    <img src="/img/logo.png" width="76" height="76" alt="" class="auth-logo"/>
-    <div class="wordmark">Commerce<span>Lab</span></div>
+    <img src="/img/logo.png" width="72" height="72" alt="" class="auth-logo"/>
+    <div class="wordmark"><span class="wm-a">Commerce</span><span class="wm-b">Lab</span></div>
+    <div class="auth-tag" data-t="authTag">GSEB · Std 11 &amp; 12 · Commerce</div>
     <div class="auth-sub" data-t="welcome">Practise smart. Score more in Section A &amp; B.</div>
 
-    <div data-auth-page="welcome">
-      <button class="btn wide google" data-act="google"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span data-t="google">Continue with Google</span></button>
-      <button class="btn wide ghost" data-act="authPage" data-arg="signin" data-t="useEmail">Use email instead</button>
+    <div class="auth-card">
+      <div data-auth-page="welcome">
+        <button class="btn wide google" data-act="google"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span data-t="google">Continue with Google</span></button>
+        <p class="auth-note" data-t="googleNote">New here? The same button creates your account.</p>
+        <div class="auth-or"><i></i><span data-t="or">or</span><i></i></div>
+        <button class="btn wide ghost" data-act="authPage" data-arg="signin" data-t="useEmail">Sign in with email</button>
+        <button class="btn wide soft" data-act="authPage" data-arg="signup" data-t="createFree">Create an account</button>
+      </div>
+
+      <div data-auth-page="signin" hidden data-enter="signIn">
+        <div class="auth-h"><button class="auth-back" data-act="authPage" data-arg="welcome" aria-label="Back">←</button><b data-t="signIn">Sign in</b></div>
+        <label class="fl" for="si-email" data-t="email">Email</label>
+        <input id="si-email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" data-ph="emailPh" placeholder="you@example.com"/>
+        <label class="fl" for="si-pass" data-t="password">Password</label>
+        <div class="pw"><input id="si-pass" type="password" autocomplete="current-password" data-ph="passwordPh" placeholder="Password"/><button type="button" class="pw-eye" data-act="pwToggle" data-arg="si-pass" data-t="show">Show</button></div>
+        <button class="link right" data-act="authPage" data-arg="forgot" data-t="forgot">Forgot password?</button>
+        <button class="btn wide" data-act="signIn" data-t="signInGo">Sign in →</button>
+        <p class="auth-switch"><span data-t="noAccount">New here?</span> <button class="link inline" data-act="authPage" data-arg="signup" data-t="createFree">Create an account</button></p>
+      </div>
+
+      <div data-auth-page="signup" hidden data-enter="signUp">
+        <div class="auth-h"><button class="auth-back" data-act="authPage" data-arg="welcome" aria-label="Back">←</button><b data-t="signUp">Create account</b></div>
+        <label class="fl" for="su-name" data-t="name">Your name</label>
+        <input id="su-name" type="text" autocomplete="name" maxlength="60" data-ph="namePh" placeholder="Full name"/>
+        <label class="fl" for="su-email" data-t="email">Email</label>
+        <input id="su-email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" data-ph="emailPh" placeholder="you@example.com"/>
+        <div class="fh" data-t="emailHint">We use it only for sign-in and password reset.</div>
+        <label class="fl" for="su-pass" data-t="password">Password</label>
+        <div class="pw"><input id="su-pass" type="password" autocomplete="new-password" data-ph="newPassPh" placeholder="Password"/><button type="button" class="pw-eye" data-act="pwToggle" data-arg="su-pass" data-t="show">Show</button></div>
+        <button class="btn wide" data-act="signUp" data-t="signUpGo">Create account →</button>
+        <p class="auth-switch"><span data-t="haveAcc">Already have an account?</span> <button class="link inline" data-act="authPage" data-arg="signin" data-t="signIn">Sign in</button></p>
+      </div>
+
+      <div data-auth-page="forgot" hidden data-enter="forgot">
+        <div class="auth-h"><button class="auth-back" data-act="authPage" data-arg="signin" aria-label="Back">←</button><b data-t="resetTitle">Reset password</b></div>
+        <p class="fh" data-t="resetHelp">Enter your account email. We will send a link to set a new password.</p>
+        <label class="fl" for="fp-email" data-t="email">Email</label>
+        <input id="fp-email" type="email" autocomplete="email" autocapitalize="none" data-ph="emailPh" placeholder="you@example.com"/>
+        <button class="btn wide" data-act="forgot" data-t="sendLink">Send reset link</button>
+      </div>
+
+      <div data-auth-page="error" hidden>
+        <div class="auth-err-ic"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#alert"/></svg></div>
+        <b class="auth-err-t" data-t="serverErrT">Signed in, but the app could not load your account</b>
+        <p class="fh center" id="auth-err-msg"></p>
+        <button class="btn wide" data-act="retryAccount" data-t="tryAgain">Try again</button>
+        <button class="btn wide ghost" data-act="signOut" data-t="signOut">Sign out</button>
+      </div>
     </div>
 
-    <div data-auth-page="signin" hidden data-enter="signIn">
-      <input id="si-email" type="email" autocomplete="email" data-ph="email" placeholder="Email"/>
-      <input id="si-pass" type="password" autocomplete="current-password" data-ph="password" placeholder="Password"/>
-      <button class="btn wide" data-act="signIn" data-t="signIn">Sign in</button>
-      <button class="link" data-act="authPage" data-arg="forgot" data-t="forgot">Forgot password?</button>
-      <button class="link" data-act="authPage" data-arg="signup" data-t="newHere">New here? Create account</button>
-      <button class="link muted-link" data-act="authPage" data-arg="welcome" data-t="back">Back</button>
+    <div class="auth-feats" data-auth-show="welcome">
+      <div class="af"><span class="af-i"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#practice"/></svg></span><span><b data-t="f1t">Section A practice</b><small data-t="f1s">Textbook MCQs, chapter-wise, with explanations</small></span></div>
+      <div class="af"><span class="af-i"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#notes"/></svg></span><span><b data-t="f2t">Section B answers</b><small data-t="f2s">Model answers from the textbook, with page numbers</small></span></div>
+      <div class="af"><span class="af-i"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#test"/></svg></span><span><b data-t="f3t">Tests and progress</b><small data-t="f3s">Timed tests, streaks, XP and your weak chapters</small></span></div>
+      <div class="af"><span class="af-i"><svg class="i" aria-hidden="true"><use href="/img/icons.svg#globe"/></svg></span><span><b data-t="f4t">English and Gujarati</b><small data-t="f4s">Accounts, Statistics, Economics, OCM</small></span></div>
     </div>
-
-    <div data-auth-page="signup" hidden data-enter="signUp">
-      <input id="su-name" type="text" autocomplete="name" maxlength="60" data-ph="name" placeholder="Your name"/>
-      <input id="su-email" type="email" autocomplete="email" data-ph="email" placeholder="Email"/>
-      <input id="su-pass" type="password" autocomplete="new-password" data-ph="password" placeholder="Password"/>
-      <button class="btn wide" data-act="signUp" data-t="signUp">Create account</button>
-      <button class="link" data-act="authPage" data-arg="signin" data-t="haveAccount">Already have an account? Sign in</button>
-    </div>
-
-    <div data-auth-page="forgot" hidden data-enter="forgot">
-      <input id="fp-email" type="email" autocomplete="email" data-ph="email" placeholder="Email"/>
-      <button class="btn wide" data-act="forgot" data-t="sendLink">Send reset link</button>
-      <button class="link" data-act="authPage" data-arg="signin" data-t="signIn">Sign in</button>
-    </div>
+    <button class="install-row" id="auth-install" data-act="installApp" hidden><svg class="i" aria-hidden="true"><use href="/img/icons.svg#down"/></svg><span><b data-t="installT">Add to Home Screen</b><small data-t="installS">Open CommerceLab like an app</small></span></button>
+    <div class="auth-foot" data-t="authFoot">Made for GSEB Commerce students</div>
   </div>
 </div>
 

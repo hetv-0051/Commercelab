@@ -17,13 +17,16 @@
   /* Call the CommerceLab API. */
   CL.call = async function (method, path, body) {
     const tok = await CL.token();
-    const r = await fetch(CL.api + path, {
+    let r;
+    try {
+      r = await fetch(CL.api + path, {
       method, headers: Object.assign({ 'Content-Type': 'application/json' }, tok ? { Authorization: 'Bearer ' + tok } : {}),
       body: body ? JSON.stringify(body) : undefined
-    });
+      });
+    } catch (e) { const err = new Error(CL.t('netErr')); err.code = 'network'; throw err; }
     let data = {};
     try { data = await r.json(); } catch (e) {}
-    if (!r.ok) { const err = new Error(data.error || 'Request failed'); err.status = r.status; err.code = data.code; throw err; }
+    if (!r.ok) { const err = new Error(data.error || ('Server error ' + r.status)); err.status = r.status; err.code = data.code; throw err; }
     return data;
   };
 
@@ -35,9 +38,47 @@
   };
   const authError = (e) => { const m = MSG[e && e.code]; CL.toast(m || 'Sign-in failed. Try again.', 'error'); };
 
-  /* Auth screen pages: welcome | signin | signup | forgot */
+  /* Auth screen pages: welcome | signin | signup | forgot | error */
   CL.authPage = function (page) {
     document.querySelectorAll('[data-auth-page]').forEach((el) => { el.hidden = el.getAttribute('data-auth-page') !== page; });
+    document.querySelectorAll('[data-auth-show]').forEach((el) => { el.hidden = el.getAttribute('data-auth-show') !== page; });
+    const inst = $('auth-install'); if (inst) inst.hidden = !(installEvt && page === 'welcome');
+  };
+
+  /* Show / hide password. */
+  CL.actions.pwToggle = (el) => {
+    const inp = $(el.getAttribute('data-arg')); if (!inp) return;
+    const show = inp.type === 'password';
+    inp.type = show ? 'text' : 'password';
+    el.textContent = CL.t(show ? 'hide' : 'show');
+  };
+
+  /* Add to Home Screen, where the browser offers it. */
+  let installEvt = null;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault(); installEvt = e;
+    const inst = $('auth-install'), w = document.querySelector('[data-auth-page="welcome"]');
+    if (inst && w && !w.hidden) inst.hidden = false;
+  });
+  CL.actions.installApp = async () => {
+    if (!installEvt) return;
+    installEvt.prompt();
+    try { await installEvt.userChoice; } catch (e) {}
+    installEvt = null; const inst = $('auth-install'); if (inst) inst.hidden = true;
+  };
+
+  /* Signed in to Firebase but the server could not load the account: say why and let the student retry. */
+  function showAccountError(e) {
+    const msg = !navigator.onLine ? CL.t('offline') : (e && e.message) || CL.t('netErr');
+    $('auth-err-msg').textContent = msg;
+    CL.showScreen('auth-screen');
+    CL.authPage('error');
+  }
+  CL.actions.retryAccount = async () => {
+    const u = CL.user();
+    if (!u) return CL.authPage('welcome');
+    CL.busy(true);
+    try { await onUser(u); } finally { CL.busy(false); }
   };
 
   CL.actions.google = async function () {
@@ -66,7 +107,16 @@
       try { await r.user.updateProfile({ displayName: name }); } catch (e) {}
       try { await r.user.sendEmailVerification(); } catch (e) {}
       CL.state.signupName = name;
-    } catch (e) { authError(e); } finally { CL.busy(false); }
+    } catch (e) {
+      // The account was made on an earlier try (e.g. the server step failed): sign in with the same password.
+      if (e && e.code === 'auth/email-already-in-use') {
+        CL.state.signupName = name;
+        try { await CL.authReady().signInWithEmailAndPassword(email, pass); return; } catch (e2) {
+          CL.toast(MSG['auth/email-already-in-use'], 'error'); $('si-email').value = email; CL.authPage('signin'); return;
+        }
+      }
+      authError(e);
+    } finally { CL.busy(false); }
   };
   CL.actions.forgot = async function () {
     const email = $('fp-email').value.trim();
@@ -93,7 +143,7 @@
     let me = null;
     try { me = await CL.call('GET', '/account/me'); } catch (e) {
       if (e.code === 'blocked') { CL.toast(CL.t('blocked'), 'error'); return CL.actions.signOut(); }
-      if (!CL.state.profile) CL.toast(navigator.onLine ? 'Could not reach CommerceLab. Try again.' : CL.t('offline'), 'error');
+      if (!CL.state.profile) showAccountError(e);
       return;
     }
     CL.state.admin = !!me.admin;

@@ -8,8 +8,18 @@ const { createApp } = require('./app');
 const { initFirebase } = require('./firebase');
 
 let handler;
+const json = (status, body) => ({ statusCode: status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }, body: JSON.stringify(body) });
 module.exports.handler = async (event, context) => {
   if (!handler) {
+    try { setUp(); } catch (e) {
+      // A set-up problem (usually the Firebase key) is reported plainly; the message never contains the key itself.
+      console.error('api setup failed:', e && e.message);
+      return json(500, { ok: false, error: 'Server is not set up: ' + (e && e.message || 'unknown error'), code: 'setup' });
+    }
+  }
+  return handler(event, context);
+};
+function setUp() {
     const env = process.env;
     const site = env.URL || '';
     const admin = initFirebase(env);
@@ -20,6 +30,4 @@ module.exports.handler = async (event, context) => {
     outer.use('/v1', api);
     outer.use('/.netlify/functions/api', api);
     handler = serverless(outer);
-  }
-  return handler(event, context);
-};
+}

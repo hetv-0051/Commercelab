@@ -17,6 +17,9 @@ function scrubLog(v) {
     .replace(/\+?\d[\d\s-]{8,}\d/g, '[number]');
 }
 
+/** A short, key-free description of a Firebase set-up error. */
+function setupMsg(e) { return String((e && (e.code ? e.code + ': ' : '') + (e.message || e)) || 'error').replace(/-----BEGIN[\s\S]*?-----END[^-]*-----/g, '[key]').slice(0, 240); }
+
 function createApp(deps) {
   const { db, auth, config = {}, now = () => Date.now(), log = console, env = {} } = deps;
   const account = createAccount({ db, now });
@@ -40,7 +43,11 @@ function createApp(deps) {
       const m = /^Bearer (.+)$/.exec(req.get('Authorization') || '');
       if (!m) throw new HttpError(401, 'Sign in first');
       let t;
-      try { t = await auth.verifyIdToken(m[1], true); } catch (e) { throw new HttpError(401, 'Sign in again'); }
+      try { t = await auth.verifyIdToken(m[1], true); } catch (e) {
+        // app/... errors mean the server's Firebase key is wrong, not the student's sign-in.
+        if (e && /^app\//.test(String(e.code || ''))) { log.error('firebase key problem', e.code); throw new HttpError(500, 'Server key problem: ' + setupMsg(e), 'setup'); }
+        throw new HttpError(401, 'Sign in again');
+      }
       req.user = { uid: t.uid, email: t.email || '', email_verified: !!t.email_verified, admin: t.admin === true };
       const blocked = (await db.ref('accounts/' + t.uid + '/blocked').get()).val();
       if (blocked && !req.user.admin) throw new HttpError(403, 'This account is blocked', 'blocked');
@@ -50,6 +57,14 @@ function createApp(deps) {
   const adminOnly = (req, res, next) => (req.user && req.user.admin ? next() : next(new HttpError(403, 'Admins only')));
 
   app.get('/health', (req, res) => res.json({ ok: true, app: 'commercelab', time: now() }));
+  // Checks the Firebase key and database for real; open /v1/health/firebase in a browser after a deploy.
+  app.get('/health/firebase', wrap(async () => {
+    const out = { ok: true, auth: 'ok', database: 'ok' };
+    const limit = (p) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('timed out')), 8000))]);
+    try { await limit(auth.listUsers(1)); } catch (e) { out.ok = false; out.auth = setupMsg(e); }
+    try { await limit(db.ref('health_check').get()); } catch (e) { out.ok = false; out.database = setupMsg(e); }
+    return out;
+  }));
 
   app.get('/account/me', signedIn, wrap((req) => account.me(req.user)));
   app.post('/account/setup', signedIn, wrap((req) => account.setup(req.user, req.body)));

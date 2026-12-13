@@ -32,7 +32,7 @@ const seed = { users: { old7: { email: 'meera@example.com', name: 'Meera Shah', 
 
     // New student with email: no approval wait.
     await page.click('[data-act="authPage"][data-arg="signin"]');
-    await page.click('[data-arg="signup"]');
+    await page.click('[data-arg="signup"]:visible');
     await page.fill('#su-name', 'Riya Patel'); await page.fill('#su-email', 'riya@example.com'); await page.fill('#su-pass', 'secret1');
     await page.click('[data-act="signUp"]');
     await page.waitForSelector('#onboarding.active');
@@ -125,7 +125,7 @@ const seed = { users: { old7: { email: 'meera@example.com', name: 'Meera Shah', 
     step('Gujarati screen text + dark mode');
 
     // Sign out, sign in again: progress comes back from the database.
-    await page.click('[data-act="signOut"]');
+    await page.click('[data-act="signOut"]:visible');
     await page.waitForSelector('#auth-screen.active');
     await page.click('[data-act="authPage"][data-arg="signin"]');
     await page.fill('#si-email', 'riya@example.com'); await page.fill('#si-pass', 'secret1');
