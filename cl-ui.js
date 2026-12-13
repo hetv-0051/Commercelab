@@ -156,7 +156,7 @@
       '<div class="sec-h">' + esc(t('more')) + '</div><div class="card list">' + li('trophy', t('leaderboard') + ' · ' + t('std') + ' ' + prof.std, 'leaderboard') +
         (CL.state.admin ? '<a class="row" href="/admin.html">' + ic('shield') + '<span class="row-m"><b>Admin</b></span>' + ic('chev', 'i chev') + '</a>' : '') + '</div>' +
       '<div class="sec-h">' + esc(t('account')) + '</div><div class="card list">' + li('logout', t('signOut'), 'signOut', ' ', 'danger') + '</div>' +
-      '<div class="muted center small">CommerceLab ' + esc(CL.version) + '</div>';
+      '<div class="prof-foot"><span class="wordmark sm"><span class="wm-a">Commerce</span><span class="wm-b">Lab</span></span><small>' + esc(CL.version) + '</small></div>';
   };
   CL.actions.editSetup = function () { CL.state.pendingProfile = Object.assign({}, CL.state.profile); CL.showOnboarding(CL.user()); };
   CL.actions.toggleLang = function () { CL.state.ui.lang = CL.state.ui.lang === 'gu' ? 'en' : 'gu'; CL.save(); CL.applyText(); CL.render(); };

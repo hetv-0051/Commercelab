@@ -8,8 +8,26 @@ CL.actions = CL.actions || {};
   CL.showScreen = function (id) {
     document.querySelectorAll('.screen').forEach((s) => s.classList.toggle('active', s.id === id));
     $('main-app').hidden = id !== 'main-app';
+    hideSplash();
   };
-  CL.showOverlay = (id) => { $(id).hidden = false; document.body.classList.add('locked'); history.pushState({ overlay: id }, ''); };
+
+  /* Splash: stays at least a moment so the line can be read, then fades over the first screen. */
+  const t0 = Date.now(), SPLASH_MIN = 1600;
+  let splashGone = false;
+  function hideSplash() {
+    if (splashGone) return; splashGone = true;
+    setTimeout(() => { const sp = $('splash'); if (sp) { sp.classList.add('gone'); sp.setAttribute('aria-busy', 'false'); } }, Math.max(0, SPLASH_MIN - (Date.now() - t0)));
+  }
+
+  /* Page loader between tabs: a short card with a study line. Fades in for a moment; never blocks taps. */
+  let plT;
+  CL.pageLoad = function (ms) {
+    const el = $('page-loader'); if (!el) return;
+    $('pl-tip').textContent = CL.tip();
+    el.classList.add('on');
+    clearTimeout(plT); plT = setTimeout(() => el.classList.remove('on'), ms || 650);
+  };
+  CL.showOverlay = (id) => { if ($(id).classList.contains('full')) CL.pageLoad(); $(id).hidden = false; document.body.classList.add('locked'); history.pushState({ overlay: id }, ''); };
   CL.hideOverlay = (id) => { $(id).hidden = true; if (!document.querySelector('.overlay:not([hidden])')) document.body.classList.remove('locked'); };
   // Phone Back button closes the open overlay instead of leaving the app.
   window.addEventListener('popstate', () => {
@@ -40,7 +58,13 @@ CL.actions = CL.actions || {};
 
   const TABS = ['home', 'practice', 'syllabus', 'notes', 'progress', 'profile'];
   CL.tab = CL.LS.get('cl_tab', 'home');
-  CL.actions.tab = function (el) { CL.tab = el.getAttribute('data-arg'); CL.LS.set('cl_tab', CL.tab); CL.render(); window.scrollTo(0, 0); };
+  CL.actions.tab = function (el) {
+    const to = el.getAttribute('data-arg'); if (to === CL.tab) { window.scrollTo(0, 0); return; }
+    CL.tab = to; CL.LS.set('cl_tab', CL.tab);
+    CL.pageLoad();
+    CL.render(); window.scrollTo(0, 0);
+    const t = $('tab-' + CL.tab); if (t) { t.classList.remove('tab-in'); void t.offsetWidth; t.classList.add('tab-in'); }
+  };
   CL.render = function () {
     if (!CL.state.profile) return;
     if (!TABS.includes(CL.tab)) CL.tab = 'home';
@@ -76,6 +100,7 @@ CL.actions = CL.actions || {};
     CL.importV35Local();
     if (!CL.LS.get('cl_ui', null) && CL.state.pendingProfile) CL.state.ui.lang = CL.state.pendingProfile.medium;
     CL.applyTheme(); CL.applyText(); net();
+    $('splash-tip').textContent = CL.tip();
     if (window.firebase) CL.startAuth();
     else if (CL.state.profile) CL.enterApp();
     else CL.toast('Could not load sign-in. Check your internet.', 'error');
