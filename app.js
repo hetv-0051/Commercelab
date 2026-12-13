@@ -12,7 +12,7 @@ CL.actions = CL.actions || {};
   };
 
   /* Splash: stays at least a moment so the line can be read, then fades over the first screen. */
-  const t0 = Date.now(), SPLASH_MIN = 1600;
+  const t0 = Date.now(), SPLASH_MIN = 2600;
   let splashGone = false;
   function hideSplash() {
     if (splashGone) return; splashGone = true;
