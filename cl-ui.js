@@ -71,12 +71,27 @@
       row('mistake', t('mistakes'), (p.mistakes || []).length ? t('mistakesSub') + ' · ' + p.mistakes.length : t('noMistakes'), 'mistakes') +
       row('test', t('takeTest'), t('takeTestSub'), 'testSheet') + CL.tbSection() +
       '<div class="sec-h">' + esc(t('subjects')) + '</div><div class="seg">' + CL.SUBJECTS.map((x) => '<button class="' + (x.id === s ? 'on' : '') + '" data-act="pSubj" data-arg="' + x.id + '">' + esc(x.id === 'bs' ? 'OCM (BS)' : CL.subjName(x.id).split(' ')[0]) + '</button>').join('') + '</div>' +
-      '<div class="sec-h">' + esc(t('chapters')) + '</div><div class="card soon">' + ic('syllabus') + '<div>' + esc(t('chaptersSoon')) + '</div></div>' +
-      '<div class="sec-h">' + esc(t('byLevelH')) + ' · ' + esc(CL.subjName(s)) + '</div>' + CL.DIFF.map((d) => {
+      pChapters(s) +
+      (CL.pool({ s }).length ? '<div class="sec-h">' + esc(t('byLevelH')) + ' · ' + esc(CL.subjName(s)) + '</div>' : '') + CL.DIFF.filter((d) => CL.pool({ s, d }).length).map((d) => {
         const pool = CL.pool({ s, d }), n = pool.length, py = pool.filter((q) => q.pyq).length;
         return '<div class="card ch-card"><div class="ch-m"><b><span class="lv-dot lv-' + d + '"></span>' + esc(t(d)) + '</b><small>' + fmt(n) + ' ' + esc(t('questions')) + (py ? ' · <em>' + py + ' ' + esc(t('fromPapers')) + '</em>' : '') + '</small></div>' +
           '<div class="ch-btns"><button class="btn sm ghost" data-act="practiseLevel" data-arg="' + d + '"' + (n ? '' : ' disabled') + '>' + esc(t('practise')) + '</button><button class="btn sm" data-act="testLevel" data-arg="' + d + '"' + (n ? '' : ' disabled') + '>' + esc(t('test')) + '</button></div></div>';
       }).join('');
+  };
+  /* Chapters of the chosen subject with their question counts; tap one to practise it. */
+  function pChapters(s) {
+    const n = CL.notesFor(s), all = CL.pool({ s });
+    if (!all.length) return '<div class="card soon">' + ic('syllabus') + '<div>' + esc(t('subjNone', { s: CL.subjName(s) })) + '</div></div>';
+    if (!n || !n.chapters.length) return '';
+    return '<div class="sec-h">' + esc(t('chapters')) + ' · ' + esc(CL.subjName(s)) + '</div><div class="card list">' + n.chapters.map((c) => {
+      const k = all.filter((q) => q.ch === c.n).length;
+      return '<button class="row" data-act="chGo" data-arg="' + s + '|' + c.n + '"' + (k ? '' : ' disabled') + '><span class="ch-no num">' + c.n + '</span><span class="row-m"><b>' + esc(c.t) + '</b><small>' + fmt(k) + ' ' + esc(t('questions')) + '</small></span>' + ic('chev', 'i chev') + '</button>';
+    }).join('') + '</div>';
+  }
+  CL.actions.chGo = (el) => {
+    const [s, ch] = el.getAttribute('data-arg').split('|'), pool = CL.pool({ s }).filter((q) => q.ch === +ch);
+    if (!pool.length) return CL.toast(t('noQuestions'));
+    CL.startQuiz(newFirst(pool).slice(0, 15), 'subject', CL.subjName(s) + ' · ' + t('chN', { n: ch }));
   };
   CL.actions.pSubj = (el) => { CL.practiceSubj = el.getAttribute('data-arg'); CL.LS.set('cl_psubj', CL.practiceSubj); CL.render(); };
   CL.actions.openSubject = (el) => { CL.practiceSubj = el.getAttribute('data-arg'); CL.LS.set('cl_psubj', CL.practiceSubj); CL.tab = 'practice'; CL.LS.set('cl_tab', 'practice'); CL.render(); window.scrollTo(0, 0); };
