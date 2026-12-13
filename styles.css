@@ -198,16 +198,24 @@ small{font-size:12px}
 /* Streak */
 /* Daily streak card: slow warm glow and rising embers (brighter when the streak is alive) */
 .streak-card{position:relative;overflow:hidden;isolation:isolate}
-.sk-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 80% at 85% 110%,color-mix(in srgb,var(--warn) 22%,transparent),transparent 60%),radial-gradient(90% 70% at 0% 0%,color-mix(in srgb,var(--accentText) 10%,transparent),transparent 60%);background-size:140% 140%;animation:skGlow 7s ease-in-out infinite alternate}
-.sk-bg i{position:absolute;bottom:-10px;width:6px;height:6px;border-radius:50%;background:var(--warn);opacity:0;filter:blur(.5px);animation:ember 5.5s ease-in infinite}
-.sk-bg i:nth-child(1){left:12%;animation-delay:0s}.sk-bg i:nth-child(2){left:30%;animation-delay:1.6s;width:4px;height:4px}.sk-bg i:nth-child(3){left:52%;animation-delay:3.1s}
-.sk-bg i:nth-child(4){left:68%;animation-delay:.8s;width:5px;height:5px}.sk-bg i:nth-child(5){left:82%;animation-delay:2.4s;width:4px;height:4px}.sk-bg i:nth-child(6){left:92%;animation-delay:4.2s}
-.streak-card:not(.hot) .sk-bg{opacity:.55}.streak-card:not(.hot) .sk-bg i{background:var(--accentText)}
+.sk-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(110% 70% at 80% 115%,color-mix(in srgb,var(--warn) 30%,transparent),transparent 65%);background-size:150% 150%;animation:skGlow 6s ease-in-out infinite alternate}
+.sk-w{position:absolute;left:0;bottom:0;width:200%;height:46px;animation:skWave 7s linear infinite}
+.sk-w path{fill:color-mix(in srgb,var(--warn) 22%,transparent)}
+.sk-w.w2{height:34px;animation-duration:4.5s;animation-direction:reverse}.sk-w.w2 path{fill:color-mix(in srgb,var(--danger) 16%,transparent)}
+.sk-bg i{position:absolute;bottom:4px;width:6px;height:6px;border-radius:50%;background:var(--warn);box-shadow:0 0 8px var(--warn);opacity:0;animation:ember 4.2s ease-in infinite}
+.sk-bg i:nth-child(3){left:8%;animation-delay:0s}.sk-bg i:nth-child(4){left:19%;animation-delay:1.3s;width:4px;height:4px}.sk-bg i:nth-child(5){left:31%;animation-delay:2.6s}
+.sk-bg i:nth-child(6){left:43%;animation-delay:.6s;width:5px;height:5px}.sk-bg i:nth-child(7){left:55%;animation-delay:3.3s;width:4px;height:4px}.sk-bg i:nth-child(8){left:64%;animation-delay:1.9s}
+.sk-bg i:nth-child(9){left:73%;animation-delay:.2s;width:5px;height:5px}.sk-bg i:nth-child(10){left:82%;animation-delay:2.2s}.sk-bg i:nth-child(11){left:90%;animation-delay:3.8s;width:4px;height:4px}.sk-bg i:nth-child(12){left:96%;animation-delay:1s}
+.streak-card:not(.hot) .sk-bg{filter:saturate(.35);opacity:.6}.streak-card:not(.hot) .sk-bg i{animation-duration:6s}
 .streak-card.hot .streak-k .i{color:var(--warn);animation:flick 1.6s ease-in-out infinite}
+.streak-card.hot .streak-n{background:linear-gradient(90deg,var(--text),var(--warn),var(--text));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:skText 4s linear infinite}
+.streak-card.hot .streak-n small{-webkit-text-fill-color:var(--text2)}
+@keyframes skWave{to{transform:translateX(-50%)}}
+@keyframes skText{to{background-position:-200% 0}}
 @keyframes skGlow{to{background-position:100% 100%}}
-@keyframes ember{0%{transform:translateY(0) scale(1);opacity:0}15%{opacity:.7}100%{transform:translateY(-190px) translateX(14px) scale(.4);opacity:0}}
+@keyframes ember{0%{transform:translateY(0) scale(1);opacity:0}10%{opacity:.95}60%{transform:translateY(-120px) translateX(-8px) scale(.8)}100%{transform:translateY(-220px) translateX(12px) scale(.3);opacity:0}}
 @keyframes flick{0%,100%{transform:scale(1)}50%{transform:scale(1.15) rotate(-4deg)}}
-@media (prefers-reduced-motion:reduce){.sk-bg,.sk-bg i,.streak-card .i{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.sk-bg,.sk-bg i,.sk-w,.streak-card .i,.streak-n{animation:none!important}}
 .streak-k{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--text3)}
 .streak-n{font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.05;margin-top:4px}.streak-n small{font-size:16px;font-weight:700;color:var(--text2);letter-spacing:0;margin-left:4px}
 .dots{display:flex;justify-content:space-between;margin:14px 0 12px}
