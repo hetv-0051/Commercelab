@@ -1,5 +1,6 @@
 # Economics Std 11, English medium. Source: GSEB textbook (Economics, Std. 11).
 # Format: see content/en/ec12.txt. The textbook has no answer key: each MCQ answer was checked against the chapter text. Section B answers are taken from the chapter text or its Glossary (page shown). Q#n = the textbook's own exercise number.
+
 CH 1 | Economics : An Introduction | 1 | 1
 T Meaning of economics; economics in Indian thought
 T * Definitions of economics: Adam Smith, Alfred Marshall, Lionel Robbins, Paul Samuelson
@@ -31,6 +32,7 @@ B Give an idea regarding Indian economic thought. = The four 'purusharthas' in I
 B Clarify the importance of economics. = (1) Understanding everyday behaviour: international events and historical events (2) Economic importance: decision making by individuals and understanding government policies (3) Professional decision making: price and wage determination, employment of factors of production. (pp. 8-9)
 B Give an idea of the development of economics as a science in the west. = Aristotle gave his views in 'Oeconomica'. With the industrial revolution, knowledge got classified into specialised sciences and social sciences began applying scientific methods. Adam Smith's 'Wealth of Nations' (1776) pioneered economics as a specialised area of knowledge; later definitions came from Marshall (1890), Robbins (1931) and Samuelson (1947). (pp. 2-3)
 B 'Graphs/diagrams are a better method of precisely presenting economic information.' Explain. = Facts about economic parameters can be represented more clearly with statistical data and graphs; graphs of inflation, agricultural production or regional disparities give a clearer picture of trends than words and are easily understood by lay persons. Diagrams explain principles, trends and relationships in a simple, suggestive and attention-catching manner (bar, grouped bar and pie diagrams). (pp. 5-6)
+
 CH 2 | Fundamental Concepts and Terminologies | 11 | 1
 T * Price and value: use-value and exchange-value
 T * Goods and services; types of goods
@@ -68,6 +70,7 @@ B Give the meaning of trade cycle and explain the various phases of a trade cycl
 B Give the meaning and explain the characteristics of wealth in detail. = Wealth is useful, scarce, exchangeable and can be owned. Characteristics: (1) usefulness in satisfying wants (2) scarcity in relation to demand, with exchange-value (3) physical or intellectual existence that can be exchanged (4) capable of exchange (5) durability; goods that perish after one use are not wealth. (pp. 13-14)
 B Give a detailed explanation of the phases of a trade cycle. = (1) Boom: economic activity reaches the maximum growth level; demand, incomes and profits peak (2) Recession: after the peak, demand slows down and investment and employment follow (3) Depression: activities reach a minimum, confidence of buyers, producers and investors is lowest, falling demand reduces production and employment (4) Recovery: suppressed demand emerges, government may boost investment and employment, and demand, employment and investment recover. (p. 17)
 B Define production and discuss factors of production. = Production is the conversion of raw materials and resources into final goods that satisfy human wants. Land: gift of nature, fixed supply, immobile, differs in fertility, earns rent. Labour: inseparable from the labourer, cannot be stored, mobility affected by social and economic reasons, efficiency differs, supply depends on population, earns wages. Capital: manmade, most mobile, increasingly scarce, earns interest. Entrepreneur: decision maker, risk taker, coordinates, earns profit. (pp. 15-16)
+
 CH 3 | Demand | 20 | 1
 T Meaning of demand
 T * Factors affecting demand (determinants of demand); demand function
@@ -110,6 +113,7 @@ B Explain individual demand and market demand along with diagrams. = Individual 
 B Define demand and explain factors affecting demand. = Demand: quantity a buyer desires, is able and willing to buy at a given price at a given time. Factors: (1) price of the commodity (2) tastes and preferences (3) income of the consumer (4) prices of related goods: substitutes and complements (5) expectations about future prices (6) size and demographic profile of population. (pp. 21-22)
 B Explain law of demand with the help of schedule and diagram. = Marshall: "When other factors influencing demand remain unchanged, if price of a good falls, its demand expands and if price rises, its demand contracts." In the milk schedule, price ₹ 50 gives demand 1 litre and ₹ 10 gives 5 litres; the demand curve DD slopes downward from left to right. Reasons: income effect and substitution effect. (pp. 22-23, diagram 3.1)
 B Define price elasticity of demand and explain its types with diagrams. = The extent to which demand changes with a change in price. Five degrees: (1) perfectly elastic (ep = ∞): horizontal curve (2) perfectly inelastic (ep = 0): vertical curve (3) unitary elastic (ep = 1) (4) relatively elastic (ep > 1), e.g. luxury goods (5) relatively inelastic (ep < 1), e.g. food grains, milk. (pp. 28-30)
+
 CH 4 | Supply | 35 | 1
 T * Meaning of production, stock and supply; difference between stock and supply
 T * Factors affecting supply (determinants of supply)
@@ -142,6 +146,7 @@ B Explain increase-decrease of supply along with diagram. = When price is consta
 B Discuss in detail the factors affecting supply. = (1) Price of the product: supply rises with price (2) Price of factors of production / cost of production (3) Level of technology (4) Future expectations regarding price: expected rise contracts present supply (5) Other factors: number of firms, political stability, natural conditions, law and order, industrial relations. (pp. 36-37)
 B Explain law of supply in detail with the help of a schedule and diagram. = "When all other factors affecting supply are constant, as price increases supply expands and as price decreases supply contracts." Assumptions: factor prices, technology, competition, expectations and other factors constant. Schedule: apples ₹ 50 = 200 kg, ₹ 60 = 400 kg, ₹ 70 = 600 kg, ₹ 80 = 800 kg, ₹ 90 = 1,000 kg; supply curve SS slopes upward. (pp. 39-40, diagram 4.2)
 B Explain the price determination process of market along with a diagram. = Prices are determined by interaction of market demand and market supply; equilibrium is where the two curves intersect (point E: price ₹ 30, quantity 600 units). At ₹ 40 demand (400) < supply (800), so price falls back; at ₹ 20 demand (800) > supply (400), so price rises back to ₹ 30. Marshall called demand and supply the invisible hands of the market. (pp. 42-43, diagram 4.5)
+
 CH 5 | Cost of Production and Concepts of Revenue | 46 | 1
 T * Concepts of cost: real cost, opportunity cost, monetary cost
 T Short term and long term
@@ -176,6 +181,7 @@ B Explain different concepts of the cost of production. = (1) Real cost: physica
 B Explain with diagram the inter-relationship between average cost and marginal cost. = (1) MC < AC: initially both fall, MC faster, so MC lies below AC (2) MC = AC: MC cuts AC from below at the minimum point of AC (4th unit, ₹ 15 in the schedule) (3) MC > AC: after that both rise, MC faster, so MC lies above AC. (pp. 55-56, diagram 5.8)
 B Explain Average Revenue and Marginal Revenue with the help of diagram in perfect competition market. = The firm accepts the market price, so P = AR = MR; AR and MR are one horizontal line DD parallel to the X-axis (slope zero), and the TR curve rises at a constant rate from the origin. (pp. 58-59, diagram 5.9)
 B Explain Average Revenue and Marginal Revenue with the help of diagram in imperfect competition market. = The seller must reduce price to sell more, so AR slopes downward from left to right; MR falls more rapidly than AR because the price cut applies to all earlier units too, so the MR curve lies below the AR curve. (p. 59, diagram 5.10)
+
 CH 6 | Market | 63 | 1
 T * Meaning and characteristics of a market
 T * Classification of market: location, quantity and competition
@@ -219,6 +225,7 @@ B Explain : Market and its characteristics. = Market is the system through which
 B Explain : Classification of Market - According to location and quantity. = Location: (1) local market, e.g. clay utensils (2) regional market, e.g. Ahmedabad, Vadodara (3) national market, e.g. dairy products (4) international (global) market, e.g. mobile phones. Quantity: (1) wholesale market: large scale sales, link between producers and retailers (2) retail market: small scale sales to customers. (p. 65)
 B Explain : Characteristics of Perfect Competition. = (1) Numerous buyers and sellers (2) Identical products (3) Free entry and exit of firms (4) Perfect knowledge of the market (5) Mobility of factors of production (6) No transportation expenses. (pp. 66-68)
 B Explain : Characteristics of Monopoly. = (1) Only one producer or seller and numerous buyers; seller is the price maker (2) Absence of substitute goods (3) Restriction over the entry of new firms (4) Control over the price or sales, not both (5) Super normal profit (6) Price discrimination (7) Firm is industry. (pp. 68-69)
+
 CH 7 | Indian Economy | 76 | 1
 T Ancient India: occupational structure, national income and prosperity
 T * Indian economy before independence (British rule): railway, roads, banks, agriculture, land revenue, taxes, excise, industrial policy, exploitation, home charges
@@ -249,6 +256,7 @@ B Explain the characteristics of India as a developing country. = (1) Rising gro
 B Specify the state of Industries of ancient India. = According to historian Rai Chaudhary, before the 19th century India was a prominent centre of manufacturing: cotton, jute, muslin, wool, idol making, indigo, terracotta, earthenware; some of these were exported. Agriculture and industry were both prosperous. (p. 77)
 B Explain the state of Indian economy before Independence. = The British built railways (1853), roads (PWD) and banks (RBI 1935) and abolished some wrong social practices, but exploited India: high land revenue and Zamindari ruined agriculture, high taxes, excise and customs, an industrial policy sending raw materials to Britain, exploitation of artisans, selective investment and the burden of Home Charges; by 1947 agriculture, industry and trade were devastated. (pp. 78-80)
 B Explain the state of Indian economy after Independence. = Per capita income ($ 5,150 in 2013) is low; agriculture still employs 49 % (2013-14); industry's share rose to 24.3 % of employment and 26 % of income; service sector rose to 52.7 % of GDP (2014-15); population grows about 1.5 % a year; poverty fell from 54.9 % (1973-74) to 21.9 % (2011-12); structural unemployment; low HDI (rank 136 of 187 in 2013). (pp. 80-81)
+
 CH 8 | Economic Reforms | 86 | 1
 T Objectives of economic policy reforms since 1991
 T * Liberalization and its process in India (MRTP to Competition Act, FERA to FEMA)
@@ -281,6 +289,7 @@ B State the adverse efects of economic reforms. = (1) small and cottage industri
 B Give the meaning of liberalization and explain the changes which came about with it in India. = Liberalization means more freedom to private enterprise and less state interference. Changes: (1) MRTP Act replaced by Competition Act (2) FERA replaced by FEMA (3) areas reserved for the public sector opened (only atomic energy, related minerals and railways remain) and small-scale investment limit raised (4) automatic route for foreign investment (5) relaxed export-import rules and market-rate conversion of foreign exchange; subsidies reduced. (p. 87)
 B Evaluate the effects of the economic reform process of India which began in 1991. = Favourable: variety of international-quality goods at reasonable prices, higher foreign exchange reserves and exports, more FDI and private investment, more mobile factors, less corruption and delay, end of shortages. Unfavourable: small industries hurt, subsidies cut, exchange rate fluctuation, dumping, WTO quality barriers, insufficient infrastructure, growing inequalities. (p. 91)
 B Give the meaning of privatization and explain its process in India. = Privatization means introducing private ownership in publicly owned enterprises and increasing the private sector. Process: (1) disinvestment, complete or partial (2) reducing areas reserved for the public sector: banking, education, communication, transport opened (3) public-private partnership. Central public enterprises were 5 in 1951, 233 in 1990, 217 in 2010 and about 300 in 2015. (pp. 87-88)
+
 CH 9 | National Income | 94 | 1
 T * Meaning and definitions of national income: Marshall, Fisher, Pigou
 T National income and national product
@@ -320,6 +329,7 @@ B Explain the output method for measuring national income. = Based on Marshall's
 B Define double counting and discuss remedies to remove double counting. = When the value of one commodity is counted more than once in national income, it is double counting (e.g. iron and the machine made from it). Remedies: (A) count only the value of finished goods (B) value added method: cotton ₹ 100 + yarn ₹ 100 + cloth ₹ 80 = ₹ 280 instead of ₹ 580. (p. 99)
 B Explain the income method for measuring national income. = Based on Pigou's definition: rent, interest, wages and profit earned by land, capital, labour and entrepreneur are added, foreign income added and payments to foreign factors deducted. Interest from government, gifts, prizes, tips, theft, unemployment allowance, lottery and second-hand sales are excluded; subsidy is deducted. (pp. 100-101)
 B Describe the expenditure method for measuring national income. = Based on Fisher's definition: total expenditure on final goods and services in a year: national income = consumption expenditure + investment expenditure + government expenditure + net export expenditure. Second-hand goods, transfer payments, old shares and subsidies are excluded; official data on expenditure is hard to get and double counting can arise. (p. 101)
+
 CH 10 | Budget | 106 | 1
 T * Meaning and purpose of a budget; federal finance in India
 T * Types of budget: balanced and unbalanced (deficit, surplus); merits and demerits
@@ -362,6 +372,9 @@ B Give the reasons responsible for introduction of GST in India. = (1) single ta
 B Give the meaning and objectives of a budget. = A budget is an annual statement of estimated receipts and expenditures of a government. Objectives: (1) obtain approval of elected representatives (2) know available resources and areas needing expense (3) direct allocation of resources (4) inform the public. (p. 107)
 B Explain the various types of deficits in a budget. = Revenue deficit (government cannot meet routine expenditure from current income), budgetary deficit (met by deficit financing from RBI or overdrafts), fiscal deficit (adds market borrowings, so higher than budgetary deficit) and primary deficit (fiscal deficit minus interest payments; no policy significance). (pp. 116-117)
 B Write a detailed note on important aspects pertaining to enforcement of Goods and Services Tax (GST) in India. = Introduced from July 1, 2017 by constitutional amendment, replacing about 17 indirect taxes. GST Council (chair: Finance Minister of India) meets every three months. Rates: 0 % (vegetables, fruits, cereals, education, health), 5 %, 12 %, 18 %, 28 % (luxury, entertainment). States losing revenue get compensation for 5 years. Alcohol and petroleum products are kept outside GST. Input tax credit allowed. (pp. 111-112)
+B Give details of the budgetary accounts of the central government of India. = Current (revenue) account: income: tax revenue (direct taxes, indirect taxes, taxes outside GST, union territory taxes) and non-tax income (interest on loans given, profits and dividends of public enterprises, fees and fines, foreign assistance); expenditure: non-plan (interest, social and economic services, grants to states, defence, subsidies, salaries, pensions) and plan expenditure (agriculture, industry, irrigation, energy, transport; plan grants to states). Capital account: income: recovery of loans, borrowings, disinvestment, small savings; expenditure: repayment of loans, loans to other governments, capital expenditure on social and economic services and defence. (p. 113)
+B Write a note on budget of a state government in India. = States have less productive income sources but greater responsibilities. Current account income: share in central taxes on Finance Commission recommendation; state taxes (land revenue, stamp duty, state excise, vehicle tax, electricity duty, taxes outside GST; sales tax/VAT and entertainment tax replaced by GST); grants and gifts. Expenditure: developmental (social services like education, health, water, sanitation, welfare of SC, ST, OBC; economic services like agriculture, rural development, irrigation, industry, transport) and non-developmental (administration, interest, pensions). (p. 114)
+
 CH 11 | Economic Thoughts | 121 | 1
 T Economic thought: western thinkers and Indian scriptures
 T * Kautilya's Arthshashtra: statehood, state treasury, taxation policy, agriculture, animal husbandry, industry

@@ -1,5 +1,6 @@
 # OCM (BS) Std 11, English medium. Source: GSEB textbook "Organisation of Commerce and Management, Std.11".
 # Format: see content/en/bs12.txt. MCQ answers are the textbook's own answer key printed after each exercise. Section B answers are from the chapter text or its "What did you learn in this chapter" summary (page shown). Q#n = the textbook's own exercise number.
+
 CH 1 | Nature, Purpose and Scope of Business | 1
 T Economic and non-economic activity; difference
 T * Business: meaning, definition, characteristics
@@ -37,6 +38,8 @@ B What is business risk ? State the causes of business risk. = Uncertainty of pr
 B Distinguish between business, profession and employment. = (1) Nature of work: goods and services supplied / services for fees / work as per contract (2) qualifications: none essential / education and training essential / as per job (3) reward: profit / fees / salary (4) capital: as per business / limited / none (5) risk: uncertain profit and loss / non-receipt of fees / less risk (6) code of conduct: legal provisions / professional association / agreement (7) transfer of ownership: possible / not possible / no title. (p. 6)
 B Give the meaning of industry and state its types. = A process of converting raw material into finished goods by adding utility to satisfy human needs is industry. Types: (1) primary (connected with sea, land and air) (2) secondary (natural wealth processed by machines and technology) (3) tertiary (makes products more consumable and gives services like banking, insurance, transport). (p. 8)
 B State the types of trade. = (1) Internal trade (wholesale and retail) within the boundaries of a country (2) international trade between two countries (import, export and re-export trade). (p. 7)
+B "Existence of business is not possible without society." Explain the statement with reference to social objectives of business. = Business is due to society, so objectives other than profit are accepted: (1) social responsibility: care for interests of owners, employees, customers, creditors, government; follow environment, Factory and Consumer Protection Acts; (2) provide employment opportunities, e.g. units in backward areas; (3) provide quality goods and services at fair price; (4) adopt fair trade practices, no black marketing, hoarding or misleading advertisement; (5) others: special identity, research, help economic development, employee welfare. (pp. 3-4)
+
 CH 2 | Business Services-1 | 12
 T * Insurance: meaning, principles (utmost good faith, indemnity, insurable interest, subrogation)
 T * Types of insurance: life (whole life, endowment) and general (transit, fire, other)
@@ -83,6 +86,7 @@ B Write a note on Insurance Regulatory and Development Authority. = IRDA, set up
 B Show the classification of warehouses. = (A) Ownership: private and public godowns (B) payment of customs duty: customs duty paid godown and bonded godown (C) usefulness: general and special godowns. (p. 17)
 B What is a bonded godown ? = A godown storing imported goods on which customs duty has not been paid, located near ports and borders; it helps re-export by classification and repacking without changing the basic nature of the product. (p. 18)
 B State the types of transportation. = (1) Human operated (2) animal operated (3) airways (4) land transport: railways and roadways (5) waterways (6) pipeline. (pp. 18-19)
+
 CH 3 | Business Services-2 | 22
 T Bank: meaning and origin of the word
 T * Functions of bank: main and subsidiary
@@ -135,6 +139,7 @@ B Explain the types of bank account. = (1) Savings account: fixed interest, cheq
 B What is a demand draft ? = A cheque written by a bank in favour of its own branch or associate bank, ordering payment to the person named in it; it is a secured medium for sending money and, unlike a cheque, never bounces. (pp. 24-26)
 B What is pay order (banker's cheque) ? = A cheque issued by the bank against the payment accepted by it, which can be encashed only in the same city. (p. 26)
 B What is letter of credit ? = A letter written by one bank to another bank ensuring payment of a certain amount at a certain time by the person mentioned in it, after collecting deposit or guarantee from him; the bank earns commission. (p. 24)
+
 CH 4 | Communication, E-Commerce and Outsourcing | 32
 T Communication: meaning, definition and process
 T Meaning of internet and types of computer network
@@ -187,6 +192,7 @@ B State the scope of BPO. = (1) Back office outsourcing: billing, purchases, dat
 B Write the meaning of KPO. = Knowledge Process Outsourcing: outsourcing of knowledge based processes that need advanced knowledge and skill. BPO is work oriented while KPO is knowledge oriented. (p. 41)
 B Explain the requirement of KPO. = (1) Achievement of the best skills (2) maximum use of sources (3) solution of complex problems (4) special attention to principal functions (5) maximum use of money (6) reduction of expenditure (7) reduction in risk. (p. 41)
 B State the scope of KPO. = Business and market research, legal services, medical services, training and guidance, research and development, computer programming, animation and design. (p. 41)
+
 CH 5 | Forms of Business Organisation-1 | 44
 T * Sole proprietorship: meaning, characteristics, advantages, limitations
 T * Business run by Hindu Undivided Family (HUF)
@@ -236,6 +242,8 @@ B Explain the advantages of registration of a partnership firm. = (1) The firm c
 B What is a partnership deed ? = The written or oral agreement from which the partnership relation originates; a written deed is preferable. In its absence the Partnership Act applies automatically. (pp. 52-53)
 B State the details to be included in a partnership deed. = Name and address of firm; names, addresses, age and phone numbers of partners; purpose and type of business; date of establishment and duration; capital and interest on capital; drawings and interest; interest on partners' loans; profit-loss ratio; work distribution; salary or commission; accounting provisions; bank account powers; valuation of goodwill; intermediary for disputes; signing authority; admission and retirement; rights and duties; admission of minor; settlement on dissolution. (p. 52)
 B Clarify the difference between sole proprietorship and a partnership firm. = Members: one vs minimum 2 (maximum 50). Capital: by owner vs as per deed. Establishment: any person vs by oral or written agreement. Decisions: quick vs delayed. Profit-loss: owner alone vs shared as per deed. Registration: no provision vs possible but not compulsory. Secrecy: maintained vs less. Transfer: at owner's will vs with consent of all. Risk: owner alone vs shared. (p. 53)
+B "Each partner is an agent of other partners." Explain. = An active partner, who becomes a partner and takes keen part in management under the Partnership Act, gets his agreed share in profit-loss; for the activities of the firm he acts as an agent of the other partners, so his acts bind the firm and the other partners. (p. 49)
+
 CH 6 | Forms of Business Organisation-2 | 58
 T * Co-operative society: meaning, characteristics, advantages, limitations
 T * Joint stock company: meaning, characteristics, advantages, limitations
@@ -290,6 +298,7 @@ B What are the Articles of Association ? = The document of rules of internal adm
 B Distinguish between co-operative society and company. = Motive: service vs profit. Members: minimum 10, no maximum vs 7 (public) or 2-200 (private). Formation: easier vs lengthy. Management: one member one vote vs vote per share. Shares: equal rights only vs preference and equity. Transfer: none, member redeems shares vs transferable. Profit: dividend and welfare of members vs part as dividend. (p. 69)
 B Distinguish between private company and public company. = Members: 2-200 vs minimum 7, no maximum. Transfer of shares restricted vs easy. Cannot invite public or issue prospectus vs can. Can be one person company vs cannot. Directors minimum 2 vs minimum 3 with one woman. Name 'Private Limited' vs 'Limited'. Minimum subscription not applicable vs applicable. (p. 68)
 B Distinguish between partnership and company. = Establishment easy vs lengthy with compulsory registration; members 2-50 vs 7+ or 2-200; less vs large capital; transfer needs consent vs free; unlimited vs limited liability; managed by partners vs elected directors; short vs long life; secrecy possible vs difficult; flexible vs not; personal contact vs lacking. (p. 67)
+
 CH 7 | Public Sector, Private Sector and Global Enterprises | 74
 T * Public sector: meaning and characteristics
 T * Government department, public corporation, government company and their comparison
@@ -330,6 +339,7 @@ B After giving the meaning of global enterprises, state their characteristics. =
 B Give a detailed explanation of the meaning and characteristics of joint enterprise. = A business unit that joins hands with other units for mutual benefit. Characteristics: (1) profitable for both parties (2) more resources and capabilities (3) new technology (4) development of new market (5) innovation (6) low production cost (7) increase in business credit. (pp. 81-82)
 B What is public utility ? Explain its features. = Essential services like water supply, electricity, transport, communication, gas and sewerage provided continuously and efficiently. They reach every citizen regularly, at the nearest point, at low cost and without discrimination; they are controlled by the government, now with competition allowed, and run by panchayats, municipalities, state and central bodies. (pp. 82-83)
 B "Public-private partnership is an arrangement due to the need of time." - Explain. = After 1991 globalisation the country needed infrastructure like airports and roads requiring huge investment the government could not make, while handing it permanently to the private sector risked monopoly; so the government gives land, the private sector invests, collects fees for a fixed period and maintains it, then hands it to the government. (p. 82)
+
 CH 8 | Sources of Business Finance | 86
 T Meaning, need and importance of business finance
 T * Owner's funds: equity share (ordinary, sweat, other) and preference share
@@ -384,6 +394,7 @@ B Explain the lending policy of commercial banks. = Banks lend deposits for shor
 B Write a short note on trade credit. = Buying raw materials, goods or tools from producers or traders on credit for some period; creditors do not give capital directly but meet working capital needs by giving goods or services on credit. (p. 93)
 B Write a short note on inter corporate deposits. = A deposit given by one company to another company in need of funds, usually between a major and a minor company or within one group; interest and term decided by agreement; easy borrowing. (p. 93)
 B Distinguish between ownership capital and borrowed capital. = Meaning: invested by shareholders vs borrowed from others. Source: equity shares, retained profit, reserves vs debentures, banks, financial institutions. Return: dividend, uncertain rate vs interest at fixed rate. Repayment: last vs earlier than owner's fund. (p. 94)
+
 CH 9 | Internal Trade | 100
 T Internal trade: meaning and classification of trading activities
 T * Wholesale trade: services of wholesaler to producer and retailer
@@ -431,6 +442,7 @@ B Explain telemarketing and internet marketing. = Telephonic marketing: customer
 B Explain the terms COD, FOB, CIF and E&OE. = COD: payment of cash when goods are delivered. FOB: exporter bears expenses till goods reach the importer's port. CIF: invoice includes cost, insurance and freight. E&OE: accounting or calculation mistakes are acceptable to the issuer of the receipt. (pp. 106-107)
 B State the difference between departmental store and chain store. = Objective: all goods at one place vs reaching customers at various places. Method: departments at one place vs branches at different places. Risk: greater vs less. Sales: cash or instalment vs cash. Selection: wider vs less (limited products of the same class). (p. 107)
 B State the difference between retailer and wholesaler. = Capital: less vs more. Buys small or large quantity and sells to customers vs buys large and sells small to retailers. Link between customer and wholesaler vs between retailer and producer. Sells products of many producers vs of limited producers. Retailers are more in number vs wholesalers fewer. (p. 107)
+
 CH 10 | International Trade | 111
 T International trade: concept and importance
 T * Incentives for export trade; SEZ and EPZ
@@ -481,6 +493,7 @@ B Write a note on GATT in international trade. = General Agreement on Trade and 
 B Explain 'world - a global village'. = Due to WTO, boundary lines were erased in insurance, banking and transport and world markets developed, so the entire world has become a global village. (p. 118)
 B Describe the problems of international trade. = (1) Currency (2) diversity of language (3) distance (4) restrictions and controls (5) risk at sea (6) difference in laws (7) lack of traders' contact (8) different weighing scales. (pp. 118-119)
 B State the difference between internal and international trade. = Within vs beyond the country; same vs different currency and laws; no vs language problem; less vs more government control; low vs high risk; short vs long distance; insurance not compulsory vs compulsory; easy low vs complex high excise; limited vs wide market. (p. 119)
+
 CH 11 | Social Responsibility of Business | 123
 T * Social responsibility: concept, definition, Companies Act 2013 provisions
 T Four levels of social responsibility
@@ -521,3 +534,5 @@ B Explain the difference between ethics and law. = Ethical principles cannot be 
 B "Implementation of business ethics is not possible by law." Explain. = Ethical principles are adopted voluntarily and cannot be enforced by authority; units that maintain ethical standards survive longer and grow well. (pp. 128-129)
 B Which elements are included in business ethics ? = (1) Commitment of top level management (2) publishing directional rules (3) structural formation (4) participation in decisions (5) evaluation of results. (p. 129)
 B "A business unit can increase its goodwill by performing social responsibilities." Explain. = When a unit voluntarily fulfils its responsibilities to customers, employees and society, e.g. after sales service and freedom to return goods, its social and business status increases. (p. 127)
+B Producing zero pollution in atmosphere is called what type of responsibility ? = Social responsibility of business towards the society: preservation of the environment, by choosing a production process which creates least pollution. (p. 127)
+B To preserve atmosphere is called which type of responsibility ? = Social responsibility of business (towards the society): preservation of the environment. (p. 127)
