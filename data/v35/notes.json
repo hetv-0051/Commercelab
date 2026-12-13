@@ -1,0 +1,2740 @@
+{
+ "NOTES_TREE": {
+  "ac": {
+   "c12": {
+    "hasParts": true,
+    "parts": [
+     {
+      "id": "p1",
+      "title": "📘 Part 1",
+      "sub": "Partnership Accounts",
+      "chapters": [
+       {
+        "num": 1,
+        "title": "Introduction of Partnership",
+        "sub": "Deed · Types · Interest Rules",
+        "imp": [
+         "Partnership Deed defines profit ratio, salary, interest rules",
+         "Types: Active, Sleeping/Dormant, Nominal, Minor partner",
+         "No interest on capital/drawings unless deed specifies",
+         "Profit shared equally if deed is silent about ratio"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Interest on Capital = Capital × Rate% × Period/12"
+         },
+         {
+          "f": "Interest on Drawings = Drawings × Rate% × Time/12"
+         },
+         {
+          "section": "P&L Appropriation A/c"
+         },
+         {
+          "key": true,
+          "f": "Net Profit → less Salary/Commission → less Interest on Capital → balance in Profit Ratio"
+         },
+         {
+          "f": "Interest on Drawings is INCOME of firm → Credit side of P&L Appropriation A/c"
+         }
+        ]
+       },
+       {
+        "num": 2,
+        "title": "Final Accounts of Partnership Firm",
+        "sub": "P&L Appropriation · Capital Methods",
+        "imp": [
+         "P&L Appropriation A/c distributes profit among partners",
+         "Fixed Capital: Capital stays fixed; Current A/c varies",
+         "Fluctuating Capital: one account records all transactions",
+         "Current A/c can have debit balance (overdrawn)"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Fixed Capital: Capital A/c (fixed) + Current A/c (variable transactions)"
+         },
+         {
+          "key": true,
+          "f": "Fluctuating Capital: All items — drawings, interest, salary, profit in one Capital A/c"
+         },
+         {
+          "f": "Current A/c Dr balance = partner has overdrawn | Cr balance = partner is a creditor"
+         }
+        ]
+       },
+       {
+        "num": 3,
+        "title": "Goodwill of a Firm",
+        "sub": "Avg Profit · Super Profit · Capitalisation",
+        "imp": [
+         "Goodwill = excess earning capacity of firm over normal firms",
+         "Normal Profit = Capital Employed × Normal Rate of Return / 100",
+         "Super Profit = Average Profit − Normal Profit",
+         "Years of Purchase (YOP): how many years profit is pre-bought"
+        ],
+        "kp": [
+         {
+          "section": "Goodwill Methods"
+         },
+         {
+          "key": true,
+          "f": "Avg Profit Method = Average Profit × Years of Purchase"
+         },
+         {
+          "key": true,
+          "f": "Super Profit = Average Profit − Normal Profit"
+         },
+         {
+          "key": true,
+          "f": "Super Profit Method = Super Profit × Years of Purchase"
+         },
+         {
+          "key": true,
+          "f": "Capitalisation = Super Profit ÷ Normal Rate × 100"
+         },
+         {
+          "f": "Normal Profit = Capital Employed × Normal Rate% / 100"
+         }
+        ]
+       },
+       {
+        "num": 4,
+        "title": "Admission of a Partner",
+        "sub": "Sacrificing Ratio · Revaluation · Goodwill",
+        "imp": [
+         "New partner acquires share from old partners → Sacrificing Ratio",
+         "Revaluation A/c: revalue all assets and liabilities",
+         "Goodwill brought by new partner → Sacrificing partners benefit",
+         "Accumulated reserves/profits distributed in Old Ratio before admission"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Sacrificing Ratio = Old Ratio − New Ratio"
+         },
+         {
+          "f": "Premium for Goodwill → Cr Sacrificing Partners (Sacrificing Ratio)"
+         },
+         {
+          "section": "Revaluation A/c"
+         },
+         {
+          "key": true,
+          "f": "Asset ↑ → Cr Revaluation | Asset ↓ → Dr Revaluation"
+         },
+         {
+          "f": "Liability ↑ → Dr Revaluation | Liability ↓ → Cr Revaluation"
+         },
+         {
+          "f": "Revaluation Profit/Loss → Old Partners in Old Profit Ratio"
+         }
+        ]
+       },
+       {
+        "num": 5,
+        "title": "Retirement / Death of a Partner",
+        "sub": "Gaining Ratio · JLP · Executor's A/c",
+        "imp": [
+         "Gaining Ratio = New Ratio − Old Ratio",
+         "Retiring partner paid: Capital + Goodwill share + Revaluation gain + Reserves share",
+         "JLP (Joint Life Policy) proceeds split in Old Profit Ratio",
+         "Death: Executor's A/c opened for all dues payable to deceased"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Gaining Ratio = New Ratio − Old Ratio"
+         },
+         {
+          "f": "Goodwill adjustment: Dr Gaining Partners | Cr Retiring Partner"
+         },
+         {
+          "section": "Death of Partner"
+         },
+         {
+          "key": true,
+          "f": "Profit to date of death = Annual Profit/12 × Months (time basis)"
+         },
+         {
+          "key": true,
+          "f": "JLP proceeds → Partners' Capital A/c in Old Profit Ratio"
+         },
+         {
+          "f": "Executor's A/c: all dues payable to deceased consolidated here"
+         }
+        ]
+       },
+       {
+        "num": 6,
+        "title": "Dissolution of Partnership Firm",
+        "sub": "Realisation A/c · Garner v Murray",
+        "imp": [
+         "Realisation A/c: collects all assets sold, liabilities paid, expenses",
+         "Garner v Murray rule: insolvent partner's capital deficiency → solvent partners in CAPITAL ratio",
+         "Bank A/c should show NIL balance after all settlements",
+         "Partners' Loan paid before Capital; outside liabilities paid first"
+        ],
+        "kp": [
+         {
+          "section": "Realisation Account"
+         },
+         {
+          "key": true,
+          "f": "Dr side: All assets at BV + Dissolution expenses + Liabilities paid by partner"
+         },
+         {
+          "key": true,
+          "f": "Cr side: Liabilities assumed + Cash from asset sales + Assets taken by partners"
+         },
+         {
+          "f": "Balance of Realisation A/c = Profit or Loss → Partners in Profit Ratio"
+         },
+         {
+          "section": "Payment Sequence"
+         },
+         {
+          "key": true,
+          "f": "Order: Outside creditors → Partners' Loans → Partners' Capital"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p2",
+      "title": "📘 Part 2",
+      "sub": "Company Accounts",
+      "chapters": [
+       {
+        "num": 1,
+        "title": "Issue of Shares",
+        "sub": "Application · Allotment · Calls · Forfeiture",
+        "imp": [
+         "Share capital hierarchy: Authorised ≥ Subscribed ≥ Called-up ≥ Paid-up",
+         "Minimum subscription = 90% of issue (SEBI); else return money",
+         "Securities Premium cannot be paid as dividend — restricted uses",
+         "Forfeiture: non-payment of calls → shares cancelled"
+        ],
+        "kp": [
+         {
+          "section": "Issue Entries"
+         },
+         {
+          "key": true,
+          "f": "Application: Bank A/c Dr | Share Application A/c Cr"
+         },
+         {
+          "key": true,
+          "f": "Allotment: Share Application Dr | Share Capital Cr | Securities Premium Cr"
+         },
+         {
+          "section": "Forfeiture"
+         },
+         {
+          "key": true,
+          "f": "Share Capital Dr | Calls-in-Arrears Cr | Forfeited Shares A/c Cr"
+         },
+         {
+          "section": "Reissue"
+         },
+         {
+          "f": "Bank Dr + Forfeited Shares A/c Dr | Share Capital Cr"
+         },
+         {
+          "f": "Surplus in Forfeited Shares → Capital Reserve"
+         }
+        ]
+       },
+       {
+        "num": 2,
+        "title": "Issue of Debentures",
+        "sub": "At Par · Discount · Premium · Types",
+        "imp": [
+         "Debenture holder = creditor (not owner); gets fixed interest",
+         "Interest deducted before tax = charge on profits (not appropriation)",
+         "Discount on issue = capital loss; written off over debenture life",
+         "DRR must be created 25% before redemption begins"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Issue at Discount: Bank Dr + Discount on Issue Dr | Debentures Cr"
+         },
+         {
+          "f": "Issue at Premium: Bank Dr | Debentures Cr + Securities Premium Cr"
+         },
+         {
+          "section": "Interest Entries"
+         },
+         {
+          "key": true,
+          "f": "Interest due: Debenture Interest Dr | Debentureholders A/c Cr"
+         },
+         {
+          "f": "TDS: Debentureholders A/c Dr | TDS Payable Cr | Bank Cr"
+         },
+         {
+          "f": "P&L Dr | Debenture Interest A/c Cr (transfer to P&L)"
+         }
+        ]
+       },
+       {
+        "num": 3,
+        "title": "Redemption of Debentures",
+        "sub": "DRR · DRAI · Methods",
+        "imp": [
+         "DRR = minimum 25% of face value of outstanding debentures BEFORE redemption",
+         "DRAI = 15% of debentures to be redeemed invested in liquid assets",
+         "Methods: Lump sum, Instalments (lottery), Conversion to equity, Open market purchase",
+         "Premium on redemption charged to Securities Premium Reserve first, then P&L"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "DRR = 25% of debenture face value (mandatory before redemption)"
+         },
+         {
+          "f": "DRAI = 15% invested in govt securities or FDs (liquid assets)"
+         },
+         {
+          "section": "Redemption Entries"
+         },
+         {
+          "key": true,
+          "f": "At Par: Debentures Dr | Debentureholders A/c Cr → Bank Dr | Debentureholders Cr"
+         },
+         {
+          "f": "At Premium: Debentures Dr + Premium on Redemption Dr | Debentureholders Cr"
+         },
+         {
+          "f": "DRR transfer after redemption: DRR Dr | General Reserve Cr"
+         }
+        ]
+       },
+       {
+        "num": 4,
+        "title": "Final Accounts of Companies",
+        "sub": "Schedule III · P&L Statement · Balance Sheet",
+        "imp": [
+         "Companies Act 2013: Balance Sheet as per Schedule III format",
+         "Equity & Liabilities side: Shareholders' Funds | Non-current Liab | Current Liab",
+         "Assets side: Non-current Assets | Current Assets",
+         "Current = settled within 12 months; Non-current = everything else"
+        ],
+        "kp": [
+         {
+          "section": "Balance Sheet (Schedule III)"
+         },
+         {
+          "key": true,
+          "f": "EQUITY & LIABILITIES: Shareholders' Funds | Non-current Liabilities | Current Liabilities"
+         },
+         {
+          "key": true,
+          "f": "ASSETS: Non-current Assets (Fixed + Investments) | Current Assets"
+         },
+         {
+          "section": "Important Placements"
+         },
+         {
+          "key": true,
+          "f": "Proposed Dividend → Current Liability | Interim Dividend → Debit P&L (already paid)"
+         },
+         {
+          "f": "Securities Premium → Reserves & Surplus | DRR → Reserves & Surplus"
+         },
+         {
+          "f": "Capital Reserve: NOT distributable as dividend"
+         }
+        ]
+       },
+       {
+        "num": 5,
+        "title": "Analysis of Financial Statements",
+        "sub": "Comparative · Common-size · Trend",
+        "imp": [
+         "Comparative Statements: two-year data with absolute and % change",
+         "Common-size: every item as % of net sales (P&L) or total assets (B/S)",
+         "Trend Analysis: base year = 100; express other years as %",
+         "Limitations: ignores price level changes, qualitative factors, window dressing"
+        ],
+        "kp": [
+         {
+          "section": "Comparative Statement"
+         },
+         {
+          "key": true,
+          "f": "Absolute Change = Current Year Value − Base Year Value"
+         },
+         {
+          "f": "% Change = (Absolute Change / Base Year Value) × 100"
+         },
+         {
+          "section": "Common-size Statement"
+         },
+         {
+          "key": true,
+          "f": "P&L: each item as % of Net Sales | B/S: each item as % of Total Assets"
+         },
+         {
+          "section": "Trend Analysis"
+         },
+         {
+          "f": "Trend % = (Current Year Value / Base Year Value) × 100"
+         }
+        ]
+       },
+       {
+        "num": 6,
+        "title": "Accounting Ratios",
+        "sub": "Liquidity · Solvency · Activity · Profitability",
+        "imp": [
+         "Current Ratio ideal = 2:1 | Quick Ratio ideal = 1:1",
+         "Debt-Equity > 2:1 means high financial risk",
+         "Stock Turnover higher = better inventory management",
+         "GP Ratio and NP Ratio measure core and net profitability"
+        ],
+        "kp": [
+         {
+          "section": "Liquidity"
+         },
+         {
+          "key": true,
+          "f": "Current Ratio = Current Assets ÷ Current Liabilities (ideal 2:1)"
+         },
+         {
+          "key": true,
+          "f": "Quick Ratio = (CA − Stock − Prepaid) ÷ CL (ideal 1:1)"
+         },
+         {
+          "section": "Solvency"
+         },
+         {
+          "f": "Debt-Equity = Long-term Debt ÷ Shareholders' Funds"
+         },
+         {
+          "f": "Interest Coverage = EBIT ÷ Interest (higher = safer)"
+         },
+         {
+          "section": "Activity"
+         },
+         {
+          "key": true,
+          "f": "Stock Turnover = COGS ÷ Average Stock"
+         },
+         {
+          "f": "Debtors Turnover = Net Credit Sales ÷ Avg Debtors"
+         },
+         {
+          "section": "Profitability"
+         },
+         {
+          "key": true,
+          "f": "GP Ratio = (Gross Profit ÷ Net Sales) × 100"
+         },
+         {
+          "key": true,
+          "f": "NP Ratio = (Net Profit ÷ Net Sales) × 100"
+         },
+         {
+          "f": "ROI = (Net Profit ÷ Capital Employed) × 100"
+         }
+        ]
+       },
+       {
+        "num": 7,
+        "title": "Cash Flow Statement",
+        "sub": "Operating · Investing · Financing · Indirect Method",
+        "imp": [
+         "Three activities: Operating, Investing, Financing (AS-3)",
+         "Indirect Method: starts with Net Profit, adds non-cash items",
+         "Working Capital changes affect Operating Cash Flow",
+         "Depreciation, loss on assets are NON-CASH → added back"
+        ],
+        "kp": [
+         {
+          "section": "Operating (Indirect Method)"
+         },
+         {
+          "key": true,
+          "f": "Net Profit Before Tax → + Depreciation + Loss on Sale → ± WC changes → − Tax"
+         },
+         {
+          "key": true,
+          "f": "WC: ↑CA = outflow(−) | ↓CA = inflow(+) | ↑CL = inflow(+) | ↓CL = outflow(−)"
+         },
+         {
+          "section": "Investing"
+         },
+         {
+          "f": "Outflow: Purchase of fixed assets, investments"
+         },
+         {
+          "key": true,
+          "f": "Inflow: Sale of assets/investments + Interest/Dividend received"
+         },
+         {
+          "section": "Financing"
+         },
+         {
+          "key": true,
+          "f": "Inflow: Issue shares/debentures | Outflow: Repay loans, Dividends paid, Interest paid"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "st": {
+   "c12": {
+    "hasParts": true,
+    "parts": [
+     {
+      "id": "p1",
+      "title": "📘 Part 1",
+      "sub": "Statistical Methods",
+      "chapters": [
+       {
+        "num": 1,
+        "title": "Index Numbers",
+        "sub": "Laspeyre · Paasche · Fisher · TRT · FRT",
+        "imp": [
+         "Index number measures relative change over time; base year = 100",
+         "Laspeyre uses BASE year quantities; Paasche uses CURRENT year quantities",
+         "Fisher = √(L × P) — satisfies both TRT and FRT → called Ideal Index",
+         "TRT: P₀₁ × P₁₀ = 1 | FRT: Price Index × Quantity Index = Value Index"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Laspeyre's P.I. = Σ(P₁Q₀) / Σ(P₀Q₀) × 100"
+         },
+         {
+          "key": true,
+          "f": "Paasche's P.I. = Σ(P₁Q₁) / Σ(P₀Q₁) × 100"
+         },
+         {
+          "key": true,
+          "f": "Fisher's Ideal = √(Laspeyre × Paasche)"
+         },
+         {
+          "f": "Simple Price Index = (P₁/P₀) × 100"
+         },
+         {
+          "section": "Tests"
+         },
+         {
+          "f": "TRT: P₀₁ × P₁₀ = 1 ✓ Fisher passes | ✗ Laspeyre & Paasche fail"
+         },
+         {
+          "f": "FRT: Price Index × Quantity Index = Value Ratio ✓ Fisher only"
+         }
+        ]
+       },
+       {
+        "num": 2,
+        "title": "Correlation",
+        "sub": "Karl Pearson · Spearman · Scatter Diagram",
+        "imp": [
+         "r = +1: perfect positive | r = −1: perfect negative | r = 0: no linear",
+         "Spearman's rank used for ordinal/qualitative data",
+         "r² = coefficient of determination: % variation in Y explained by X",
+         "Probable Error (PE): |r| > 6×PE → correlation is significant"
+        ],
+        "kp": [
+         {
+          "section": "Karl Pearson's r"
+         },
+         {
+          "key": true,
+          "f": "r = Σ(dx·dy) / √(Σdx² × Σdy²)  where dx=X−X̄, dy=Y−Ȳ"
+         },
+         {
+          "section": "Spearman's Rank"
+         },
+         {
+          "key": true,
+          "f": "rₛ = 1 − 6ΣD² / n(n²−1)  where D = rank difference"
+         },
+         {
+          "f": "Repeated ranks: add correction m(m²−1)/12 to ΣD²"
+         },
+         {
+          "section": "Interpretation"
+         },
+         {
+          "f": "0.75–1.0 = High | 0.5–0.75 = Moderate | < 0.5 = Low | 0 = No correlation"
+         }
+        ]
+       },
+       {
+        "num": 3,
+        "title": "Regression",
+        "sub": "byx · bxy · Y on X · X on Y",
+        "imp": [
+         "Regression predicts value of one variable from another",
+         "Two regression lines intersect at (X̄, Ȳ) — always",
+         "r = √(byx × bxy) — geometric mean of regression coefficients",
+         "byx = regression coefficient of Y on X; bxy = regression of X on Y"
+        ],
+        "kp": [
+         {
+          "section": "Y on X Line"
+         },
+         {
+          "key": true,
+          "f": "(Y − Ȳ) = byx(X − X̄)  |  byx = Σxy/Σx² = r(σy/σx)"
+         },
+         {
+          "section": "X on Y Line"
+         },
+         {
+          "key": true,
+          "f": "(X − X̄) = bxy(Y − Ȳ)  |  bxy = Σxy/Σy² = r(σx/σy)"
+         },
+         {
+          "section": "Key Relations"
+         },
+         {
+          "key": true,
+          "f": "r = √(byx × bxy)  |  r² = byx × bxy"
+         },
+         {
+          "f": "Both lines pass through (X̄, Ȳ)"
+         },
+         {
+          "f": "If r = 0: lines are perpendicular; if r = ±1: lines coincide"
+         }
+        ]
+       },
+       {
+        "num": 4,
+        "title": "Time Series",
+        "sub": "Components · MA · Least Squares",
+        "imp": [
+         "4 components: Trend (T), Seasonal (S), Cyclical (C), Irregular/Random (I)",
+         "3-term MA: centre at middle term directly",
+         "4-term MA: centred MA = average of 2 consecutive 4-term MAs",
+         "Least Squares trend: Σt = 0 when mid-year taken as origin → simplifies calculations"
+        ],
+        "kp": [
+         {
+          "section": "Moving Averages"
+         },
+         {
+          "key": true,
+          "f": "3-term MA: (Y₁ + Y₂ + Y₃)/3 centred at Y₂"
+         },
+         {
+          "f": "4-term MA: first find 4-term totals, then centred MA = avg of two consecutive"
+         },
+         {
+          "section": "Least Squares Trend"
+         },
+         {
+          "key": true,
+          "f": "Y = a + bt  |  a = ΣY/n  |  b = ΣtY/Σt²  (when Σt = 0)"
+         },
+         {
+          "f": "If n is odd: t = ...-2,-1,0,1,2... | If n is even: t = ...-3,-1,1,3..."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p2",
+      "title": "📘 Part 2",
+      "sub": "Probability & Inference",
+      "chapters": [
+       {
+        "num": 1,
+        "title": "Probability",
+        "sub": "Classical · Addition · Multiplication Rules",
+        "imp": [
+         "P(A) = n(A) / n(S) | 0 ≤ P(A) ≤ 1 for any event",
+         "Mutually exclusive: P(A∩B) = 0",
+         "Independent events: P(A∩B) = P(A)·P(B)",
+         "Conditional: P(A|B) = P(A∩B) / P(B)"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "P(A) = Favourable outcomes / Total outcomes in sample space"
+         },
+         {
+          "key": true,
+          "f": "P(A') = 1 − P(A)  (Complementary event)"
+         },
+         {
+          "section": "Addition Rule"
+         },
+         {
+          "key": true,
+          "f": "P(A∪B) = P(A) + P(B) − P(A∩B)"
+         },
+         {
+          "f": "Mutually exclusive: P(A∪B) = P(A) + P(B)"
+         },
+         {
+          "section": "Multiplication Rule"
+         },
+         {
+          "key": true,
+          "f": "Independent: P(A∩B) = P(A) × P(B)"
+         },
+         {
+          "f": "Dependent: P(A∩B) = P(A) × P(B|A)"
+         }
+        ]
+       },
+       {
+        "num": 2,
+        "title": "Theoretical Distribution",
+        "sub": "Binomial · Poisson · Normal",
+        "imp": [
+         "Binomial: n trials, each trial success probability p, independent",
+         "Poisson: rare events; λ = np (mean = variance)",
+         "Normal distribution: bell-shaped, symmetric, Mean = Median = Mode",
+         "Standard Normal: Z = (X − μ)/σ → use Z-table for probabilities"
+        ],
+        "kp": [
+         {
+          "section": "Binomial Distribution"
+         },
+         {
+          "key": true,
+          "f": "P(X=r) = ⁿCᵣ · pʳ · qⁿ⁻ʳ  where q = 1−p"
+         },
+         {
+          "f": "Mean = np | Variance = npq | SD = √(npq)"
+         },
+         {
+          "section": "Poisson Distribution"
+         },
+         {
+          "key": true,
+          "f": "P(X=r) = e⁻λ · λʳ / r!  where λ = np (small p, large n)"
+         },
+         {
+          "f": "Mean = Variance = λ"
+         },
+         {
+          "section": "Normal Distribution"
+         },
+         {
+          "key": true,
+          "f": "Z = (X − μ) / σ  (standard normal variate)"
+         },
+         {
+          "f": "Area between ±1σ = 68.27% | ±2σ = 95.45% | ±3σ = 99.73%"
+         }
+        ]
+       },
+       {
+        "num": 3,
+        "title": "Testing of Hypothesis",
+        "sub": "Z-test · t-test · Chi-square",
+        "imp": [
+         "Null Hypothesis (H₀): assumes no significant difference",
+         "Level of significance (α): usually 5% or 1%",
+         "Z-test: large sample (n ≥ 30) | t-test: small sample (n < 30)",
+         "Reject H₀ if |Z_calc| > Z_critical (or t_calc > t_critical)"
+        ],
+        "kp": [
+         {
+          "section": "Large Sample (Z-test)"
+         },
+         {
+          "key": true,
+          "f": "Z = (X̄ − μ) / (σ/√n)  for testing mean"
+         },
+         {
+          "f": "Z = (p̂ − p) / √(pq/n)  for testing proportion"
+         },
+         {
+          "section": "Small Sample (t-test)"
+         },
+         {
+          "key": true,
+          "f": "t = (X̄ − μ) / (s/√n)  with df = n−1"
+         },
+         {
+          "section": "Critical Values"
+         },
+         {
+          "f": "5% level: Z = ±1.96 (two-tail), 1.645 (one-tail)"
+         },
+         {
+          "f": "1% level: Z = ±2.576 (two-tail), 2.326 (one-tail)"
+         }
+        ]
+       },
+       {
+        "num": 4,
+        "title": "Statistical Quality Control",
+        "sub": "Control Charts · X̄ · R · p-chart",
+        "imp": [
+         "SQC detects when process goes out of control using control charts",
+         "Control limits: UCL, CL (Centre Line), LCL",
+         "X̄ chart: controls process mean | R chart: controls process variability",
+         "p-chart: for proportion defective | c-chart: for number of defects"
+        ],
+        "kp": [
+         {
+          "section": "Control Charts"
+         },
+         {
+          "key": true,
+          "f": "X̄ chart: UCL = X̄ + A₂R̄  |  LCL = X̄ − A₂R̄"
+         },
+         {
+          "key": true,
+          "f": "R chart: UCL = D₄R̄  |  LCL = D₃R̄"
+         },
+         {
+          "section": "p-chart (Proportion Defective)"
+         },
+         {
+          "f": "p̄ = Total defectives / Total items inspected"
+         },
+         {
+          "key": true,
+          "f": "UCL = p̄ + 3√(p̄q̄/n)  |  LCL = p̄ − 3√(p̄q̄/n)"
+         },
+         {
+          "f": "Process in control: all points within UCL and LCL"
+         }
+        ]
+       },
+       {
+        "num": 5,
+        "title": "Vital Statistics",
+        "sub": "Birth Rate · Death Rate · Life Tables",
+        "imp": [
+         "Vital statistics: births, deaths, marriages, migration data",
+         "Crude Birth Rate = (Live births / Mid-year population) × 1000",
+         "Crude Death Rate = (Deaths / Mid-year population) × 1000",
+         "Infant Mortality Rate = (Deaths under 1 year / Live births) × 1000"
+        ],
+        "kp": [
+         {
+          "section": "Fertility Rates"
+         },
+         {
+          "key": true,
+          "f": "Crude Birth Rate (CBR) = (Live Births / Population) × 1000"
+         },
+         {
+          "key": true,
+          "f": "General Fertility Rate (GFR) = (Live Births / Women 15–49 yrs) × 1000"
+         },
+         {
+          "section": "Mortality Rates"
+         },
+         {
+          "key": true,
+          "f": "Crude Death Rate (CDR) = (Deaths / Population) × 1000"
+         },
+         {
+          "f": "Infant Mortality Rate (IMR) = (Deaths < 1 yr / Live Births) × 1000"
+         },
+         {
+          "section": "Life Tables"
+         },
+         {
+          "f": "lₓ = number alive at exact age x | dₓ = deaths between x and x+1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "ec": {
+   "c12": {
+    "hasParts": false,
+    "parts": [
+     {
+      "id": "p1",
+      "title": "All Chapters",
+      "sub": "Macro Economics",
+      "chapters": [
+       {
+        "num": 1,
+        "title": "Introduction to Macro Economics",
+        "sub": "Concepts · Circular Flow · Aggregates",
+        "imp": [
+         "Macro economics: studies economy as a whole (GDP, employment, inflation)",
+         "Circular flow shows movement of income and output between sectors",
+         "Open economy: includes foreign trade | Closed economy: no foreign trade",
+         "Two-sector: Household + Firms | Three-sector: + Government | Four-sector: + Foreign"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Circular Flow: households provide factors → firms produce → income flows back"
+         },
+         {
+          "f": "Real Flow: goods/services and factor services between sectors"
+         },
+         {
+          "f": "Money Flow: payments (wages, rent, interest, profit) and expenditure"
+         },
+         {
+          "section": "Types of Economy"
+         },
+         {
+          "f": "Closed: no foreign trade | Open: includes exports and imports"
+         }
+        ]
+       },
+       {
+        "num": 2,
+        "title": "National Income",
+        "sub": "GDP · GNP · NNP · Methods",
+        "imp": [
+         "GDP = within country's borders | GNP = by nationals (includes abroad)",
+         "NNP = GNP − Depreciation | National Income = NNP at Factor Cost",
+         "Three methods: Output/Value Added, Income, Expenditure — all give same result",
+         "Transfer payments (pension, welfare) NOT included in National Income"
+        ],
+        "kp": [
+         {
+          "section": "Key Aggregates"
+         },
+         {
+          "key": true,
+          "f": "GNP = GDP + NFIA (Net Factor Income from Abroad)"
+         },
+         {
+          "key": true,
+          "f": "NNP at MP = GNP − Depreciation (Consumption of Fixed Capital)"
+         },
+         {
+          "key": true,
+          "f": "National Income = NNP at FC = NNP at MP − Net Indirect Taxes"
+         },
+         {
+          "section": "Expenditure Method"
+         },
+         {
+          "f": "GDP = C + I + G + (X − M)  where X=exports, M=imports"
+         },
+         {
+          "f": "Real GDP: adjusted for inflation | Nominal GDP: at current prices"
+         }
+        ]
+       },
+       {
+        "num": 3,
+        "title": "Money and Banking",
+        "sub": "RBI · CRR · SLR · Repo · OMO",
+        "imp": [
+         "M1 = Currency in circulation + Demand deposits (narrow money)",
+         "M3 = M1 + Time deposits (broad money — most used)",
+         "RBI = Central Bank of India (since 1935); issues currency, manages policy",
+         "CRR: deposited with RBI (no interest) | SLR: held as liquid assets"
+        ],
+        "kp": [
+         {
+          "section": "Money Supply"
+         },
+         {
+          "key": true,
+          "f": "M1 = Currency with public + Demand deposits"
+         },
+         {
+          "key": true,
+          "f": "M3 = M1 + Time/Fixed deposits (Broad Money)"
+         },
+         {
+          "section": "RBI Credit Control Tools"
+         },
+         {
+          "key": true,
+          "f": "CRR ↑ → less loanable funds → credit contracts → inflation ↓"
+         },
+         {
+          "key": true,
+          "f": "Repo Rate ↑ → borrowing from RBI costlier → banks raise rates → less credit"
+         },
+         {
+          "f": "SLR ↑ → banks hold more liquid assets → less for lending"
+         },
+         {
+          "f": "OMO: RBI sells securities → absorbs money → inflation control"
+         }
+        ]
+       },
+       {
+        "num": 4,
+        "title": "Government Budget",
+        "sub": "Receipts · Expenditure · Deficits",
+        "imp": [
+         "Budget = government's annual statement of estimated receipts and expenditure",
+         "Revenue receipts: tax revenue + non-tax revenue (fees, dividends)",
+         "Capital receipts: loans, disinvestment (do NOT create liabilities directly)",
+         "Revenue Deficit < Fiscal Deficit < Primary Deficit (conceptually)"
+        ],
+        "kp": [
+         {
+          "section": "Types of Deficits"
+         },
+         {
+          "key": true,
+          "f": "Revenue Deficit = Revenue Expenditure − Revenue Receipts"
+         },
+         {
+          "key": true,
+          "f": "Fiscal Deficit = Total Expenditure − (Revenue + Non-debt Capital Receipts)"
+         },
+         {
+          "key": true,
+          "f": "Primary Deficit = Fiscal Deficit − Interest Payments"
+         },
+         {
+          "section": "Types of Budgets"
+         },
+         {
+          "f": "Balanced: Revenue = Expenditure | Surplus: Revenue > Exp | Deficit: Exp > Revenue"
+         }
+        ]
+       },
+       {
+        "num": 5,
+        "title": "Balance of Payments",
+        "sub": "Current A/c · Capital A/c · Exchange Rate",
+        "imp": [
+         "BOP = systematic record of all economic transactions with rest of world",
+         "Current Account: trade in goods, services, transfers, factor income",
+         "Capital Account: FDI, FPI, ECB, reserves changes",
+         "CAD (Current Account Deficit) financed by Capital Account surplus"
+        ],
+        "kp": [
+         {
+          "section": "BOP Components"
+         },
+         {
+          "key": true,
+          "f": "Current Account = Trade Balance + Services + Transfers + Factor Income"
+         },
+         {
+          "key": true,
+          "f": "Capital Account = FDI + FPI + External Borrowings + Reserve Changes"
+         },
+         {
+          "section": "Exchange Rate"
+         },
+         {
+          "key": true,
+          "f": "Depreciation of ₹ → exports cheaper + imports costlier → may improve CAD"
+         },
+         {
+          "f": "Fixed Rate: govt maintains value | Floating Rate: market determines"
+         }
+        ]
+       },
+       {
+        "num": 6,
+        "title": "Determination of Income and Employment",
+        "sub": "AD · AS · Multiplier · Gaps",
+        "imp": [
+         "Equilibrium: AD = AS | In two-sector economy: S = I at equilibrium",
+         "MPC + MPS = 1 always | Multiplier K = 1/(1−MPC) = 1/MPS",
+         "Inflationary gap: AD > full employment output (excess demand)",
+         "Deflationary gap: AD < full employment output (deficient demand)"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Multiplier K = 1/(1−MPC) = 1/MPS"
+         },
+         {
+          "f": "Investment Multiplier: ΔY = K × ΔI"
+         },
+         {
+          "section": "Equilibrium"
+         },
+         {
+          "key": true,
+          "f": "Equilibrium: AD = AS  →  S = I (two-sector economy)"
+         },
+         {
+          "section": "Output Gaps"
+         },
+         {
+          "key": true,
+          "f": "Inflationary Gap = Actual AD − Full Employment AD (excess demand)"
+         },
+         {
+          "key": true,
+          "f": "Deflationary Gap = Full Employment AD − Actual AD (deficient demand)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "bs": {
+   "c12": {
+    "hasParts": false,
+    "parts": [
+     {
+      "id": "p1",
+      "title": "All Chapters",
+      "sub": "Organisation of Commerce & Management",
+      "chapters": [
+       {
+        "num": 1,
+        "title": "Nature and Importance of Management",
+        "sub": "Definition · Features · Levels",
+        "imp": [
+         "Management: process of planning, organising, staffing, directing and controlling",
+         "5 Functions (POSDC): Planning → Organising → Staffing → Directing → Controlling",
+         "3 Levels: Top Management, Middle Management, Lower Management",
+         "Management is universal, goal-oriented, continuous and multidimensional"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "POSDC: Planning → Organising → Staffing → Directing → Controlling"
+         },
+         {
+          "f": "Top Mgmt: Board, CEO — set goals | Middle: Divisional heads — implement | Lower: Supervisors — execute"
+         },
+         {
+          "section": "Importance"
+         },
+         {
+          "f": "Achieves goals, effective use of resources, development of society, creates dynamic organisation"
+         }
+        ]
+       },
+       {
+        "num": 2,
+        "title": "Principles of Management",
+        "sub": "Fayol's 14 · Taylor's Scientific Management",
+        "imp": [
+         "Fayol's 14 Principles: Division of Work, Authority-Responsibility, Unity of Command, etc.",
+         "Unity of Command: each employee reports to ONE superior only",
+         "Scalar Chain: line of authority top to bottom; Gangplank allows horizontal communication",
+         "Taylor's 4 Principles: Science not Rule of Thumb, Harmony, Cooperation, Maximum output"
+        ],
+        "kp": [
+         {
+          "section": "Fayol's Key Principles"
+         },
+         {
+          "key": true,
+          "f": "Unity of Command: every worker reports to ONE superior (prevents confusion)"
+         },
+         {
+          "key": true,
+          "f": "Scalar Chain: unbroken line of authority top to bottom"
+         },
+         {
+          "f": "Division of Work | Discipline | Unity of Direction | Equity | Stability"
+         },
+         {
+          "section": "Taylor's Techniques"
+         },
+         {
+          "f": "Functional Foremanship | Standardisation | Time Study | Motion Study | Differential Wage"
+         },
+         {
+          "key": true,
+          "f": "Taylor's aim: Maximum output at minimum cost through scientific study"
+         }
+        ]
+       },
+       {
+        "num": 3,
+        "title": "Planning",
+        "sub": "Features · Types · Objectives · Steps",
+        "imp": [
+         "Planning is PRIMARY management function — foundation of all others",
+         "Planning: What to do, When, How and by Whom",
+         "Planning is forward-looking, goal-oriented and continuous process",
+         "Types: Standing plans (policies, procedures) and Single-use plans (budgets, programmes)"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Steps in Planning: Set objectives → Develop premises → Identify alternatives → Evaluate → Select → Implement → Follow up"
+         },
+         {
+          "section": "Types of Plans"
+         },
+         {
+          "f": "Objectives: desired end results | Policies: guidelines for decisions"
+         },
+         {
+          "key": true,
+          "f": "Procedures: step-by-step methods | Rules: strict regulations | Budgets: financial plans"
+         },
+         {
+          "f": "Programme: mix of policies, procedures, budgets | Strategy: long-term competitive plan"
+         }
+        ]
+       },
+       {
+        "num": 4,
+        "title": "Organising",
+        "sub": "Process · Delegation · Centralisation · Span",
+        "imp": [
+         "Organising: dividing work, assigning authority and responsibility",
+         "Delegation: entrusting work + authority + accountability to subordinates",
+         "Centralisation: authority concentrated at top | Decentralisation: distributed lower down",
+         "Span of Management: number of subordinates reporting to one manager"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Process: Work identification → Grouping → Assign authority → Coordinate"
+         },
+         {
+          "section": "Delegation"
+         },
+         {
+          "key": true,
+          "f": "Delegation = Transfer of authority, NOT responsibility (manager still accountable)"
+         },
+         {
+          "f": "Elements: Authority + Responsibility + Accountability"
+         },
+         {
+          "section": "Types of Organisations"
+         },
+         {
+          "f": "Line: simple, clear authority | Functional: specialisation | Line & Staff: mix"
+         }
+        ]
+       },
+       {
+        "num": 5,
+        "title": "Staffing",
+        "sub": "Recruitment · Selection · Training · Placement",
+        "imp": [
+         "Staffing: filling and keeping filled positions in organisation structure",
+         "External sources: Recruitment agencies, Campus placement, Advertisement",
+         "Internal sources: Promotion, Transfer, Past employees",
+         "Training methods: On-the-job (apprenticeship) vs Off-the-job (classroom, simulation)"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Staffing Process: Manpower planning → Recruitment → Selection → Placement → Training → Performance appraisal"
+         },
+         {
+          "section": "Recruitment Sources"
+         },
+         {
+          "f": "Internal: Promotion, Transfer | External: Advertisement, Campus, Agencies"
+         },
+         {
+          "section": "Training Methods"
+         },
+         {
+          "key": true,
+          "f": "On-the-job: Apprenticeship, Job rotation, Coaching"
+         },
+         {
+          "f": "Off-the-job: Lecture, Case study, Role play, Vestibule training"
+         }
+        ]
+       },
+       {
+        "num": 6,
+        "title": "Directing",
+        "sub": "Leadership · Motivation · Communication · Supervision",
+        "imp": [
+         "Directing = Supervision + Leadership + Motivation + Communication",
+         "Maslow's Hierarchy: Physiological → Safety → Social → Esteem → Self-Actualisation",
+         "Herzberg: Hygiene factors (prevent dissatisfaction) + Motivators (increase satisfaction)",
+         "Communication barriers: physical, psychological, semantic, organisational"
+        ],
+        "kp": [
+         {
+          "section": "Maslow's Hierarchy"
+         },
+         {
+          "key": true,
+          "f": "Physiological → Safety → Social (Love) → Esteem → Self-Actualisation"
+         },
+         {
+          "section": "Herzberg's Theory"
+         },
+         {
+          "key": true,
+          "f": "Hygiene factors (salary, conditions) prevent dissatisfaction but don't motivate"
+         },
+         {
+          "key": true,
+          "f": "Motivators (achievement, recognition, growth) increase job satisfaction"
+         },
+         {
+          "section": "Communication"
+         },
+         {
+          "f": "Process: Sender → Message → Encoding → Channel → Decoding → Receiver → Feedback"
+         },
+         {
+          "f": "Formal: official channels | Informal (Grapevine): unofficial, fast, often distorted"
+         }
+        ]
+       },
+       {
+        "num": 7,
+        "title": "Controlling",
+        "sub": "Process · Techniques · Deviations",
+        "imp": [
+         "Controlling: measuring actual vs planned and taking corrective action",
+         "Control process: Set standards → Measure → Compare → Analyse → Correct",
+         "Management by Exception: focus on significant deviations only",
+         "Effective control: timely, flexible, economy, accurate, forward-looking"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "Control Steps: Set Standards → Measure Performance → Compare → Analyse Deviations → Correct"
+         },
+         {
+          "f": "Standards: quantitative (sales target, cost budget) and qualitative (customer satisfaction)"
+         },
+         {
+          "section": "Techniques"
+         },
+         {
+          "f": "Budgetary Control | Break-even Analysis | PERT/CPM | Ratio Analysis | MBO"
+         },
+         {
+          "key": true,
+          "f": "MBO: joint goal-setting by manager and subordinate; two-way commitment"
+         }
+        ]
+       },
+       {
+        "num": 8,
+        "title": "Financial Management",
+        "sub": "Capital Structure · Leverage · Dividend",
+        "imp": [
+         "Financial Management: planning and controlling firm's financial resources",
+         "Capital Structure: mix of debt and equity; affects cost of capital and risk",
+         "Trading on Equity: using borrowed funds to earn more than interest cost",
+         "Dividend decision: retain profits (ploughing back) vs distribute as dividend"
+        ],
+        "kp": [
+         {
+          "section": "Capital Structure"
+         },
+         {
+          "key": true,
+          "f": "Trading on Equity: ROI > cost of debt → profitability from borrowed funds"
+         },
+         {
+          "f": "High debt → high financial risk but potentially higher EPS"
+         },
+         {
+          "section": "Working Capital"
+         },
+         {
+          "key": true,
+          "f": "Working Capital = Current Assets − Current Liabilities"
+         },
+         {
+          "f": "Adequate WC: smooth operations | Excess WC: idle resources | Deficit WC: liquidity crisis"
+         },
+         {
+          "section": "Leverage"
+         },
+         {
+          "f": "Financial Leverage = EBIT / EBT | High leverage = high risk + reward"
+         }
+        ]
+       },
+       {
+        "num": 9,
+        "title": "Financial Market",
+        "sub": "Money Market · Capital Market · SEBI",
+        "imp": [
+         "Money Market: short-term funds (< 1 year) — T-Bills, Call Money, CP, CDs",
+         "Capital Market: long-term funds — primary (new issues) and secondary (stock exchange)",
+         "SEBI: Securities and Exchange Board of India; protects investors + regulates market",
+         "BSE (Bombay Stock Exchange) and NSE (National Stock Exchange)"
+        ],
+        "kp": [
+         {
+          "section": "Money Market Instruments"
+         },
+         {
+          "key": true,
+          "f": "Treasury Bills (T-Bills): Govt short-term | Call Money: overnight bank lending"
+         },
+         {
+          "f": "Commercial Paper (CP): companies | Certificate of Deposit (CD): banks"
+         },
+         {
+          "section": "Capital Market"
+         },
+         {
+          "key": true,
+          "f": "Primary Market: new securities issued (IPO, FPO) | Secondary Market: trading of existing"
+         },
+         {
+          "section": "SEBI Functions"
+         },
+         {
+          "key": true,
+          "f": "SEBI: regulate stock exchanges, protect investors, prevent insider trading, promote development"
+         }
+        ]
+       },
+       {
+        "num": 10,
+        "title": "Marketing Management",
+        "sub": "4 Ps · Branding · Pricing · Distribution",
+        "imp": [
+         "Marketing Mix (4Ps): Product, Price, Place (Distribution), Promotion",
+         "Penetration pricing: low price to capture market quickly",
+         "Skimming: high price initially for premium segment",
+         "Channels: Zero level (direct), One level (retailer), Two level (wholesaler+retailer)"
+        ],
+        "kp": [
+         {
+          "key": true,
+          "f": "4 Ps: Product | Price | Place | Promotion — Marketing Mix"
+         },
+         {
+          "section": "Pricing Strategies"
+         },
+         {
+          "key": true,
+          "f": "Penetration: low price → gain market share | Skimming: high price → skim premium"
+         },
+         {
+          "section": "Distribution Channels"
+         },
+         {
+          "f": "Zero Level: Producer → Consumer | One Level: + Retailer | Two Level: + Wholesaler"
+         },
+         {
+          "section": "Promotion Mix"
+         },
+         {
+          "f": "Advertising | Personal Selling | Sales Promotion | Public Relations"
+         },
+         {
+          "key": true,
+          "f": "Sales Promotion: short-term tools — discounts, coupons, free samples, contests"
+         }
+        ]
+       },
+       {
+        "num": 11,
+        "title": "Consumer Protection",
+        "sub": "Rights · COPRA 2019 · Forums · Redressal",
+        "imp": [
+         "6 Consumer Rights: Safety, Information, Choice, Heard/Representation, Redressal, Consumer Education",
+         "3-tier Redressal: District Forum (≤₹1Cr), State Commission (₹1–10Cr), National Commission (>₹10Cr)",
+         "Complaint must be filed within 2 years of cause of action",
+         "COPRA 2019: renamed to Consumer Protection Act; added online complaints, product liability"
+        ],
+        "kp": [
+         {
+          "section": "6 Consumer Rights"
+         },
+         {
+          "key": true,
+          "f": "Safety · Information · Choice · Heard · Redressal · Consumer Education"
+         },
+         {
+          "section": "Redressal Forums"
+         },
+         {
+          "key": true,
+          "f": "District: up to ₹1 Crore | State: ₹1–10 Crore | National: above ₹10 Crore"
+         },
+         {
+          "f": "Appeals: District → State → National → Supreme Court (if needed)"
+         },
+         {
+          "key": true,
+          "f": "Time limit: 2 years from date of cause of action"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "NOTES_DATA": {
+  "ac": {
+   "c12": [
+    {
+     "heading": "Partnership Accounts",
+     "subtags": "Admission · Retirement · Goodwill · Revaluation",
+     "importantTopics": [
+      "Goodwill valuation: Avg Profit, Super Profit & Capitalisation methods",
+      "Sacrificing ratio = Old ratio − New ratio (Admission)",
+      "Gaining ratio = New ratio − Old ratio (Retirement/Death)",
+      "Revaluation A/c: Dr assets that fall, Cr assets that rise",
+      "Joint Life Policy proceeds split in OLD ratio on partner's death",
+      "Executor's A/c: settlement of deceased partner's dues",
+      "Dissolution: Realisation A/c records all asset sales and liability payments"
+     ],
+     "keyPoints": [
+      {
+       "section": "Goodwill Formulas"
+      },
+      {
+       "key": true,
+       "f": "Avg Profit Goodwill = Average Profit × Years of Purchase"
+      },
+      {
+       "key": true,
+       "f": "Super Profit = Average Profit − Normal Profit"
+      },
+      {
+       "f": "Capitalisation Goodwill = Super Profit ÷ Normal Rate × 100"
+      },
+      {
+       "section": "Admission Journal Entries"
+      },
+      {
+       "f": "New Partner Capital: Bank A/c Dr | Capital A/c Cr"
+      },
+      {
+       "key": true,
+       "f": "Premium for Goodwill → Cr Sacrificing Partners (in Sacrificing Ratio)"
+      },
+      {
+       "f": "Revaluation gain/loss → Old Partners in old ratio"
+      },
+      {
+       "section": "Retirement / Death"
+      },
+      {
+       "f": "Deceased partner's share → Executor's A/c"
+      },
+      {
+       "f": "Profit to date of death = (Annual Profit / 12) × months"
+      },
+      {
+       "section": "Dissolution"
+      },
+      {
+       "key": true,
+       "f": "Realisation A/c: Dr assets (BV), Cr liabilities; realisation profit/loss → Partners' Capital A/c"
+      },
+      {
+       "f": "Garner v Murray: insolvent partner's deficiency borne by solvent partners in CAPITAL RATIO"
+      }
+     ]
+    },
+    {
+     "heading": "Company Accounts — Shares",
+     "subtags": "Issue · Forfeiture · Rights · Bonus",
+     "importantTopics": [
+      "Securities Premium uses: Bonus shares, Preliminary expenses, Discount on debentures",
+      "Forfeiture: Share Capital Dr | Calls-in-Arrears Cr | Forfeited Shares A/c Cr",
+      "Reissue discount ≤ amount forfeited per share (excess → Capital Reserve)",
+      "Rights Issue: existing shareholders get offer at discount",
+      "Bonus: free shares issued from reserves — no cash inflow",
+      "Minimum subscription: 90% of issue must be subscribed (SEBI rule)",
+      "Pro-rata allotment when oversubscribed"
+     ],
+     "keyPoints": [
+      {
+       "section": "Issue Entries"
+      },
+      {
+       "key": true,
+       "f": "Application → Bank Dr | Share Application Cr"
+      },
+      {
+       "key": true,
+       "f": "Allotment → Share Application Dr | Share Capital Cr | Securities Premium Cr"
+      },
+      {
+       "section": "Forfeiture & Reissue"
+      },
+      {
+       "key": true,
+       "f": "Forfeiture: Share Capital Dr | Calls-in-Arrears Cr | Forfeited Shares Cr"
+      },
+      {
+       "f": "Reissue: Bank Dr | Forfeited Shares Dr | Share Capital Cr"
+      },
+      {
+       "f": "Surplus in Forfeited Shares A/c → Capital Reserve"
+      },
+      {
+       "section": "Securities Premium Utilisation"
+      },
+      {
+       "f": "Can be used for: issuing bonus shares, writing off preliminary expenses"
+      },
+      {
+       "f": "Writing off discount on issue of shares/debentures, writing off premium on redemption"
+      },
+      {
+       "f": "CANNOT be distributed as dividend"
+      }
+     ]
+    },
+    {
+     "heading": "Debentures",
+     "subtags": "Issue · Interest · Redemption · DRR",
+     "importantTopics": [
+      "Debenture = loan instrument; holder = creditor, not owner",
+      "Fixed interest — deducted as expense before tax (charge on profits)",
+      "Discount on issue is a loss → written off over debenture life",
+      "DRR (Debenture Redemption Reserve) needed before redemption",
+      "Redemption methods: Lump sum, Instalments, Conversion, Open Market",
+      "DRAI: Debenture Redemption Account Investment (15% of debenture value in liquid assets)"
+     ],
+     "keyPoints": [
+      {
+       "key": true,
+       "f": "Issue at Discount: Bank Dr + Discount on Issue Dr | Debentures Cr"
+      },
+      {
+       "f": "Issue at Premium: Bank Dr | Debentures Cr + Securities Premium Cr"
+      },
+      {
+       "key": true,
+       "f": "Interest due: Debenture Interest Dr | Debentureholders A/c Cr"
+      },
+      {
+       "f": "TDS on interest: Debentureholders Dr | TDS Payable Cr | Bank Cr"
+      },
+      {
+       "f": "Redemption at Premium: Debentures Dr + Premium on Redemption Dr | Debentureholders Cr"
+      },
+      {
+       "section": "DRR Requirements"
+      },
+      {
+       "key": true,
+       "f": "DRR = minimum 25% of debenture value must be created before redemption"
+      },
+      {
+       "f": "DRAI = 15% of debentures to be redeemed must be invested in liquid assets"
+      }
+     ]
+    },
+    {
+     "heading": "Final Accounts & Ratio Analysis",
+     "subtags": "P&L · Balance Sheet · Liquidity · Profitability · Cash Flow",
+     "importantTopics": [
+      "Revenue Reserve: General Reserve, Retained Earnings (distributable)",
+      "Capital Reserve: Profit on reissue, Capital Redemption Reserve (non-distributable)",
+      "Proposed Dividend → Current Liability; Interim Dividend → Debit P&L",
+      "Current Ratio ideal = 2:1; Liquid Ratio ideal = 1:1",
+      "Debt-Equity Ratio > 1 means company is more debt-financed (higher risk)",
+      "Cash Flow Statement (AS-3): Operating, Investing, Financing activities",
+      "Indirect Method: starts from Net Profit, adjusts for non-cash items"
+     ],
+     "keyPoints": [
+      {
+       "section": "Key Ratios"
+      },
+      {
+       "key": true,
+       "f": "Current Ratio = Current Assets ÷ Current Liabilities (ideal 2:1)"
+      },
+      {
+       "key": true,
+       "f": "Quick Ratio = (CA − Stock − Prepaid) ÷ CL (ideal 1:1)"
+      },
+      {
+       "f": "Gross Profit Ratio = (Gross Profit ÷ Net Sales) × 100"
+      },
+      {
+       "f": "Net Profit Ratio = (Net Profit ÷ Net Sales) × 100"
+      },
+      {
+       "f": "Return on Investment = (Net Profit after Tax ÷ Capital Employed) × 100"
+      },
+      {
+       "key": true,
+       "f": "Debt-Equity = Long-term Debt ÷ Shareholders Funds"
+      },
+      {
+       "f": "Stock Turnover = COGS ÷ Average Stock (higher = better inventory management)"
+      },
+      {
+       "f": "Debtors Turnover = Net Credit Sales ÷ Average Debtors"
+      },
+      {
+       "section": "Cash Flow Statement"
+      },
+      {
+       "key": true,
+       "f": "Indirect Method: Net Profit → Add back non-cash (depreciation) → Adjust working capital changes"
+      },
+      {
+       "f": "Purchase of fixed assets = INVESTING outflow | Issue of shares = FINANCING inflow"
+      },
+      {
+       "f": "Dividend paid = FINANCING outflow | Interest paid = OPERATING (AS-3)"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.4 · Final Accounts of Companies (incl. NPO)",
+     "subtags": "R&P · I&E · Subscription · Legacies · Capital Fund",
+     "importantTopics": [
+      "NPO: not formed for profit; service objective (clubs, schools, hospitals)",
+      "Receipts & Payments A/c = cash account (all cash receipts and payments)",
+      "Income & Expenditure A/c = P&L equivalent (revenue items only)",
+      "Capital Fund / General Fund = NPO equivalent of Capital",
+      "Subscription received: outstanding and advance adjustments needed",
+      "Life Membership Fee and Legacies → Capital Fund (capital receipt)",
+      "Entrance Fee: may be treated as revenue or capital (depends on policy)"
+     ],
+     "keyPoints": [
+      {
+       "section": "R&P vs I&E"
+      },
+      {
+       "key": true,
+       "f": "R&P: cash book summary | I&E: accrual-based revenue statement"
+      },
+      {
+       "f": "R&P starts with opening cash balance | I&E starts with gross income"
+      },
+      {
+       "section": "Subscription Treatment"
+      },
+      {
+       "key": true,
+       "f": "I&E Subscription = Cash received + Outstanding Current + Advance of prev. year − Advance Current − Outstanding prev. year"
+      },
+      {
+       "section": "Special Items"
+      },
+      {
+       "f": "Legacies: generally → Capital Fund (sometimes I&E if small and regular)"
+      },
+      {
+       "f": "Life Membership Fee → Capital Fund always"
+      },
+      {
+       "key": true,
+       "f": "Capital Fund = Total Assets − Total Liabilities of NPO"
+      },
+      {
+       "f": "Surplus (I&E) or Deficit added to/deducted from Capital Fund in Balance Sheet"
+      }
+     ]
+    }
+   ],
+   "c11": [
+    {
+     "heading": "Accounting Concepts & Golden Rules",
+     "subtags": "Concepts · Equation · Debit/Credit Rules",
+     "importantTopics": [
+      "Business Entity: owner's transactions NOT in business books",
+      "Going Concern: assets valued at cost, not liquidation value",
+      "Matching: match expenses with revenue of same period",
+      "Realisation: recognise revenue when EARNED, not when cash received",
+      "Conservatism: anticipate losses — don't anticipate gains",
+      "Consistency: same methods period after period",
+      "Materiality: disclose all significant information"
+     ],
+     "keyPoints": [
+      {
+       "section": "Golden Rules"
+      },
+      {
+       "key": true,
+       "f": "Personal A/c:  Debit the RECEIVER | Credit the GIVER"
+      },
+      {
+       "key": true,
+       "f": "Real A/c:      Debit what COMES IN | Credit what GOES OUT"
+      },
+      {
+       "key": true,
+       "f": "Nominal A/c:   Debit EXPENSES/LOSSES | Credit INCOMES/GAINS"
+      },
+      {
+       "section": "Accounting Equation"
+      },
+      {
+       "key": true,
+       "f": "Assets = Capital + Liabilities  (always balanced)"
+      },
+      {
+       "f": "Capital = Assets − Liabilities"
+      },
+      {
+       "section": "GAAP Concepts Quick List"
+      },
+      {
+       "f": "Business Entity | Going Concern | Monetary | Cost | Realisation"
+      },
+      {
+       "f": "Matching | Accrual | Consistency | Conservatism | Materiality | Objectivity"
+      }
+     ]
+    },
+    {
+     "heading": "Journal, Ledger & Trial Balance",
+     "subtags": "Recording · Posting · Balancing",
+     "importantTopics": [
+      "Journal: book of original entry; records in chronological order",
+      "Narration: brief explanation below each journal entry",
+      "Ledger: principal book of accounts; classified record",
+      "Posting: transferring journal entries to respective ledger accounts",
+      "Trial Balance: list of all ledger balances; proves arithmetic accuracy",
+      "TB does NOT detect errors of omission, commission, principle, compensating"
+     ],
+     "keyPoints": [
+      {
+       "section": "Journal Format"
+      },
+      {
+       "f": "Date | Particulars | L.F. | Debit (₹) | Credit (₹)"
+      },
+      {
+       "key": true,
+       "f": "Compound Entry: multiple debits or credits in single entry"
+      },
+      {
+       "section": "Ledger Balancing"
+      },
+      {
+       "f": "If Dr side > Cr side → Debit Balance (Asset/Expense account)"
+      },
+      {
+       "f": "If Cr side > Dr side → Credit Balance (Liability/Income/Capital)"
+      },
+      {
+       "section": "Trial Balance"
+      },
+      {
+       "key": true,
+       "f": "TB balances (Dr total = Cr total) proves only ARITHMETIC accuracy"
+      },
+      {
+       "f": "Errors not detected: Omission, Commission, Principle, Compensating errors"
+      },
+      {
+       "f": "Errors detected: Wrong amount, Single-sided entry, Wrong side posting"
+      }
+     ]
+    },
+    {
+     "heading": "Cash Book & BRS",
+     "subtags": "Single · Double · Triple Column · Bank Reconciliation",
+     "importantTopics": [
+      "Cash Book is both book of original entry AND a ledger account",
+      "Contra Entry: Cash deposited in bank (C in both Cash and Bank columns)",
+      "BRS reconciles Cash Book balance with Bank Statement (Pass Book)",
+      "Unpresented cheques: issued but not yet cleared by bank",
+      "Uncredited cheques: deposited but not yet shown in bank statement",
+      "Bank Overdraft: debit balance in Pass Book = credit balance in Cash Book",
+      "Cash Book petty: small routine expenses recorded"
+     ],
+     "keyPoints": [
+      {
+       "section": "BRS Formula"
+      },
+      {
+       "key": true,
+       "f": "Balance as per Cash Book ± Adjustments = Balance as per Pass Book"
+      },
+      {
+       "f": "Unpresented cheques (issued, not cleared): ADD to Cash Book balance"
+      },
+      {
+       "f": "Uncredited cheques (deposited, not credited): DEDUCT from Cash Book balance"
+      },
+      {
+       "f": "Bank charges not in Cash Book: DEDUCT from Cash Book balance"
+      },
+      {
+       "key": true,
+       "f": "Overdraft: CB = Cr balance in Cash Book / Dr balance in Pass Book"
+      },
+      {
+       "section": "Types of Cash Book"
+      },
+      {
+       "f": "Single Column: only cash; Double Column: cash + bank; Triple: cash + bank + discount"
+      }
+     ]
+    },
+    {
+     "heading": "Trial Balance & Depreciation",
+     "subtags": "Errors · Suspense · SLM · WDV",
+     "importantTopics": [
+      "TB proves only ARITHMETICAL accuracy — not complete accuracy",
+      "Errors NOT detected by TB: Omission, Principle, Commission, Compensating",
+      "Suspense A/c: temporary account to balance TB difference",
+      "SLM (Fixed Instalment): constant amount every year on original cost",
+      "WDV (Reducing Balance): fixed % on book value — never reaches zero",
+      "Asset disposal: Provision for Depreciation A/c maintains original cost in Asset A/c"
+     ],
+     "keyPoints": [
+      {
+       "section": "Depreciation Formulas"
+      },
+      {
+       "key": true,
+       "f": "SLM = (Original Cost − Scrap Value) ÷ Useful Life  (per year, constant)"
+      },
+      {
+       "key": true,
+       "f": "WDV: Dep = Book Value × Rate% each year (diminishing)"
+      },
+      {
+       "f": "Accumulated Depreciation = Dep × Number of years (SLM)"
+      },
+      {
+       "section": "Error Rectification"
+      },
+      {
+       "f": "One-sided error → pass entry through Suspense A/c"
+      },
+      {
+       "f": "Two-sided error → direct rectification entry (no Suspense needed)"
+      },
+      {
+       "section": "Depreciation Methods Comparison"
+      },
+      {
+       "f": "SLM: equal annual charge; simple; best for assets used equally each year"
+      },
+      {
+       "f": "WDV: higher charge early years; matches revenue pattern; never zero"
+      }
+     ]
+    }
+   ]
+  },
+  "st": {
+   "c12": [
+    {
+     "heading": "Ch.1 & 4 · Index Numbers & Time Series — Extended",
+     "subtags": "Moving Averages · Least Squares · Laspeyre · Paasche · Fisher",
+     "importantTopics": [
+      "4 components: Trend (T), Seasonal (S), Cyclical (C), Irregular (I)",
+      "3-term MA: centred directly at middle term",
+      "4-term MA: requires centring step (2-year total ÷ 8)",
+      "Least Squares: ∑t = 0 when mid-year is origin → simplifies equations",
+      "Laspeyre: base year weights; Paasche: current year weights; Fisher: GM of both",
+      "TRT: P₀₁ × P₁₀ = 1; FRT: Price Index × Quantity Index = Value Index",
+      "Fisher satisfies both TRT and FRT — called Ideal Index"
+     ],
+     "keyPoints": [
+      {
+       "section": "Trend Methods"
+      },
+      {
+       "key": true,
+       "f": "Least Squares: Y = a + bt where a = ΣY/n and b = ΣtY/Σt² (when Σt=0)"
+      },
+      {
+       "f": "3-term MA: each MA centred at middle term of group"
+      },
+      {
+       "f": "4-term MA: centred MA = (MA₁ + MA₂)/2"
+      },
+      {
+       "section": "Index Numbers"
+      },
+      {
+       "key": true,
+       "f": "Laspeyre's = Σ(P₁Q₀) / Σ(P₀Q₀) × 100"
+      },
+      {
+       "key": true,
+       "f": "Paasche's  = Σ(P₁Q₁) / Σ(P₀Q₁) × 100"
+      },
+      {
+       "key": true,
+       "f": "Fisher's   = √(Laspeyre × Paasche) — Ideal Index"
+      },
+      {
+       "f": "Laspeyre overestimates; Paasche underestimates; Fisher = ideal compromise"
+      },
+      {
+       "section": "Tests for Index Numbers"
+      },
+      {
+       "f": "Time Reversal Test (TRT): P₀₁ × P₁₀ = 1"
+      },
+      {
+       "f": "Factor Reversal Test (FRT): Pₓ × Qₓ = Value Index"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.2–3 · Correlation & Regression — Extended",
+     "subtags": "Karl Pearson · Spearman · byx · bxy · SE",
+     "importantTopics": [
+      "Correlation: measures strength and direction of linear relationship",
+      "r ranges: −1 to +1; |r| > 0.75 = high correlation",
+      "Karl Pearson's r: quantitative data; Spearman's ρ: ranked/ordinal data",
+      "Regression: predicts value of one variable from another",
+      "byx = r(σy/σx): regression coefficient of Y on X",
+      "Two regression lines intersect at (X̄, Ȳ)",
+      "r = √(byx × bxy): r is geometric mean of regression coefficients"
+     ],
+     "keyPoints": [
+      {
+       "section": "Correlation Formulas"
+      },
+      {
+       "key": true,
+       "f": "r = Σ(x−X̄)(y−Ȳ) / √[Σ(x−X̄)² × Σ(y−Ȳ)²]"
+      },
+      {
+       "f": "Spearman's ρ = 1 − (6ΣD²) / n(n²−1)"
+      },
+      {
+       "key": true,
+       "f": "r = 0: no linear correlation; r = ±1: perfect; 0.75–1: high"
+      },
+      {
+       "section": "Regression Formulas"
+      },
+      {
+       "key": true,
+       "f": "byx = r × (σy/σx)  [slope of Y on X line]"
+      },
+      {
+       "key": true,
+       "f": "bxy = r × (σx/σy)  [slope of X on Y line]"
+      },
+      {
+       "f": "Y on X line: (Y − Ȳ) = byx(X − X̄)"
+      },
+      {
+       "f": "X on Y line: (X − X̄) = bxy(Y − Ȳ)"
+      },
+      {
+       "key": true,
+       "f": "r = √(byx × bxy) | r² = byx × bxy | Both regression lines pass through (X̄,Ȳ)"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.1 · Probability & Sampling",
+     "subtags": "Basic Probability · Sampling Methods · Standard Error",
+     "importantTopics": [
+      "Classical Probability: P(A) = Favourable outcomes / Total outcomes",
+      "P(A or B) = P(A) + P(B) − P(A∩B) [Addition Rule]",
+      "P(A and B) = P(A) × P(B|A) [Multiplication Rule]",
+      "Independent events: P(A∩B) = P(A) × P(B)",
+      "SRS: every unit has equal chance; Stratified: divide into strata",
+      "Systematic: every kth item; Cluster: whole groups selected",
+      "Standard Error = σ/√n (decreases with larger sample)"
+     ],
+     "keyPoints": [
+      {
+       "section": "Probability Rules"
+      },
+      {
+       "key": true,
+       "f": "P(A) + P(A') = 1 [Complementary]"
+      },
+      {
+       "key": true,
+       "f": "P(A∪B) = P(A) + P(B) − P(A∩B) [Addition Rule]"
+      },
+      {
+       "f": "For mutually exclusive: P(A∪B) = P(A) + P(B)"
+      },
+      {
+       "f": "For independent: P(A∩B) = P(A) × P(B)"
+      },
+      {
+       "section": "Sampling Methods"
+      },
+      {
+       "f": "SRS (Simple Random): lottery/random number table; each unit equally likely"
+      },
+      {
+       "f": "Stratified: population divided into homogeneous strata; sample from each"
+      },
+      {
+       "key": true,
+       "f": "Systematic: every kth item (k = N/n); convenient for large populations"
+      },
+      {
+       "f": "Cluster: whole clusters selected randomly (natural groupings)"
+      },
+      {
+       "section": "Standard Error"
+      },
+      {
+       "key": true,
+       "f": "SE = σ/√n — as n↑, SE↓, estimates more precise"
+      }
+     ]
+    }
+   ],
+   "c11": [
+    {
+     "heading": "Measures of Central Tendency",
+     "subtags": "Mean · Median · Mode · AM · GM · HM",
+     "importantTopics": [
+      "Arithmetic Mean: sum of all values ÷ number of values",
+      "Weighted Mean: ΣwX / Σw — different weights for items",
+      "Median: middle value of ordered data; unaffected by extremes",
+      "Mode: most frequently occurring value",
+      "GM = (X₁ × X₂ × ... × Xₙ)^(1/n): used for ratios/growth rates",
+      "HM = n / Σ(1/X): used for rates (speed, price)",
+      "Combined Mean: Σ(nᵢX̄ᵢ) / Σnᵢ"
+     ],
+     "keyPoints": [
+      {
+       "section": "Arithmetic Mean"
+      },
+      {
+       "key": true,
+       "f": "Direct Method: X̄ = ΣX/n"
+      },
+      {
+       "key": true,
+       "f": "Step Deviation: X̄ = A + (Σfd'/Σf) × h   where d' = (X−A)/h"
+      },
+      {
+       "f": "Grouped data median class: L + [(N/2 − CF)/f] × h"
+      },
+      {
+       "section": "Median & Mode"
+      },
+      {
+       "key": true,
+       "f": "Median (odd n): (n+1)/2 th item | Even n: avg of n/2 and (n/2+1) th"
+      },
+      {
+       "f": "Mode: L + [f₁−f₀ / 2f₁−f₀−f₂] × h for grouped data"
+      },
+      {
+       "section": "Relationship"
+      },
+      {
+       "key": true,
+       "f": "Empirical: Mode = 3 Median − 2 Mean (for moderately skewed data)"
+      },
+      {
+       "f": "AM ≥ GM ≥ HM (always, for positive values)"
+      }
+     ]
+    },
+    {
+     "heading": "Measures of Dispersion",
+     "subtags": "Range · QD · MD · SD · CV",
+     "importantTopics": [
+      "Range = Max − Min; quick but ignores all middle values",
+      "Quartile Deviation (QD) = (Q3 − Q1)/2",
+      "Mean Deviation: average of |deviations| from mean or median",
+      "Standard Deviation (SD) = √[Σ(X − X̄)² / n]: best measure",
+      "Variance = SD²",
+      "Coefficient of Variation (CV) = (SD/X̄) × 100: relative dispersion",
+      "CV used to compare dispersion of two series with different units/means"
+     ],
+     "keyPoints": [
+      {
+       "section": "Dispersion Formulas"
+      },
+      {
+       "key": true,
+       "f": "SD = √[Σ(X−X̄)²/n] | Variance = SD²"
+      },
+      {
+       "f": "SD (step deviation): √[Σfd'²/Σf − (Σfd'/Σf)²] × h"
+      },
+      {
+       "key": true,
+       "f": "CV = (SD/X̄) × 100 — compare variability of different datasets"
+      },
+      {
+       "section": "Quartiles"
+      },
+      {
+       "f": "Q1 = (N+1)/4 th item | Q3 = 3(N+1)/4 th item"
+      },
+      {
+       "f": "QD = (Q3−Q1)/2 = Semi-interquartile range"
+      },
+      {
+       "section": "Which Measure to Use?"
+      },
+      {
+       "f": "Range: quick, preliminary; sensitive to extremes"
+      },
+      {
+       "f": "QD: for skewed distributions; not affected by extremes"
+      },
+      {
+       "key": true,
+       "f": "SD: best for normal distributions; used in further statistical work"
+      },
+      {
+       "f": "CV: comparing series with different means or units"
+      }
+     ]
+    }
+   ]
+  },
+  "ec": {
+   "c12": [
+    {
+     "heading": "Ch.3 · Money and Banking — Extended",
+     "subtags": "Functions · CRR · SLR · Repo Rate · Open Market",
+     "importantTopics": [
+      "Money: medium of exchange, unit of account, store of value, standard of deferred payment",
+      "M1 = Currency in circulation + Demand deposits",
+      "M3 (Broad Money) = M1 + Time deposits",
+      "RBI = Central Bank of India since 1935; Banker's Bank",
+      "CRR: % of deposits banks must keep with RBI (no interest)",
+      "SLR: % of deposits in liquid assets (cash, gold, govt securities)",
+      "Repo Rate: RBI lends to banks; Reverse Repo: banks park money with RBI",
+      "Open Market Operations (OMO): RBI buys/sells govt securities to control money supply"
+     ],
+     "keyPoints": [
+      {
+       "section": "Money Supply Measures"
+      },
+      {
+       "key": true,
+       "f": "M1 = Currency with public + Demand deposits"
+      },
+      {
+       "key": true,
+       "f": "M3 = M1 + Time/Fixed deposits (most commonly used broad money measure)"
+      },
+      {
+       "section": "RBI Credit Control Tools"
+      },
+      {
+       "key": true,
+       "f": "CRR ↑ → Banks have less loanable funds → Credit contracts → Inflation controlled"
+      },
+      {
+       "key": true,
+       "f": "Repo Rate ↑ → Borrowing from RBI costlier → Banks raise lending rates → Less credit"
+      },
+      {
+       "f": "Reverse Repo Rate: rate at which banks deposit surplus with RBI"
+      },
+      {
+       "f": "SLR ↑ → Banks must hold more liquid assets → Less for lending"
+      },
+      {
+       "f": "OMO: RBI sells securities → Money absorbed from market → Inflation controlled"
+      },
+      {
+       "section": "Quantitative vs Qualitative Tools"
+      },
+      {
+       "f": "Quantitative: CRR, SLR, Repo, OMO, Bank Rate (affect overall credit)"
+      },
+      {
+       "f": "Qualitative: Margin requirements, Moral suasion, Selective credit control (specific sectors)"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.2 · National Income & GDP",
+     "subtags": "GDP · GNP · NNP · NI · Methods",
+     "importantTopics": [
+      "GDP = Gross Domestic Product (within country's borders)",
+      "GNP = GDP + Net Factor Income from Abroad (NFIA)",
+      "NNP = GNP - Depreciation (Consumption of Fixed Capital)",
+      "NI at factor cost = NNP at MP - Net Indirect Taxes",
+      "Three methods: Output/Product, Income, Expenditure",
+      "Double Counting problem: use Value Added Method",
+      "Transfer Payments (pension, welfare) NOT included in national income"
+     ],
+     "keyPoints": [
+      {
+       "section": "Key Aggregates"
+      },
+      {
+       "key": true,
+       "f": "GDP at MP = Private Consumption + Investment + Government + Net Exports"
+      },
+      {
+       "key": true,
+       "f": "GNP = GDP + NFIA (Net Factor Income from Abroad)"
+      },
+      {
+       "key": true,
+       "f": "NNP at FC = GNP at MP − Depreciation − Net Indirect Taxes = National Income"
+      },
+      {
+       "section": "Methods of Calculation"
+      },
+      {
+       "f": "Output Method: sum of value added at each stage of production"
+      },
+      {
+       "f": "Income Method: wages + rent + interest + profit + mixed income"
+      },
+      {
+       "f": "Expenditure Method: C + I + G + (X−M)"
+      },
+      {
+       "section": "Important Distinctions"
+      },
+      {
+       "f": "GDP vs GNP: GDP = within borders; GNP = by nationals"
+      },
+      {
+       "f": "Real GDP: adjusted for inflation (constant prices)"
+      },
+      {
+       "f": "Nominal GDP: at current market prices (includes inflation effect)"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.4 · Government Budget & Fiscal Policy",
+     "subtags": "Types · Causes · Effects · Budget · Deficit",
+     "importantTopics": [
+      "Demand-pull inflation: too much money chasing too few goods",
+      "Cost-push inflation: rise in production costs pushes prices up",
+      "Stagflation: inflation + recession simultaneously",
+      "Fiscal Policy: government's tax and expenditure decisions",
+      "Revenue Deficit = Revenue Expenditure − Revenue Receipts",
+      "Fiscal Deficit = Total Expenditure − Revenue + Capital Receipts (excl. borrowing)",
+      "Primary Deficit = Fiscal Deficit − Interest Payments",
+      "Budget: annual financial statement (Article 112)"
+     ],
+     "keyPoints": [
+      {
+       "section": "Types of Inflation"
+      },
+      {
+       "f": "Demand-pull: excess demand > supply → prices rise"
+      },
+      {
+       "f": "Cost-push: wage/input cost rise → producers raise prices"
+      },
+      {
+       "key": true,
+       "f": "Stagflation: simultaneous high inflation + unemployment (no standard solution)"
+      },
+      {
+       "section": "Budget Deficits"
+      },
+      {
+       "key": true,
+       "f": "Revenue Deficit = Revenue Expenditure − Revenue Receipts"
+      },
+      {
+       "key": true,
+       "f": "Fiscal Deficit = Total Expenditure − (Revenue + Non-debt Capital Receipts)"
+      },
+      {
+       "key": true,
+       "f": "Primary Deficit = Fiscal Deficit − Interest Payments (pure deficit excl. debt cost)"
+      },
+      {
+       "section": "Fiscal Policy Tools"
+      },
+      {
+       "f": "Expansionary: increase G, cut taxes → stimulates demand (recession)"
+      },
+      {
+       "f": "Contractionary: cut G, raise taxes → reduces demand (inflation)"
+      },
+      {
+       "f": "Automatic Stabilisers: progressive tax, unemployment benefits act without legislation"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.5 · Balance of Payments & Foreign Trade",
+     "subtags": "BOP · Current Account · Capital Account · Exchange Rate",
+     "importantTopics": [
+      "BOP: systematic record of all economic transactions with rest of world",
+      "Current Account: trade in goods, services, transfers",
+      "Capital Account: FDI, FPI, ECB, reserves",
+      "Current Account Deficit: imports of goods/services exceed exports",
+      "CAD financed by Capital Account surplus",
+      "Fixed exchange rate: govt maintains value; Floating: market determines",
+      "Appreciation: domestic currency gains value; Depreciation: loses value"
+     ],
+     "keyPoints": [
+      {
+       "section": "BOP Structure"
+      },
+      {
+       "key": true,
+       "f": "Current Account = Trade Balance (G) + Services + Transfers + Factor Income"
+      },
+      {
+       "key": true,
+       "f": "Capital Account = FDI + FPI + External Borrowings + Reserve Changes"
+      },
+      {
+       "f": "BOP always balances accounting-wise (CA deficit = CA surplus)"
+      },
+      {
+       "section": "Exchange Rate"
+      },
+      {
+       "f": "Fixed Rate: central bank intervenes to maintain pegged rate"
+      },
+      {
+       "f": "Flexible Rate: demand and supply of currencies determine rate"
+      },
+      {
+       "key": true,
+       "f": "Depreciation → exports cheaper → imports costlier → CAD may improve"
+      },
+      {
+       "f": "Hot Money: short-term speculative capital flows; destabilises exchange rate"
+      },
+      {
+       "section": "Trade Policy"
+      },
+      {
+       "f": "Tariff: tax on imports — protects domestic industry, raises revenue"
+      },
+      {
+       "f": "Quota: quantitative limit on imports"
+      },
+      {
+       "f": "Subsidy: payment to domestic producers to make them competitive"
+      }
+     ]
+    }
+   ],
+   "c11": [
+    {
+     "heading": "Demand & Supply Theory",
+     "subtags": "Law of Demand · Elasticity · Supply · Equilibrium",
+     "importantTopics": [
+      "Law of Demand: inverse price-quantity relationship (normal goods)",
+      "Giffen goods: exception — demand rises when price rises",
+      "Ed > 1: Elastic; Ed < 1: Inelastic; Ed = 1: Unitary elastic",
+      "Perfectly elastic: horizontal demand curve; Perfectly inelastic: vertical",
+      "Equilibrium: Qd = Qs → Price ceiling below equilibrium causes shortage",
+      "Factors shifting demand curve: income, tastes, prices of related goods",
+      "Supply Law: positive price-quantity relationship",
+      "Producer Surplus: price received minus minimum price seller willing to accept"
+     ],
+     "keyPoints": [
+      {
+       "key": true,
+       "f": "Ed = (% change in Qd) ÷ (% change in Price)"
+      },
+      {
+       "f": "Point Elasticity: Ed = (dQ/dP) × (P/Q)"
+      },
+      {
+       "f": "TR test: Ed > 1 → Price falls → TR rises (elastic)"
+      },
+      {
+       "section": "Demand Shifters (TRIBES)"
+      },
+      {
+       "key": true,
+       "f": "T=Tastes, R=Related goods prices, I=Income, B=Buyers(no.), E=Expectations, S=Subsidies/Taxes"
+      },
+      {
+       "section": "Supply Shifters"
+      },
+      {
+       "f": "Technology, Input prices, Government policy, No. of sellers, Expectations"
+      },
+      {
+       "section": "Equilibrium"
+      },
+      {
+       "f": "Price Ceiling (below equilibrium) → Shortage (excess demand)"
+      },
+      {
+       "f": "Price Floor (above equilibrium) → Surplus (excess supply)"
+      },
+      {
+       "key": true,
+       "f": "Consumer Surplus = Willingness to Pay − Actual Price paid"
+      }
+     ]
+    },
+    {
+     "heading": "Production & Cost Theory",
+     "subtags": "Law of Variable Proportions · Costs · Revenue",
+     "importantTopics": [
+      "Total Product, Average Product, Marginal Product — stages of production",
+      "Law of Variable Proportions: MP first rises, then falls, then becomes negative",
+      "Fixed Costs: don't change with output in short run",
+      "Variable Costs: change with output",
+      "TFC, TVC, TC, AFC, AVC, AC, MC — key cost concepts",
+      "Economies of Scale: AC falls as output rises",
+      "Diseconomies: AC rises beyond optimal scale",
+      "MC curve cuts AVC and AC at their minimum points"
+     ],
+     "keyPoints": [
+      {
+       "section": "Cost Formulas"
+      },
+      {
+       "key": true,
+       "f": "TC = TFC + TVC | AC = TC/Q | MC = ΔTC/ΔQ"
+      },
+      {
+       "f": "AFC = TFC/Q (falls continuously as Q rises)"
+      },
+      {
+       "f": "AVC = TVC/Q (U-shaped)"
+      },
+      {
+       "key": true,
+       "f": "MC cuts AVC and AC at their MINIMUM points — important property"
+      },
+      {
+       "section": "Revenue"
+      },
+      {
+       "f": "TR = P × Q | AR = TR/Q = Price | MR = ΔTR/ΔQ"
+      },
+      {
+       "f": "Perfect Competition: AR = MR = Price (horizontal demand curve)"
+      },
+      {
+       "f": "Monopoly: MR < AR < Price (downward sloping demand)"
+      },
+      {
+       "section": "Producer Equilibrium"
+      },
+      {
+       "key": true,
+       "f": "Profit Max: MC = MR, and MC cuts MR from BELOW"
+      }
+     ]
+    },
+    {
+     "heading": "Market Structures",
+     "subtags": "Perfect Competition · Monopoly · Oligopoly",
+     "importantTopics": [
+      "Perfect Competition: many buyers/sellers, homogeneous goods, price taker",
+      "Monopoly: single seller, unique product, price maker, high barriers",
+      "Monopolistic Competition: many sellers, differentiated products, free entry",
+      "Oligopoly: few large sellers, interdependence, price rigidity",
+      "Price discrimination: charging different prices to different buyers",
+      "Kinked demand curve in oligopoly explains price rigidity"
+     ],
+     "keyPoints": [
+      {
+       "section": "Market Structure Comparison"
+      },
+      {
+       "key": true,
+       "f": "Perfect Comp: many sellers | identical product | price taker | no barriers"
+      },
+      {
+       "key": true,
+       "f": "Monopoly: single seller | unique product | price maker | high barriers"
+      },
+      {
+       "f": "Monopolistic Comp: many sellers | differentiated product | some control over price"
+      },
+      {
+       "f": "Oligopoly: few sellers | interdependent | kinked demand | price rigidity"
+      },
+      {
+       "section": "Equilibrium Conditions"
+      },
+      {
+       "f": "Short Run PC: P ≥ AVC (firm continues; loss bearable if FC covered)"
+      },
+      {
+       "f": "Long Run PC: P = AC = MC (zero economic profit; normal profit only)"
+      },
+      {
+       "key": true,
+       "f": "Monopoly: P > MC always (price above marginal cost = inefficiency)"
+      },
+      {
+       "f": "Price Discrimination: requires separated markets with different elasticities"
+      }
+     ]
+    }
+   ]
+  },
+  "bs": {
+   "c12": [
+    {
+     "heading": "📚 OCM — Textbook Index (Std 12)",
+     "subtags": "Single Textbook · 11 Chapters · GSEB",
+     "importantTopics": [
+      "📘 OCM is a SINGLE textbook — 11 chapters",
+      "✅ No Part 1 / Part 2 division in OCM",
+      "Highest-weightage: Management Functions + Financial Market",
+      "Tip: Remember POSDC for management functions"
+     ],
+     "keyPoints": [
+      {
+       "section": "📘 Chapters — OCM"
+      },
+      {
+       "key": true,
+       "f": "Ch.1 — Nature and Importance of Management"
+      },
+      {
+       "f": "Ch.2 — Principles of Management"
+      },
+      {
+       "f": "Ch.3 — Planning"
+      },
+      {
+       "f": "Ch.4 — Organising"
+      },
+      {
+       "f": "Ch.5 — Staffing"
+      },
+      {
+       "key": true,
+       "f": "Ch.6 — Directing"
+      },
+      {
+       "f": "Ch.7 — Controlling"
+      },
+      {
+       "f": "Ch.8 — Financial Management"
+      },
+      {
+       "key": true,
+       "f": "Ch.9 — Financial Market"
+      },
+      {
+       "f": "Ch.10 — Marketing Management"
+      },
+      {
+       "f": "Ch.11 — Consumer Protection"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.1–7 · Management Functions (POSDC)",
+     "subtags": "Planning · Organising · Staffing · Directing · Controlling",
+     "importantTopics": [
+      "Planning is the PRIMARY function — foundation of all others",
+      "POSDC: 5 functions; Controlling compares actual vs planned",
+      "Unity of Command: every employee reports to ONE superior",
+      "Scalar Chain: line of authority from top to bottom",
+      "Management by Exception: focus on significant deviations only"
+     ],
+     "keyPoints": [
+      {
+       "key": true,
+       "f": "POSDC = Planning → Organising → Staffing → Directing → Controlling"
+      },
+      {
+       "f": "Planning: set objectives + decide course of action"
+      },
+      {
+       "f": "Organising: divide work + assign authority-responsibility"
+      },
+      {
+       "f": "Staffing: recruit, select, train, place, promote"
+      },
+      {
+       "key": true,
+       "f": "Directing = Supervision + Motivation + Leadership + Communication"
+      },
+      {
+       "f": "Controlling: measure → compare → identify deviation → correct"
+      },
+      {
+       "section": "Fayol's Key Principles"
+      },
+      {
+       "f": "Division of Work | Authority & Responsibility | Discipline"
+      },
+      {
+       "f": "Unity of Command | Unity of Direction | Scalar Chain"
+      }
+     ]
+    },
+    {
+     "heading": "Ch.10–11 · Marketing Management & Consumer Protection",
+     "subtags": "4 Ps · COPRA 2019 · 6 Rights · Redressal",
+     "importantTopics": [
+      "4 Ps: Product, Price, Place (Distribution), Promotion",
+      "Penetration pricing: low price to capture market share quickly",
+      "Skimming: high initial price for premium segment",
+      "6 Consumer Rights: Safety, Information, Choice, Hearing, Redressal, Education",
+      "3-tier: District (≤₹1Cr), State (₹1–10Cr), National (>₹10Cr)"
+     ],
+     "keyPoints": [
+      {
+       "key": true,
+       "f": "4 Ps: Product | Price | Place | Promotion"
+      },
+      {
+       "section": "Consumer Rights"
+      },
+      {
+       "key": true,
+       "f": "Safety · Information · Choice · Hearing · Redressal · Consumer Education"
+      },
+      {
+       "key": true,
+       "f": "District ≤₹1Cr | State ₹1–10Cr | National >₹10Cr"
+      },
+      {
+       "f": "Appeals: District → State → National → Supreme Court"
+      },
+      {
+       "f": "Complaint time limit: 2 years from cause of action"
+      }
+     ]
+    }
+   ],
+   "c11": [
+    {
+     "heading": "Commerce & Forms of Business",
+     "subtags": "Sole Prop · Partnership · Company",
+     "importantTopics": [
+      "Commerce = Trade + Aids to Trade (banking, transport, insurance, etc.)",
+      "Sole Proprietorship: unlimited liability, single owner, easy to form",
+      "Partnership Act 1932: governs partnerships; Deed defines terms",
+      "Private Ltd: 2–200 members; transfer restricted; cannot invite public",
+      "Public Ltd: min 7 members; freely transferable shares; can issue prospectus"
+     ],
+     "keyPoints": [
+      {
+       "key": true,
+       "f": "Commerce = Trade (buying/selling) + Auxiliaries (bank, transport, insurance)"
+      },
+      {
+       "f": "Sole Prop: 1 owner | unlimited liability | no legal formality"
+      },
+      {
+       "f": "Partnership: 2–50 partners | governed by Partnership Deed"
+      },
+      {
+       "key": true,
+       "f": "Private Ltd: cannot invite public | restricted transfer | 2–200 members"
+      },
+      {
+       "f": "Public Ltd: freely transferable | can issue prospectus | min 7 members"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

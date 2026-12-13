@@ -1,0 +1,731 @@
+# Accountancy (Elements of Accounts) Std 11, English medium. Source: GSEB textbook "Elements of Accounts" Part I and Part II, Std. 11.
+# Format: see content/en/ac12.txt. MCQ answers are the textbook's own Answers pages (Part I p. 298+, Part II p. 320+). Section B answers are from the chapter text (part and page shown). Q#n = the textbook's own exercise number. Practical sums (journal entries, accounts) are not included.
+CH 1 | Accounting and Its Terminology | 1 | 1
+T Meaning and definition of accounting
+T * Characteristics and objectives of accounting
+T * Advantages and limitations of accounting
+T Accounting as a language of business; art and science
+T * Qualitative characteristics of accounting information
+T * Users of accounting information
+T * Terminology of accounting
+T Deshi nama and double entry system; mercantile, cash and mixed base
+T Steps to prepare accounts
+A AICPA = American Institute of Certified Public Accountants
+A ASC = American Standards Council
+A SEBI = Securities and Exchange Board of India
+A IRDA = Insurance Regulatory Development Authority
+Q#1 Under barter system, which of the following is not correct ? | Exchange of money for product | Exchange of product for product | Exchange of product for service | Exchange of product/service for product/service | a
+Q#2 What is a limitation of accounting ? | Shows profitability | Shows economic status | Tax planning | Stable value of money | d
+Q#3 Accounting is known as ...... | Historical accounting | Future accounting | Present accounting | Unnecessary accounting | a
+B Who provides capital to the business ? = The owner: the proprietor in sole proprietorship, partners in a partnership firm and shareholders in a company. (Part 1, pp. 11-12)
+B What is bad debt for business ? = The amount not received from a debtor even after necessary efforts, due to his weak financial condition; it is a loss, not an expense. (Part 1, p. 18)
+B What is stable value of money ? = Accounting assumes that the value of money remains stable, though in practice inflation changes it; this assumption is a limitation of accounting. (Part 1, p. 6)
+B What is double entry system of accounting ? = A system based on the rules of debit and credit in which every transaction has two effects, debit and credit; Luca Pacioli of Italy is considered its father. (Part 1, pp. 19-20)
+B State whether discount received is an income or expense. = Discount received is an income of the business (discount allowed is an expense). (Part 1, p. 18)
+B Give the definition of accounting by AICPA. = "Accounting is an art of recording, classifying and summarizing in a significant manner and in terms of money, transactions and events which are in part at least of a financial character and interpreting the results thereof." (Part 1, p. 2)
+B Describe the definition of accounting given by the American Standards Council. = "It is a service activity. Its function is to provide quantitative information, primarily financial in nature, about economic entities, that is intended to be useful in making economic decisions." (Part 1, p. 2)
+B Explain economic transaction. = A transaction made through money as a medium, measurable in terms of money; a business transaction is always an economic transaction, in cash or on credit. (Part 1, pp. 1, 10-11)
+B Describe the types of liabilities. = On the basis of relation: internal liability (payable to the owner, i.e. capital) and external liability (payable to third parties). On the basis of time: current liability (payable within one year) and non-current liability (payable after more than one year, e.g. bank loan, debentures). (Part 1, pp. 12-13)
+B Discuss the types of assets. = Non-current (fixed) assets with life over one year, tangible (land, machinery) or intangible (goodwill, patent); current assets usable within a year (cash, debtors, stock); liquid assets (current assets except stock); real assets with realisable value; fictitious assets with zero realisable value (preliminary expenses, discount on shares). (Part 1, pp. 13-14)
+B What are fictitious assets ? = Assets without physical form and with zero realisable value; non-recurring expenses whose benefit lasts more than one year and are written off over years, e.g. preliminary expenses, share issue cost; also called deferred revenue expenses. (Part 1, p. 14)
+B What are liquid assets ? = A sub category of current assets: all current assets excluding stock, which can be quickly converted into cash, e.g. debtors, bills receivable. (Part 1, p. 14)
+B Explain accounting as an art and a science. = It is a science because it is based on universally accepted rules and principles, so different persons get the same results. It is an art because specific skill is needed to present accounts in a different manner without changing their nature and meaning. (Part 1, p. 7)
+B "Accounting is a language of business." Explain. = Like a language, accounting communicates information of business activities and results to related parties, works with its own predetermined rules and incorporates time based changes. (Part 1, p. 7)
+B Explain the process of accounting. = Identification of transactions and events and their measurement in money (input), then recording, classification, analysis and interpretation (process), and presentation of the report (annual accounts) to users. (Part 1, p. 4)
+B Discuss the characteristics of accounting. = (1) Financial characteristic: measurable in money (2) money as medium of exchange (3) classification and analysis of transactions (4) interpretation of transactions (5) quantitative information (6) helps economic decisions (7) historical information. (Part 1, pp. 2-3)
+B State the objectives of accounting. = (1) Permanent records (2) effect of each transaction (3) influential factors (4) tax liability (5) quantum of payables (6) quantum of receivables (7) profitability (8) economic status (solvency) (9) detect and avoid errors and frauds. (Part 1, pp. 4-5)
+B Describe the advantages of accounting. = (1) Availability of information (2) profitability (3) financial status (4) tax planning (5) valuation of business (6) decision making (7) evidence (8) comparison with past (9) moral control (10) corrective measures. (Part 1, pp. 5-6)
+B What are the limitations of accounting ? = (1) Non-financial transactions are not recorded (2) stable value of money assumed (3) historical transactions (4) market value ignored (5) use of estimates (6) dual standards: P&L at current prices, balance sheet at historical prices. (Part 1, p. 6)
+B Explain the qualitative characteristics of accounting information. = (1) Reliability: errorless, neutral, full disclosure (2) relevance: useful for past, present and future decisions (3) understandability (4) comparability between periods and firms. (Part 1, pp. 7-8)
+B Who are the users of accounting information ? = Management, shareholders, potential shareholders, creditors, employees, tax authorities, customers, foreign entrepreneurs, regulatory bodies (SEBI, IRDA), professional bodies (ICAI), researchers and analysts (CRISIL, CIBIL, ICRA) and government. (Part 1, pp. 8-10)
+B Distinguish between transaction and event. = A transaction is an act of business (e.g. sale, purchase, wages paid); an event is the situation or result created from transactions (e.g. profit). (Part 1, p. 11)
+B Explain capital and drawings. = Capital is the investment of cash or assets by the owner to start or expand the business. Drawings are cash or goods withdrawn by the owner from the business for personal use; they reduce capital but are shown separately. (Part 1, pp. 11-12)
+B Explain capital receipts and revenue receipts. = Capital receipts are not received regularly, e.g. sale of assets or issue of debentures. Revenue receipts flow regularly, e.g. sales, commission, discount, rent, and determine profit or loss. (Part 1, p. 15)
+B Explain capital expenditure and revenue expenditure. = Capital expenditure is not regular, e.g. purchase of fixed assets or redemption of debentures. Revenue expenditure is regular, e.g. salary, wages, telephone, advertisement, and determines profit or loss. (Part 1, p. 15)
+B Explain payable and receivable. = Receivables are amounts to be received in future: debtors, bills receivable, outstanding incomes, prepaid expenses. Payables are amounts to be paid in future: creditors, bills payable, outstanding expenses, incomes received in advance; they are current liabilities. (Part 1, p. 17)
+B Explain debit and credit. = Every transaction has two effects in double entry system. The left hand side of an account is the debit side and the right hand side is the credit side. (Part 1, p. 19)
+B Explain account. = The place where all transactions of a particular item or person are recorded so that their summary can be obtained, e.g. Pushpaben's account (personal), goods account, asset, income and expense accounts. (Part 1, p. 19)
+B Explain voucher. = A written document of a business transaction; the type of transaction is determined from it and it is the first step of preparing accounts. (Part 1, pp. 17-18, 21)
+B Distinguish between trade discount and cash discount. = Trade discount is deducted from sales price at the time of sale and is not recorded in the books. Cash discount is allowed for quick payment, deducted from the amount receivable after trade discount, and is recorded in the books. (Part 1, p. 18)
+B What is depreciation ? = The amount by which the value of assets is reduced every year at a certain rate; it is a non-cash expense of the business. (Part 1, p. 18)
+B Who is a solvent and who is an insolvent person ? = Solvent: pays financial obligations regularly and has assets more than liabilities. Insolvent: cannot pay obligations and has assets less than liabilities, treated so only when declared by the court. (Part 1, p. 19)
+B Explain Deshi Nama system and double entry system. = Deshi Nama is an ancient method of writing accounts used by sole proprietors and partnership firms, now declining. Double entry system, fathered by Luca Pacioli, is based on three rules of debit and credit and is more popular because computer accounts use it. Both follow identical rules and principles. (Part 1, pp. 19-20)
+B Explain the methods (bases) of maintaining accounts on mercantile and cash system. = Mercantile (accrual) base: all incomes and expenses of the year are considered including outstanding and prepaid items; most popular. Cash base: only cash transactions of the year are recorded; limited use. Mixed (hybrid) base combines both and is not popular. (Part 1, pp. 20-21)
+B State the steps to prepare accounts. = (1) Voucher (2) identification of transaction (3) recording in journal or subsidiary books (4) posting in ledger (5) trial balance (6) annual accounts: trading account, profit and loss account and balance sheet. (Part 1, pp. 21-22)
+CH 2 | Dual Effect of Transactions and Types of Accounts | 24 | 1
+T Meaning and classification of business transactions
+T * Economic and non-economic transactions; cash, credit and other transactions
+T Internal and external transactions
+T Voucher: types and components
+T * Dual effect of transaction
+T * Types of accounts: personal, real, nominal
+T * Rules of debit and credit
+Q#1 Which of the following characteristics is not applicable to an economic transaction ? | Cash transaction | Credit transaction | External transaction | Transaction without monetary value | d
+Q#2 Rent paid ₹ 10,000. What type of transaction is it ? | Cash transaction of asset | Non-cash transaction of service | Cash transaction of service | Cash transaction of liability | c
+Q#3 Which of the following transactions is a transaction of special nature ? | Goods purchased of ₹ 5000 | Goods of ₹ 5000 purchased from B | Goods of ₹ 5000 purchased through cheque | Goods destroyed by fire ₹ 5000 | d
+Q#4 Which transaction discloses the relation of debtor and creditor ? | Goods purchased of ₹ 8000 | Goods of ₹ 8000 purchased from B | Goods of ₹ 8000 purchased through cheque | Goods destroyed by fire ₹ 8000 | b
+B Define business transaction. = "Business transaction means the exchange of products / services of business for cash and/or on credit between two or more than two persons." (Part 1, p. 24)
+B What is dual effect ? = Under double entry system every business transaction has two effects: the first (debit) effect and the second (credit) effect. (Part 1, pp. 29, 42)
+B What is cash transaction ? = A transaction in which money (cash or bank) is paid or received immediately in exchange for assets, goods or services, so the cash or bank balance increases or decreases. (Part 1, pp. 25, 27-29)
+B Explain credit transaction. = A transaction in which assets, goods or services are exchanged now but money is to be paid or received in future, creating a debtor-creditor relation, e.g. goods of ₹ 4000 sold to Kalpana on credit. (Part 1, p. 26)
+B Give an illustration of cash transaction of goods. = Goods worth ₹ 15,000 purchased in cash, or goods worth ₹ 18,000 sold for cash. (Part 1, p. 25)
+B Give an illustration of cash transaction of service. = Salary of ₹ 12,000 paid to an employee, or brokerage of ₹ 9000 received. (Part 1, p. 25)
+B Give an illustration of credit transaction of goods. = Goods worth ₹ 6000 purchased from Dipika on credit: Dipika becomes creditor of the business. (Part 1, p. 26)
+B Which transaction is called non-economic transaction ? = A transaction whose value cannot be measured in terms of money, e.g. an order received to supply goods after one month, or a meeting with consultants; it is not recorded in the books. (Part 1, p. 26)
+B Distinguish between cash and credit transaction. = Cash: exchange through cash or bank, cash or bank account is affected and the word cash may be mentioned. Credit: no exchange through cash or bank, a debtor-creditor relation arises, the person's name is mentioned and his account is affected. (Part 1, pp. 27-28)
+B Distinguish between economic and non-economic transaction. = Economic transactions can be measured in money, involve exchange of cash or create a debtor-creditor relation, and are recorded. Non-economic transactions cannot be measured in money and are not recorded. (Part 1, pp. 25-27)
+B Explain internal and external transactions. = Internal transactions take place within the business without other parties, e.g. depreciation, loss due to natural calamity (non-cash). External transactions are between the business and other parties, e.g. sale to customers, wages paid, interest received from bank. (Part 1, p. 26)
+B Explain other transactions. = Special transactions that are neither cash nor credit but are recorded in the books, e.g. goods destroyed in accident, theft of goods, goods given as donation or for advertisement, asset becoming useless. (Part 1, p. 26)
+B What is voucher ? Give its types. = The pillar of accounting: a written document of a business transaction used as authentic evidence. Types: sales bill, purchase bill, credit note (sales return), debit note (purchase return), cheque counterfoil, pay-in-slip, receipt issued, receipt received, expense bills. (Part 1, p. 29)
+B State the components of a voucher. = Name and address of issuer and receiver, date, serial number, amount in figures and words, signatures of preparer and receiver, type of voucher and other details. (Part 1, p. 29)
+B Classify the types of accounts. = Personal accounts (natural and legal artificial persons) and impersonal accounts, which are real accounts (goods and assets) and nominal accounts (income and expense). (Part 1, pp. 31-32)
+B What are personal accounts ? = Accounts of natural persons (e.g. Hetal's account) and legal artificial persons such as banks, firms, companies, schools and clubs (e.g. Bank of Baroda account) with whom the business has transactions. (Part 1, p. 32)
+B What are real accounts ? = Goods accounts (purchase, sales, purchase return, sales return etc.) and asset accounts (tangible, intangible, investments and current assets like cash, bank, stock). (Part 1, p. 32)
+B What are nominal accounts ? = Income and expense accounts, operating throughout the year, from which profit or loss is computed, e.g. interest received, discount received, wages, salary, depreciation. (Part 1, pp. 32-33)
+B State the rules of debit and credit. = Personal accounts: debit the receiver, credit the giver. Real accounts: debit what comes in, credit what goes out. Nominal accounts: debit expenses and losses, credit incomes and gains. (Part 1, p. 42)
+B Salary, salary outstanding and salary paid in advance: which type of account is each ? = Salary: nominal account (expense). Salary outstanding: personal account (liability). Salary paid in advance: personal account (receivable). (Part 1, p. 41)
+B Commission received, commission outstanding and commission received in advance: which type of account is each ? = Commission received: nominal account (income). Commission outstanding: personal account (receivable). Commission received in advance: personal account (liability). (Part 1, p. 41)
+CH 3 | Introduction to Goods and Services Tax | 52 | 1
+T * Meaning and special features of GST
+T * Supply of goods or services: intra state and inter state; CGST, SGST/UTGST, IGST
+T Benefits of GST
+T Rates of GST
+T Terminologies of GST: input and output tax
+A GST = Goods and Services Tax
+A CGST = Central Goods and Services Tax
+A SGST = State Goods and Services Tax
+A UTGST = Union Territory Goods and Services Tax
+A IGST = Integrated Goods and Services Tax
+Q#1 GST includes .......... of central and state government. | Indirect taxes | Direct taxes | Direct and indirect taxes | Indirect and direct taxes | a
+Q#2 Which of the following was an indirect tax of the state government prior to GST ? | Custom duty | Excise duty | Value added tax | Service tax | c
+# Q3 (central government indirect tax prior to GST) left out: the key gives "purchase tax", but the chapter (p. 52) lists purchase tax among state taxes and custom duty, excise duty and service tax as central taxes.
+Q#4 GST was implemented in .......... . | 2016 | 2017 | 2015 | 2014 | b
+Q#5 Which of the following is correct for supply within the state / union territory ? | CGST + SGST/UTGST | IGST + SGST/UTGST | CGST + IGST | IGST - SGST/UTGST | a
+Q#6 Which tax is applicable for supply outside the state / union territory ? | CGST | IGST | SGST | UTGST | b
+B In India, which kinds of taxes are collected by the government to meet the economic needs of the nation ? = Direct taxes and indirect taxes. (Part 1, p. 52)
+B What is GST ? = Goods and Services Tax: the tax applicable on supply of goods and services, which replaced different indirect taxes of central and state governments with 'one nation one tax', effective from 1 July 2017. (Part 1, pp. 52-53)
+B Which old taxes were withdrawn on introduction of GST ? = Central: central sales tax, central excise duty, central custom duty, service tax. State: value added tax, purchase tax, sales tax, entertainment tax. (Part 1, p. 52)
+B Which terminology is used for sale and purchase of goods and services under GST ? = Supply. (Part 1, p. 53)
+B What is intra state supply transaction ? = Supply of goods or services or both within one's own state or union territory. (Part 1, pp. 53-54)
+B Which GSTs are applicable to intra state supply ? = Central GST (CGST) and State GST (SGST) or Union Territory GST (UTGST), in equal halves. (Part 1, pp. 53-54)
+B What is inter state supply transaction ? = Supply of goods or services or both outside one's own state or union territory. (Part 1, p. 54)
+B Which GST is applicable to inter state supply ? = Only Integrated GST (IGST), which goes entirely to the central government. (Part 1, p. 54)
+B Under which supply transaction is GST distributed equally between central and respective state government ? = Intra state supply: e.g. ₹ 10,000 sale from Ahmedabad to Rajkot at 12% gives ₹ 600 CGST and ₹ 600 SGST. (Part 1, p. 54)
+B When is input GST chargeable and when output GST ? = Input GST (CGST, SGST/UTGST or IGST) is charged on acquisition (purchase) of goods or services; output GST is charged on supply (sale) of goods or services. (Part 1, p. 54)
+B What is input tax credit ? = GST paid on purchase is deducted from GST payable on sale, so only the net amount of GST is payable by the tax payer. (Part 1, pp. 53, 55)
+B Which types of needs are considered to determine GST rates ? = The nature of needs from basic needs to luxury needs; rates range between 0% and 28%. (Part 1, p. 55)
+B What are the present slabs of GST ? = For supply, four slabs of 5%, 12%, 18% and 28% (as per the textbook); special goods have 0.25% and 3%. (Part 1, p. 55)
+B Explain the special features of GST. = (1) One tax (2) tax collected on supply (3) GST council chaired by the central finance minister (4) rates recommended by the council (5) imports treated as inter state supply (6) input tax credit (7) tax distribution between centre and states (8) tax determined by heads of goods and services (9) predetermined rate structure (10) five GST Acts (11) uniformity across the country. (Part 1, p. 53)
+B Explain the benefits of GST. = (1) One tax (2) simple tax system (3) removal of double taxation (4) price reduction (5) uniform prices (6) reduction in tax evasion (7) input tax credit (8) useful for economy (9) balanced regional development (10) less administrative work (11) reduction in government operations. (Part 1, pp. 54-55)
+CH 4 | Journal | 57 | 1
+T * Journal book: meaning, characteristics and significance
+T Specimen and explanation of journal
+T * Combined journal entry
+T * Journal entries for goods, assets, other forms of goods outward
+T Transactions through bank; loan and interest
+T * Trade discount, cash discount and allowance
+T Bad debts and bad debts recovered
+T Transactions with GST
+A L.F. = Ledger Folio
+Q#1 Journal is a .......... of accounting transactions. | Original book | Main book | Closing book | Other book | a
+Q#2 An amount withdrawn from the bank account for personal expense will be debited to .......... account. | Bank | Cash | Drawings | Person | c
+Q#3 Expense incurred to purchase an asset is debited to .......... account. | Expense | Asset | Cash | Sundry | b
+Q#4 The totals of the debit and credit sides of a journal are .......... . | Non identical | Identical | Debit | Credit | b
+Q#5 Goods going out as samples are debited to .......... account. | Advertisement expense | Goods issued for sample | Purchase | Sale | a
+B What is journal ? = The book of original entries in which all accounting transactions are first recorded in the order of date, showing which account is debited and which credited with what amount, with a brief narration. (Part 1, p. 57)
+B From which word is 'Journal' derived ? = From the French word 'Jour', meaning day; journal means daily recording of business transactions. (Part 1, p. 57)
+B Describe the characteristics of journal. = (1) Original book (2) dual effect recorded as per debit-credit rules (3) two amount columns, debit and credit (4) order of date (5) narration below each entry. (Part 1, p. 58)
+B Why is journal known as the first book of accounts ? = The very first treatment of an accounting transaction is recorded in it from vouchers, and the other books (ledger, trial balance) are prepared on its basis. (Part 1, pp. 57-58)
+B Write a note on the significance of journal. = (1) All transactions are recorded (2) detailed information of each transaction (3) narration is useful for future (4) easy posting (5) systematic recording before ledger (6) errorless accounts as both effects are passed. (Part 1, p. 58)
+B What is narration ? = The brief description of the transaction written below the journal entry, beginning with 'Being'. (Part 1, pp. 58-59)
+B When are combined journal entries written ? = When two or more accounts are to be debited or credited for transactions of the same day or period, one combined entry is passed instead of separate entries, e.g. wages, salary and telephone bill paid in cash on the same day. (Part 1, p. 61)
+B When is purchase return made ? To which account is it credited ? = When purchased goods are defective, not as per sample or of inferior quality they are returned to the supplier; purchase return account is credited (credit what goes out). (Part 1, p. 64)
+B Give three illustrations of goods going out in other ways. = Goods withdrawn for personal use (drawings account debited), goods distributed as free samples (advertisement expense debited), goods given as donation (donation account debited), goods destroyed by fire; in each case purchase account is credited at cost price. (Part 1, pp. 65-66)
+B Describe the main types of transactions of business with bank. = (1) Cash transactions: cash deposited in bank (bank debited, cash credited) and cash withdrawn (cash or drawings debited, bank credited) (2) non-cash transactions: cheques received and deposited, payments by cheque, bank interest, bank charges. (Part 1, pp. 69-70)
+B What is the important rule for transactions with bank ? = When the bank balance increases, debit bank account; when the bank balance reduces, credit bank account. (Part 1, p. 70)
+B Describe the types of discounts. = (1) Trade discount: allowed by manufacturer or wholesaler to retailers from the selling price; deducted in the bill and not recorded in the books (2) cash discount: allowed for quick payment of dues; recorded in the books as expense (allowed) or income (received). (Part 1, p. 73)
+B Distinguish between trade discount and cash discount. = Trade discount is allowed on the list price at the time of sale, deducted in the bill and has no accounting treatment. Cash discount is an incentive for prompt payment of credit dues, allowed after trade discount, and is recorded as an expense or income. (Part 1, p. 73)
+B To which account is bad debts recovered from a debtor who became insolvent in the past credited ? = Bad debts return (recovered) account, as it is revenue; cash account is debited. The debtor's account is not credited because it was already closed. (Part 1, p. 78)
+B State true or false: Income tax of a sole proprietor is an expense of business and will be debited to income tax account. = False (as per the textbook's answer key). (Part 1, p. 298)
+B State true or false: Cheque received from a customer is debited to bank account. = True: the bank is the cheque receiver, so bank account is debited and the customer's account credited. (Part 1, p. 70; answer key p. 298)
+B State true or false: House rent and shop rent both are business expenses. = False (as per the textbook's answer key). (Part 1, p. 298)
+CH 5 | Accounting Equation and Business Transactions | 109 | 1
+T * Accounting equation: A = C + L
+T * Effect of transactions on the accounting equation
+Q#1 When an owner introduces capital in business, ...... | increase in capital - increase in liability | increase in capital - increase in asset | increase in one liability - decrease in another liability | increase in one asset - decrease in another asset | b
+Q#2 When goods are purchased on credit, ...... | increase in assets - increase in liability | decrease in assets - decrease in liability | increase in assets - decrease in liability | decrease in assets - increase in liability | a
+Q#3 When revenue expenses are paid in cash, ...... | increase in assets - increase in liability | decrease in assets - decrease in capital | increase in assets - increase in capital | decrease in assets - decrease in liability | b
+Q#4 When revenue income is received in cash, ...... | increase in assets - increase in liability | increase in assets - decrease in liability | increase in assets - increase in capital | increase in capital - decrease in liability | c
+Q#5 When goods are distributed as samples, ...... | decrease in assets - decrease in liability | increase in assets - increase in liability | increase in assets - increase in capital | decrease in assets - decrease in capital | d
+B What is the accounting equation ? = Assets = Capital + Liabilities (A = C + L): the two components of the balance sheet, capital and liability side and assets side, always remain equal. (Part 1, p. 109)
+B How does the equation approach differ from the traditional approach ? = The equation approach is the modern American method in which the effect of each transaction is given directly to assets and capital-liability; the traditional approach uses rules of personal, real and nominal accounts to prepare journal, then final accounts and balance sheet. (Part 1, p. 109)
+B How are business transactions classified for the equation method ? = (1) Transactions related to goods (2) revenue-expense transactions (3) asset purchase-sale transactions and others such as capital, drawings and liabilities. (Part 1, p. 109)
+B What is the effect on the equation when wages are paid in cash ? = Cash (asset) decreases and capital decreases by the same amount. (Part 1, p. 110)
+B What is the effect on the equation when wages are outstanding ? = Capital decreases and liability (outstanding wages) increases. (Part 1, p. 110)
+B What is the effect on the equation when goods costing ₹ 7000 are sold for ₹ 10,000 in cash ? = Cash increases by ₹ 10,000, stock decreases by ₹ 7000 and capital increases by the profit of ₹ 3000. (Part 1, pp. 110-111)
+B What is the effect on the equation when land is purchased on credit ? = Asset (land) increases and liability (the seller) increases. (Part 1, p. 112)
+CH 6 | Subsidiary Books | 126 | 1
+T Limitations of journal; meaning of subsidiary books
+T * Types of subsidiary books
+T Advantages of subsidiary books
+T * Purchase book, sales book, purchase return book, sales return book
+T * Debit note and credit note
+Q#1 Credit purchase will be recorded in .......... . | Purchase return book | Purchase book | Cash book | Journal proper | b
+Q#2 Credit purchase of assets will be recorded in .......... . | Purchase book | Journal proper | Cash book | Bills payable book | b
+Q#3 Cash purchase of goods will be recorded in .......... . | Cash book | Journal proper | Purchase book | Bills receivable book | a
+Q#4 Credit sales of goods will be recorded in .......... . | Sales book | Purchase book | Journal proper | Bills receivable book | a
+Q#5 What is sent to the trader along with goods returned which were purchased on credit ? | Debit note | Credit note | Bills receivable | Bills payable | a
+Q#6 What is sent to the customer for goods returned by him ? | Debit note | Credit note | Bills receivable | Bills payable | b
+Q#7 Which transactions are recorded in journal proper ? | Credit purchase of goods | Credit sales of goods | Credit purchase-sale of assets | Goods return | c
+Q#8 Manoj purchased goods of ₹ 10,000 at 10% trade discount, GST 5%. Half the amount was paid immediately. Which net amount of goods will be recorded in the purchase book ? | ₹ 10,000 | ₹ 9000 | ₹ 9450 | ₹ 4500 | b
+Q#9 Nilesh deals in purchase-sale of mobiles. He purchased furniture of ₹ 25,000 from Pankaj Mart. Where will it be recorded ? | Purchase book | Journal proper | Bills payable book | Cash book | b
+B What are the limitations of a journal ? = (1) Account name written for every transaction (2) repetitive journalising and posting (3) journal becomes bulky (4) information is not prompt (5) effective internal control is difficult. (Part 1, p. 126)
+B What is meant by subsidiary books ? = "Subsidiary books refer to the journals kept for specific transactions of similar nature." They are also called day books. (Part 1, p. 126)
+B How many types of subsidiary books are there ? = Eight: cash book, purchase book, sales book, purchase return book, sales return book, bills receivable book, bills payable book and journal proper. (Part 1, pp. 126-127, 150)
+B Which types of transactions are recorded in journal proper ? = Transactions not recorded in any of the other seven subsidiary books, generally adjustments, closing entries and transfer entries. (Part 1, p. 150)
+B State the advantages of preparing subsidiary books. = (1) Division of work among persons (2) division of labour by skill; therefore audit and account preparation become simple and prompt, time is saved and analytical information is available promptly. (Part 1, p. 127)
+B What is a purchase book ? = The subsidiary book in which only credit purchases of goods are recorded at net amount (total less trade discount); cash purchases and purchase of assets are not recorded in it. (Part 1, p. 128)
+B Explain the purchase book and its types. = Credit purchase of goods is recorded in it. Types: (1) simple purchase book, for one type of goods (2) columnar purchase book: (i) with columns by type of goods (ii) with columns for goods and expenses. (Part 1, p. 128)
+B How are partly cash and partly credit purchases treated in the purchase book ? = They are considered credit transactions and recorded in the purchase book. (Part 1, p. 128)
+B What is meant by debit note ? = When goods purchased on credit are returned to the supplier, the note sent to the supplier to claim rebate for the returned goods is a debit note. (Part 1, p. 140)
+B When is a debit note prepared ? = When goods purchased on credit are returned, when the value of empty bags or containers returned is to be recovered, and when discount is received from the trader. (Part 1, pp. 140-141)
+B What is meant by credit note ? = A note sent to the customer confirming that the amount of goods returned by him (out of credit sales) has been credited to his account; it is related to the sales returns book. (Part 1, p. 143)
+B Distinguish between debit note and credit note. = A debit note is sent by the buyer to the supplier with goods purchased on credit and returned, claiming rebate; it relates to the purchase returns book. A credit note is sent by the seller to the customer confirming credit for goods returned; it relates to the sales returns book. (Part 1, pp. 140, 143)
+CH 7 | Cash Book and Its Types | 157 | 1
+T * Meaning and importance of cash book
+T * Simple, two columnar and three columnar cash book
+T Bank overdraft; contra transactions
+T Bank book; NEFT, RTGS, debit and credit card sales
+T * Petty cash book: simple, columnar and imprest system
+A B.O.D. = Bank Overdraft
+A NEFT = National Electronic Fund Transfer
+A RTGS = Real Time Gross Settlement
+Q#1 A subsidiary book prepared to keep a record of cash transactions is .......... . | Purchase book | Sales book | Cash book | Bills payable book | c
+Q#2 How many types of two columnar cash books can be prepared ? | 2 | 3 | 4 | 5 | b
+Q#3 .......... serves the purpose of journal and cash account. | Cash book | Sales book | Sales return book | Bills receivable book | a
+Q#4 Which type of discount is not recorded in the books ? | Kasar | Discount received | Discount allowed | Trade discount | d
+Q#5 When the bank credits interest in our account, then .......... . | Bank balance decreases | Bank balance increases | Cash balance decreases | Cash balance increases | b
+Q#6 Which transactions are not recorded in the cash book ? | Cash purchase | Cash sales | Cash discount | Non cash transactions | d
+B Explain the meaning of cash book. = "A subsidiary book prepared to keep record of cash transactions is called cash book." Cash receipts are recorded on the debit (receipt) side and payments on the credit (payment) side; it serves as both journal and cash account. (Part 1, p. 157)
+B Explain the importance of cash book in short. = (1) Saves time and labour as it serves as journal and ledger (2) benefit of division of labour (3) cash balance can be known daily or periodically (4) cash embezzlement or errors are detected by comparing with physical cash. (Part 1, p. 157)
+B What are the types of two columnar cash book ? = (1) Cash and bank columnar (2) cash and discount columnar (3) bank and discount columnar cash book. (Part 1, p. 126)
+B What is bank overdraft ? = A facility by agreement with the bank to withdraw more than the balance in the account up to a fixed amount; interest is payable on the overdraft at a fixed rate. (Part 1, p. 163)
+B What does the balance of bank account indicate ? = In the bank column, if receipts exceed payments the difference is the closing bank balance (debit); if payments exceed receipts it is closing bank overdraft (credit balance). (Part 1, pp. 163-164)
+B Explain contra transactions. = Transactions in which both cash and bank accounts are affected, e.g. cash withdrawn from bank or cash deposited in bank; in a cash and bank columnar cash book they are recorded on both sides, marked 'C'. (Part 1, p. 164)
+B Explain bank book with illustrations. = A bank and discount columnar cash book is prepared when most transactions are made through cheque; the rule of personal account applies to the bank column and of nominal account to the discount column, and the closing bank balance or overdraft is worked out. (Part 1, p. 168)
+B Explain the full forms of NEFT and RTGS. = NEFT: National Electronic Fund Transfer, a nation-wide service with no limit on amount, where the beneficiary must have an account in a participating bank. RTGS: Real Time Gross Settlement, an electronic service to transfer large amounts, minimum ₹ 2,00,000 as per the then norms, with no upper ceiling. (Part 1, pp. 172, 174)
+B Explain the meaning of petty cash book. = "The book kept for keeping a record for the payment of small expenses is known as petty cash book." A petty cashier pays and records small expenses like postage, tea, stationery, freight, wages, with money received from the main cashier. (Part 1, p. 177)
+B What are the types of petty cash book ? = (A) Simple or columnar petty cash book (B) petty cash book on imprest system. (Part 1, p. 177)
+B Explain the meaning of petty cash book on imprest system. = A fixed amount is given to the petty cashier at the beginning of a fixed period; at its end he gives details of expenses and the main cashier reimburses the amount spent, so the same fixed balance is available at the start of each period. (Part 1, p. 178)
+CH 8 | Journal Proper | 191 | 1
+T * Meaning of journal proper
+T * Transactions recorded in journal proper
+T Opening, transfer, closing, adjustment and rectification entries
+Q#1 Transactions which are not recorded in other subsidiary books are recorded in .......... . | Journal | Journal proper | Cash book | Other book | b
+Q#2 .......... is not included in subsidiary books. | Sales book | Petty cash book | Ledger | Debit note | c
+Q#3 Why is it necessary to write an adjustment entry at the end of the year for closing stock ? | To rectify the error | To find true profit or loss | To transfer the account | To close the account | b
+Q#4 Wages of ₹ 1000 paid for installation of a new machine are debited to wages account. Which accounts will be affected while rectifying this error ? | Wages A/c and Machine A/c | Only Machine A/c | Only Wages A/c | Cash A/c | a
+B What is journal proper ? = The subsidiary book in which transactions not recorded in any other subsidiary book are recorded; it has five columns: date, particulars, L.F., debit and credit amount. (Part 1, p. 191)
+B Explain journal proper with illustration. = It records transactions that cannot be recorded in purchase, sales, return, cash, petty cash or bills books, e.g. furniture sold to Parthiv on credit for ₹ 5000, or furniture purchased on credit from Vivek Furniture Mart. (Part 1, pp. 191-192)
+B Explain the classification of transactions recorded in the journal proper. = (1) Opening entries (2) transactions not included in other subsidiary books, e.g. credit purchase or sale of assets (3) transactions of inter-account transfer (4) closing entries (5) adjustment entries (6) rectification entries. (Part 1, p. 191)
+B What is an opening entry ? Will cash brought in be recorded in it ? = The entry recording personal assets and liabilities brought into the business by the owner when starting it. Cash brought in is not recorded in journal proper because it is recorded in the cash book. (Part 1, p. 192)
+B How is credit sale of an old machine at a loss recorded ? = In journal proper: buyer's account and loss on sale of machine account are debited and machine account is credited with book value, e.g. Maulik A/c Dr ₹ 8000, Loss on sale A/c Dr ₹ 2000, To Machine A/c ₹ 10,000. (Part 1, p. 192)
+B Give the rectification entry when ₹ 500 paid for salary is debited to office expense account. = Salary A/c Dr ₹ 500, To Office expense A/c ₹ 500. (Part 1, p. 198)
+B Give the rectification entry when purchase of machinery of ₹ 2000 is recorded as purchase of goods. = Machine A/c Dr ₹ 2000, To Purchase A/c ₹ 2000. (Part 1, p. 198)
+CH 9 | Ledger-Posting | 201 | 1
+T * Meaning of ledger and account; specimen of an account
+T * Meaning and process of posting
+T * Utility and advantages of ledger
+T Index of ledger; forms of ledger
+T Classification (subdivision) of ledger
+T * Balancing of accounts
+A J.F. = Journal Folio
+Q#1 What is called the 'King of Books' ? | Journal book | Journal proper book | Ledger book | Book for noting of transactions | c
+Q#2 Which book is called the original book ? | Journal | Ledger | Journal proper | Cash book | a
+Q#3 In which form of ledger can new pages not be added as required ? | Card ledger | Computer accounts | Loose leaf ledger | Bound book ledger | d
+Q#4 Which type of account is called a squared up account ? | When the total of the debit side is more | When the totals of both sides are equal | When the total of the credit side is more | When there is no transaction in the account | b
+Q#5 Normally, which type of balance is found in an asset account ? | Credit balance | Debit balance | Debit or credit balance | Account is settled | b
+Q#6 Goodwill is which type of asset and what is the type of its balance ? | Tangible asset, debit balance | Fictitious asset, credit balance | Tangible asset, credit balance | Intangible asset, debit balance | d
+Q#7 How is the closing balance of an account shown in the particulars column ? | Balance carried forward | Balance carried down | Difference of balance | Difference of amount | a
+B What is ledger ? = The book in which the different accounts prepared from journal and subsidiary books are kept, giving summarised information of each account. (Part 1, p. 201)
+B What is an account ? = A summary of debit and credit effects of transactions of a specified period relating to an individual, goods, assets, incomes or expenses, prepared in a specific format according to the rules of accounting, with a debit side and a credit side. (Part 1, p. 201)
+B How many sides are there in an account ? Which are they ? = Two: the left hand debit (Dr.) side and the right hand credit (Cr.) side. (Part 1, pp. 201-202)
+B Which columns are drawn in an account ? = On each side: date, particulars, J.F. (journal folio number) and amount. (Part 1, p. 202)
+B What is posting ? = The process of recording transactions from the journal or subsidiary books on the debit or credit side of the affected accounts as per the rules of accounting. (Part 1, p. 202)
+B "Ledger is a principal book of account" or "Ledger is the king of books" - Explain. = The journal gives original transactions, but the ledger gives the financial position and profit or loss, summaries useful for decisions, and fulfils the main objects of accounting; hence it is the main (principal) book and king of books. (Part 1, p. 202)
+B Give the information regarding the utility of a ledger. = It shows capital employed, assets, receivables and payables, incomes and expenses, purchases and sales, and helps prepare the trial balance and final accounts, take policy decisions and get statistical information. (Part 1, pp. 202-203)
+B What is an index of a ledger ? = An alphabetical list of all accounts with their page numbers kept at the beginning of the ledger so any account can be found quickly. (Part 1, p. 203)
+B Give information regarding the different forms of ledger. = (1) Bound book ledger: cheap and easy to preserve but new pages cannot be added (2) loose leaf ledger: pages in a locked file can be added or removed (3) card ledger: a card for each account in a cabinet, safe but expensive. (Part 1, pp. 203-204)
+B Explain the process of posting a simple journal entry. = (1) Open the affected accounts (2) post the debited account on its debit side and the credited account on its credit side (3) write the same date (4) write the name of the opposite account in particulars (5) write the same amount. (Part 1, p. 205)
+B What is the classification of ledger ? = When accounts are divided into more than one ledger: ledger of individuals, i.e. creditors' (purchase) ledger and debtors' (sales) ledger, each alphabetical or areawise, and the general ledger. (Part 1, pp. 236-237)
+B Which accounts are normally prepared in the general ledger ? = All accounts other than those of debtors and creditors, i.e. remaining individuals' and other accounts. (Part 1, p. 237)
+B When do we have a debit balance or credit balance in an account ? = Debit balance when the total of the debit side exceeds the credit side; credit balance when the credit side total exceeds the debit side. (Part 1, p. 239)
+B What is a squared up account ? = An account in which the totals of both sides are equal, leaving no balance; it is settled. (Part 1, p. 239)
+B Explain the process of balancing an account. = Total both sides; write the difference on the smaller side as 'balance carried forward' with the last date (debit balance if debit side is larger, credit balance if credit side is larger); total both sides equally; bring the balance forward on the opposite side as the opening balance of the next period. (Part 1, p. 237)
+B Which of these accounts normally show a debit balance: purchase, sales, sales return, debtors, capital, salary, rent received, building, drawings, bad debts, goods destroyed by fire, loss by theft, advertisement, provident fund contribution ? = Debit balance: purchase, sales return, debtors, salary, building, drawings, bad debts, loss by theft, advertisement expense, provident fund contribution. Credit balance: sales, capital, rent received, goods destroyed by fire (credited to purchase). (Part 1, p. 302)
+CH 10 | Trial Balance | 249 | 1
+T True and fair view
+T * Meaning, characteristics and objectives of trial balance
+T * Methods: total method and balance method; statement and account form
+T Mathematically correct trial balance with errors
+Q#1 After which stage is the trial balance prepared ? | After journal | After adjustment | After ledger | Before ledger | c
+Q#2 What is prepared on the basis of a trial balance ? | Annual accounts | Adjustments | Ledger | Subsidiary books | a
+Q#3 Generally, for what duration are the accounts disclosed in a trial balance ? | 1 year | Any time | 6 months | 3 months | a
+Q#4 What are the methods to prepare a trial balance ? | Only in statement form | Only in account form | Any other method | (a) and (b) both | d
+Q#5 A mathematically correct trial balance means ...... | Excess balance on debit side | Excess balance on credit side | Identical totals on both sides | Zero total on both sides | c
+B What is trial balance ? = "Trial balance is a statement which shows that debit balances and credit balances disclosed in it are mathematically correct. If the total of debit balances and credit balances is identical, the trial balance is mathematically correct." (Part 1, p. 250)
+B When is a trial balance called 'mathematically correct' ? = When the total of debit balances and the total of credit balances are identical. (Part 1, p. 250)
+B How many sides are there of a trial balance ? = Two: debit balances and credit balances. (Part 1, pp. 249-250)
+B What do you know about the totals of both sides of a trial balance ? = They must be identical; this shows prima facie that the accounts are mathematically correct. (Part 1, p. 249)
+B When is the concept of true and fair view realised ? = When accounts are correct from the mathematical view point and are prepared on the basis of the rules of personal, real and nominal accounts. (Part 1, p. 249)
+B Explain the features of trial balance. = (1) It is a statement, not an account (2) prepared for a specific period, generally 12 months (3) checks mathematical accuracy of accounts (4) prepared wherever double entry system is used (5) pre-stage of final accounts. (Part 1, p. 250)
+B Explain the objectives of trial balance. = (1) Arithmetical accuracy of ledger accounts (2) locate errors and rectify them (3) easy preparation of final accounts (4) balances of all accounts available at one place. (Part 1, p. 250)
+B Explain the total method and balance method. = Total method: totals of the debit and credit sides of each account are shown; not very popular. Balance method: only the difference (balance) of each account is shown as debit or credit balance; popular in practice and used to prepare final accounts. (Part 1, pp. 250-252)
+B Explain statement form and account form of trial balance. = Statement form: columns for name of account, L.F., debit balance and credit balance. Account form: name and amount of accounts with debit balance on one side and name and amount of accounts with credit balance on the other. (Part 1, p. 253)
+CH 11 | Bank Reconciliation Statement | 263 | 1
+T Passbook: meaning and columns
+T * Bank balance and bank overdraft as per cashbook and passbook
+T * Purpose and usefulness of bank reconciliation statement
+T * Reasons for difference between cashbook and passbook
+T Methods: add-less method and debit-credit column method
+Q#1 Bank reconciliation statement is prepared by .......... | Bank | Trader | Bank and trader both | Auditor | b
+Q#2 Bank reconciliation statement is .......... and not .......... | Account, statement | Subsidiary book, Journal Proper | Statement, Account | Part of cashbook, part of passbook | c
+Q#3 Passbook is .......... | Abstract of trader's account in the book of bank | Abstract of transactions with bank in the book of trader | Part of bank reconciliation statement | Subsidiary book prepared by trader | a
+Q#4 Main objective of bank reconciliation statement is to reconcile difference between .......... | Opening and closing balance of cashbook | Opening and closing balance of passbook | Closing balance as per passbook and cashbook for respective period | Opening balance as per passbook and cashbook for respective period | c
+Q#5 .......... can be known by preparing bank reconciliation statement. | Errors committed in passbook | Errors committed in cashbook | Transactions not recorded in passbook and cashbook | All of the above | d
+Q#6 A statement of transaction with bank is sent by .......... to .......... | trader, customers | trader, bank | bank, trader | customers, trader | c
+Q#7 Bank balance as per cashbook means .......... balance. | debit | credit | debit or credit | debit and credit | a
+Q#8 Bank overdraft as per cashbook means .......... balance. | debit | credit | debit or credit | debit and credit | b
+Q#9 Credit balance as per passbook means .......... | Bank overdraft | Bank balance | balance on which bank charges interest from a trader | (b) and (c) both | b
+Q#10 Debit balance as per passbook means .......... | Bank overdraft | Bank balance | balance on which bank gives interest to a trader | (a) and (c) both | a
+B What is a passbook ? = "Passbook means a copy or extract of a trader's account in the books of a bank." (Part 1, p. 263)
+B What is Bank Reconciliation Statement ? = "Bank reconciliation statement means a statement showing the causes of difference in the balance of a bank as per cashbook and a balance as per passbook, for a particular time or on a particular date." (Part 1, p. 266)
+B By whom and when is the bank reconciliation statement prepared ? = It is prepared by a trader for a certain time or on a certain date. (Part 1, p. 266)
+B What is the main objective of preparing a bank reconciliation statement ? = To find out the reasons of difference between the bank balance as per cashbook and the bank balance as per passbook, and to reconcile the two balances. (Part 1, p. 266)
+B Which transactions are not recorded in a bank reconciliation statement ? = A transaction which does not cause a difference between the bank balance as per cashbook and as per passbook, i.e. one recorded with the same amount in both books as per the rules of debit and credit. (Part 1, p. 266)
+B If the total of the debit column in the passbook is more, what is it ? = Bank overdraft: a debit balance as per passbook means bank overdraft for the trader. (Part 1, p. 265)
+B Give the reason why bank balance means credit balance as per passbook and debit balance as per cashbook. = Transactions between business and bank follow the personal account rule. The bank balance is receivable for the business, so it shows a debit balance in the cashbook; the same amount is payable for the bank, so it shows a credit balance in the passbook. (Part 1, p. 265)
+B What is bank overdraft as per cashbook ? = The excess of the credit (payment) side over the debit (receipt) side of the bank column in a cashbook, i.e. a credit balance as per cashbook. (Part 1, p. 265)
+B Is a bank reconciliation statement necessary even when both balances are the same ? = Yes, because the details of transactions may still differ, and compensating errors may be present. (Part 1, p. 266)
+B Does a bank reconciliation statement rectify errors ? = No. It brings errors to notice and shows the difference arising because of them; it does not rectify them. (Part 1, p. 266)
+B Explain the purpose and usefulness of bank reconciliation statement. = (1) Reasons of difference between the two balances are found out (2) errors can be rectified by entries (3) omitted transactions can be recorded to get the correct bank balance (4) errors come to notice immediately (5) actual bank balance for the balance sheet is known (6) embezzlement can be traced (7) compensating errors can be traced (8) information on dishonoured cheques, interest, commission and charges is obtained. (Part 1, p. 266)
+B State three reasons for difference between balance as per cashbook and passbook. = Any three: cheques deposited but not credited by bank; cheques issued but not presented for payment; direct deposit by customers in bank; interest, commission or charges recorded by the bank; amounts collected by the bank not recorded in cashbook; cheques recorded but not deposited; payments made by the bank not recorded in cashbook. (Part 1, pp. 267-268)
+B How does a cheque issued but not presented for payment cause a difference ? = It is credited in the bank column of the cashbook at once, so the cashbook balance decreases, but the passbook balance decreases only when the cheque is presented and paid. (Part 1, p. 267)
+B How does a direct deposit by a customer cause a difference ? = The bank credits it, so the passbook balance increases, but the trader has no information, so it remains unrecorded in the cashbook and the cashbook balance is less. (Part 1, p. 267)
+B What are the methods of preparing a bank reconciliation statement ? = (1) Mathematical method or add-less method (2) Accounting method or debit-credit column method. (Part 1, p. 269)
+B What is the rule used in the add-less method ? = "Do what others have done." The book with whose balance the statement is started is our side; the other is the opposite side, and its effect is followed. (Part 1, pp. 269-270)
+B Explain the rule of debit and credit to record the difference in the bank reconciliation statement. = The opposite effect of the actual entry is recorded: if the difference was debited in the actual entry it is written in the credit column of the statement, and if it was credited it is written in the debit column. (Part 1, p. 275)
+CH 12 | Rectification of Errors | 1 | 2
+T Objectives of rectification of errors
+T * Errors which do not affect the trial balance
+T * Errors which affect the trial balance
+T * Suspense account
+T Effect of rectification on profit or loss
+Q#1 When a transaction is left unrecorded in primary books, the error is known as .......... | Errors of compensatory | Errors of omission | Errors of principle | Not carry forward to suspense A/c | b
+Q#2 An error arises because of non-compliance of accounting principles is known as .......... | Errors of compensatory | Errors of omission | Errors of principle | Not carry forward to suspense A/c | c
+# Q3 left out: the Answers page gives (c) "errors of principle", but the chapter text (Part 2, p. 3) names an error of debiting or crediting a wrong account with the correct amount on the correct side as "error of debiting or crediting wrong account", which is option (d).
+Q#4 When trial balance does not tally, it is tallied temporarily with the help of .......... account. | Trading A/c | Profit and Loss A/c | Suspense A/c | Balance Sheet | c
+Q#5 By opening suspense account, which of the following accounts brings effect on 'Profit and Loss account' ? | Error in personal A/c | Error in assets A/c | Error in both personal A/c and assets A/c | Error in goods A/c and nominal A/c | d
+B What is rectification of errors ? = The process of detecting errors in accounts and rectifying them is called rectification of errors. (Part 2, p. 1)
+B State the objectives of rectification of errors. = (1) To rectify an error detected before preparing a trial balance (2) to rectify an error detected after preparing the trial balance of the year (3) to determine true profit or loss from correct records (4) to show true financial position in the balance sheet. (Part 2, p. 1)
+B Can an error in amounts recorded in accounts be rectified by deleting it ? = No. As per accounting rules it cannot be rectified by deleting; an accounting effect related to the error is given. (Part 2, p. 1)
+B State the types of accounting errors. = (1) Errors which do not affect the trial balance (2) errors which affect the trial balance. (Part 2, p. 1)
+B State the errors not affecting trial balance. = (1) Errors of omission (2) errors of principle (3) errors of recording to a wrong account (4) errors committed at the time of recording in primary books (5) compensatory errors. (Part 2, p. 1)
+B State the errors affecting trial balance. = (1) Errors regarding posting (2) errors regarding balance of an account (3) errors in totalling the subsidiary books (4) errors committed at the time of preparing the trial balance. (Part 2, p. 1)
+B What is error of omission ? = When a transaction is totally omitted to be recorded in the journal or the subsidiary book or the ledger, it is an error of omission. The trial balance tallies because posting is omitted on both sides. (Part 2, p. 2)
+B How is an error of omission rectified when the transaction is totally omitted ? = By writing the correct journal entry for the transaction, e.g. cash sales of Rs 2000 left unrecorded: Cash A/c Dr. To Sales A/c 2000. (Part 2, p. 2)
+B What is error of principle ? = An error that arises because of non-compliance of accounting principles, e.g. machinery purchased debited to purchase account. It does not affect the trial balance. (Part 2, p. 2)
+B What is error of debiting or crediting wrong account ? = Debiting or crediting a wrong account with the correct amount on the correct side, e.g. Rs 1000 received from Eva credited to Riya's account. The trial balance is not affected. (Part 2, p. 3)
+B What is error of commission ? = When a transaction in primary books is recorded more or less than the correct amount, or in a wrong subsidiary book, it is an error of commission. (Part 2, p. 3)
+B What are compensatory errors ? = When more than one error is committed but their effects fall on both debit and credit sides, the trial balance tallies; such errors are compensatory errors. (Part 2, p. 5)
+B How can errors not affecting the trial balance be found ? = By comparing records of receipts and payments, vouchers of purchase and sale of assets, correspondence with bank, bank reconciliation statement, exchange of copies of accounts, or at the time of audit. (Part 2, p. 2)
+B Why is no journal entry needed for errors affecting the trial balance detected before final accounts ? = They are one-sided errors, so the effect of rectification is given only to the related account. (Part 2, p. 9)
+B How is an error in totalling a subsidiary book rectified ? = By writing the amount in the respective account with a note, e.g. purchase book under cast by Rs 700: Rs 700 on the debit side of purchase account 'being the total under cast'. No journal entry is necessary. (Part 2, p. 13)
+B When is the suspense account used ? = When the trial balance does not tally but final accounts must be prepared urgently, the difference is temporarily transferred to suspense account; it is closed when the errors are rectified. (Part 2, pp. 14-15)
+B Write a note on suspense account. = The difference of the trial balance is transferred to suspense account to prepare final accounts. One-sided errors are later rectified through it, and it closes automatically when all errors are rectified. It is also used when the account to be debited or credited is not yet decided. (Part 2, pp. 14-15)
+B When do accounting errors affect the profit ? = When errors in revenue and expense (goods and nominal accounts) are transferred to suspense account; e.g. purchase book undercast by Rs 500, rectified by debiting purchase, decreases profit by Rs 500. (Part 2, pp. 16-17)
+B When do accounting errors not affect the profit ? = When errors are rectified before preparing final accounts, or the error is in personal or asset accounts. (Part 2, pp. 16-18)
+CH 13 | Depreciation Accounts | 26 | 2
+T * Meaning, definition and characteristics of depreciation
+T * Objectives of provision for depreciation
+T Factors affecting depreciation; factors for amount and rate
+T Depreciable assets
+T * Straight line method and reducing balance method
+T Methods of recording depreciation
+Q#1 Depreciation is what kind of expense of business ? | Capital | Revenue | Capital and Revenue | Fictitious | b
+Q#2 On which price of asset, depreciation is calculated under straight line method ? | Book value | Depreciated price | Selling price | Cost price | d
+Q#3 Depreciation indicates .......... in useful value of assets. | Increase | Reduction | Increase-reduction | None of the above three | b
+Q#4 Under which method the annual amount of depreciation remains identical ? | Straight line method | Reducing balance method | Revaluation method | Mileage method | a
+Q#5 Which of the following asset is not depreciable ? | Building | Furniture | Machines | Land | d
+Q#6 Under which method of depreciation, value of asset never becomes zero ? | Reducing balance method | Annuity method | Depletion unit method | Equal instalment method | a
+Q#7 Under which method of depreciation, balance is maintained between depreciation amount and repairing expense ? | Machine hour method | Compound interest method | Reducing balance method | Straight line method | c
+# Q8 left out: the Answers page gives (a) "Capital", but the chapter text (Part 2, p. 26) says depreciation is calculated on fixed tangible assets, not on capital.
+Q#9 Which of the following expense is not paid in cash ? | Rent | Commission | Salary | Depreciation | d
+Q#10 Where does the loss on sale of machine will be recorded ? | Credit side of machine account | Debit side of machine account | Credit side of depreciation account | Debit side of depreciation account | a
+B Explain the meaning of depreciation. = When the efficiency of an asset constantly decreases and consequently its useful value also constantly and permanently decreases, it is known as depreciation. (Part 2, p. 26)
+B Give Carter's definition of depreciation. = "Depreciation is the gradual permanent decrease in the value of an asset due to any reason." (Part 2, p. 26)
+B Give Spicer and Pegler's definition of depreciation. = "Depreciation may be defined as a measure of the exhaustion of the effective life of an asset, due to any cause, during a given period." (Part 2, p. 26)
+B Describe the characteristics of depreciation. = (1) Calculated on fixed assets (2) continuous and permanent reduction in useful value (3) time related expense (4) non-cash revenue expense debited to profit and loss account (5) not paid in cash (6) based on use along with time (7) deducted at the end of the accounting year (8) one kind of provision. (Part 2, pp. 26-27)
+B What are the objectives for charging depreciation ? = (1) To treat it as business expense (2) to know true and fair profit (3) to know true and fair financial position (4) to determine correct cost of production (5) to determine correct selling price (6) to maintain capital (7) to comply with legal provision. (Part 2, p. 27)
+B Discuss the factors affecting depreciation. = (1) Use of asset (2) passage of time (3) gradual reduction in quantity (4) permanent reduction in market value (5) accident (6) new innovation and research (7) natural factors. (Part 2, pp. 27-28)
+B Explain the factors to be kept in mind to determine the amount and rate of depreciation. = (1) Cost price of asset (2) estimated life (3) estimated scrap value (4) use of asset (5) repairing and maintenance expense (6) interest on capital employed for the asset (7) new innovation and research (8) other factors. (Part 2, pp. 28-29)
+B How is the cost price of an asset found for depreciation ? = Cost price = Purchase price + Transportation cost + Installation cost. (Part 2, p. 28)
+B What is scrap value of an asset ? = The amount realizable at the end of the estimated life of an asset. (Part 2, p. 29)
+B What are depreciable assets ? = Assets whose value reduces due to their limited life: purchased for use (not sale), used for more than one accounting period and having a limited life. (Part 2, p. 29)
+B List the depreciable assets. = Building; plants and machines; furniture and fixtures; loose tools; leasehold properties; vehicles; patent, copyright, trade mark; mines, gas wells, oil wells. (Part 2, p. 29)
+B On which assets of business is depreciation calculated ? = On fixed tangible assets; it is not calculated on current and liquid assets like cash, stock and debtors. (Part 2, p. 26)
+B Why is depreciation not charged on land ? = Its value does not reduce due to use or passage of time, and its life is unlimited. (Part 2, p. 29)
+B State the methods of depreciation. = Straight line, reducing balance, annuity, depreciation fund (sinking fund), insurance policy, revaluation, compound interest, depletion, mileage and machine hour rate methods. (Part 2, p. 30)
+B Write a short note on the straight line (equal instalment) method. = Annual depreciation remains identical: D = (C - S) / N. It is simple and easy, but no balance is kept between depreciation and maintenance and interest on capital is ignored. Suitable for leasehold properties, copyright, patent, trade mark. (Part 2, pp. 30-31)
+B Write the formula to determine the depreciation rate under equal instalment method. = R = (D / C) x 100, where D is annual depreciation and C is cost price. (Part 2, p. 31)
+B Under which method does the annual amount of depreciation reduce every year ? = Reducing balance method (written down value method). (Part 2, p. 35)
+B Write a short note on the reducing balance method. = Depreciation is calculated every year at a fixed rate on the opening balance of the asset, so it reduces every year. It balances depreciation and repairs. Suitable for furniture, fixtures, plant and machines, building. (Part 2, pp. 35-36)
+B Give the difference between the straight line method and the reducing balance method. = SLM: depreciation on cost price, same every year, value becomes zero at the end of life, no balance with maintenance. RBM: depreciation on opening (depreciated) balance, reduces every year, value never becomes zero, balance with maintenance is maintained. (Part 2, pp. 38-39)
+B Why is the rate under the reducing balance method higher than under the straight line method ? = To keep the total depreciation over the estimated life identical under both methods. (Part 2, p. 39)
+B Describe the methods of recording depreciation in the books of accounts. = (1) Providing depreciation on the respective asset: Depreciation A/c Dr. To Asset A/c. (2) Provision for depreciation: Depreciation A/c Dr. To Depreciation provision A/c; the asset stays at cost. (Part 2, pp. 40-42)
+B Write the journal entry to transfer depreciation to profit and loss account at the end of the year. = Profit and Loss A/c Dr. To Depreciation A/c. (Part 2, p. 31)
+B Which account is credited to record depreciation under the depreciation provision method ? = Depreciation provision account (accumulated depreciation account). (Part 2, p. 42)
+B Where and how is depreciation disclosed in the final accounts ? = On the debit side of profit and loss account; in the balance sheet it is deducted from the asset on the assets side. (Part 2, p. 32)
+CH 14 | Provisions and Reserves | 68 | 2
+T * Provision: meaning, characteristics and importance
+T * Reserve: meaning, characteristics and importance
+T * Types of reserves: revenue (general, specific, secret) and capital reserve
+T Reserve fund
+T * Difference between general reserve, provision and capital reserve
+Q#1 General reserve is created by debiting .......... account. | Profit and loss account | Profit and loss appropriation account | Trading account | Capital account | b
+Q#2 Provision is created out of .......... account. | Profit and loss account | Profit and loss appropriation account | Trading account | Capital account | a
+Q#3 .......... account shows that reserves are invested outside the business. | General reserve | Provision | Reserve fund | Capital reserve | c
+Q#4 .......... balance is generally not used for distribution of dividend. | General reserve | Provision | Reserve fund | Capital reserve | d
+Q#5 .......... is not advisable to create for business. | General reserve | Provision | Secret reserve | Capital reserve | c
+B What is provision ? = Provision means an amount appropriated from profit to honour probable liabilities which can be identified but the amount of which cannot be ascertained accurately. (Part 2, p. 68)
+B Give four illustrations of provision. = Provision for depreciation, provision for bad debts, provision for repairs and renewals, provision for taxation (also provident fund, pension fund, workers profit sharing fund). (Part 2, p. 68)
+B How is provision different from liability ? = The amount of a liability is fixed and sure to be paid; a provision is appropriated for probable expenses or losses whose amount cannot be ascertained accurately. (Part 2, p. 68)
+B State the characteristics of provision. = (1) It is appropriated from profit for a specific purpose (2) it is for probable expenses, losses or liabilities whose amount cannot be determined accurately (3) it is appropriated out of profit and loss account. (Part 2, p. 69)
+B What is the importance of provision ? = (1) True profit or loss can be ascertained (2) prevents impact of the year's transactions on future performance (3) known future liability is spread over years (4) going concern and prudence are followed (5) protects capital against decrease in value of assets (6) funds are managed to buy new assets. (Part 2, p. 69)
+B Give the meaning of reserve. = An amount appropriated out of profit to increase financial soundness of the business or to meet contingent loss or liability in future is called reserve. It is created out of profit and loss appropriation account. (Part 2, p. 69)
+B State the characteristics of reserve. = (1) Created for financial soundness, growth or contingent requirements (2) created out of profit and loss appropriation account (3) certain reserves meet statutory requirements. (Part 2, p. 69)
+B What is the importance of reserve in business ? = Funds for expansion come from profit; financial solvency increases; contingent expenses or losses can be met; long term liabilities can be honoured; dividend can be maintained; statutory requirements are fulfilled. (Part 2, pp. 69-70)
+B State types of reserves. = (1) Revenue reserve: general reserve, specific reserve, secret reserve (2) Capital reserve. (Part 2, p. 70)
+B What is revenue reserve ? = The reserve created out of revenue profit, i.e. profit from purchase and sale of goods and other regular activities. (Part 2, p. 70)
+B What is general reserve ? = A reserve created out of profit and loss appropriation account to increase financial soundness; its purpose is not specific. Entry: Profit and loss appropriation A/c Dr. To General reserve A/c. (Part 2, p. 70)
+B What is specific reserve ? State its types. = A revenue reserve created for a specified purpose. Types: dividend equalisation fund, debenture redemption fund, investment fluctuation fund, workers accident compensation fund, sinking fund. Its balance after use is transferred to general reserve. (Part 2, pp. 70-71)
+B What is dividend equalisation fund ? = A reserve created to distribute dividend in a year in which profit is not sufficient, or to maintain dividend in a year of loss. (Part 2, p. 71)
+B What is sinking fund ? = A reserve created out of profit for payment of long term debt, regular payment of interest or purchase of fixed assets, e.g. depreciation fund, debenture redemption reserve. (Part 2, p. 71)
+B What is secret reserve ? = A reserve created without showing in profit and loss account to strengthen the financial position; its existence and amount are not shown in the balance sheet. It is also called internal reserve. (Part 2, p. 71)
+B How is the secret reserve created ? = (1) More provision for depreciation (2) undervaluing closing stock (3) more provision for bad debts and contingencies (4) recording capital expenditure in profit and loss account (5) showing contingent liability as actual liability (6) showing more expenses than actual. (Part 2, p. 71)
+B What is capital reserve ? = The reserve created out of capital profit which cannot be used for distribution of dividend. (Part 2, p. 71)
+B Give four illustrations (sources) of capital reserve. = Profit on sale of fixed assets and investments; profit on revaluation of fixed assets; premium on issue of shares or debentures; balance of share forfeiture account after reissue (also pre-incorporation profit, capital redemption reserve, profit on redemption of debentures at discount). (Part 2, pp. 71-72)
+B State the uses of capital reserve. = (1) To write off loss on sale of fixed assets (2) to write off intangible assets like goodwill and fictitious assets like preliminary expenses (3) for bonus shares, if the Articles of Association allow. (Part 2, p. 72)
+B Which reserve is used to write off loss on sale of fixed assets ? = Capital reserve. (Part 2, p. 72)
+B What is reserve fund ? = When the amount of general reserve is invested outside the business, in securities easily converted into cash, it is known as reserve fund. (Part 2, p. 72)
+B Distinguish between general reserve and provision. = General reserve: to increase financial soundness, from profit and loss appropriation account, voluntary and only when there is profit, usable for any purpose and for dividend, shown under Reserves and Surplus. Provision: for known probable liability or loss, from profit and loss account, made even in loss, used only for its purpose, not for dividend. (Part 2, pp. 72-73)
+B Distinguish between general reserve and capital reserve. = General reserve comes from profit and loss appropriation account and can be used for any purpose, dividend and bonus shares. Capital reserve arises out of capital profit, writes off capital losses and fictitious assets, and generally cannot be used for dividend or bonus shares. (Part 2, p. 73)
+B Bad debts reserve: reserve or provision ? = Provision. (Part 2, p. 68)
+B Debenture redemption fund: reserve or provision ? = Reserve (specific reserve). (Part 2, p. 70)
+B Workers profit sharing fund: reserve or provision ? = Provision. (Part 2, p. 68)
+B Dividend equalisation fund: reserve or provision ? = Reserve (specific reserve). (Part 2, p. 70)
+CH 15 | Bills of Exchange | 75 | 2
+T * Bill of exchange: definition, characteristics and parties
+T * Promissory note: definition, characteristics and parties
+T * Difference between bill of exchange and promissory note
+T Bills receivable and bills payable
+T * Term of bill, due date and days of grace
+T * Disposal of a bill; dishonour, noting and insolvency
+T Renewal of bill and accommodation bill
+Q#1 Generally, who writes (draws) a bill ? | Debtor | Creditor | Government | Bank | b
+Q#2 Generally, who accepts a bill ? | Debtor | Government | Creditor | Bank | a
+Q#3 Who writes (draws) a promissory note ? | Insurance Company | Creditor | Debtor | Government | c
+Q#4 In order to facilitate the payment of money in the transaction of bill, .......... days of grace are allowed. | Four | One | Three | Two | c
+Q#5 Before the date of maturity of a bill, from whom is it discounted by the drawer of a bill ? | Debtor | State government | Central government | Bank | d
+Q#6 Bill is an instrument under which act ? | Indian Company Act, 2013 | Partnership Act, 1932 | Indian Contract Act, 1872 | Negotiable Instrument Act, 1881 | d
+Q#7 When the court declares a person as an insolvent, it also appoints an officer for the collection of assets and payment to creditors, who is known as the .......... | Receiver | Government advocate | Wellknown advocate | Notary | a
+Q#8 Renewal of a bill means .......... | Old bill is being written again in good handwriting | New revenue stamp is affixed on old bill | New bill with new period is drawn against old bill | Bill is sent by e-mail against old bill | c
+B Define a bill. = "A bill of exchange is an instrument in writing containing an unconditional order, signed by the drawer, directing a certain person to pay a certain sum of money only at a specified time to a certain person or according to his order or to the holder of the instrument." (Indian Negotiable Instruments Act, 1881) (Part 2, p. 75)
+B What is the other name of bill of exchange ? = Letter of exchange. (Part 2, p. 75)
+B State the characteristics of a bill of exchange. = In writing; unconditional order; addressed to a specific person; acceptor and receiver are separate, specific persons; order to pay Indian money only; definite amount; clear date; definite duration; signed by the drawer; revenue stamp; payable on demand or after specified time; operative only after acceptance. (Part 2, p. 76)
+B How many parties are there in a bill ? = Three: drawer, acceptor and payee. When drawer and payee are the same, there are only two. (Part 2, p. 76)
+B Define a promissory note. = "A promissory note is an instrument in writing containing an unconditional undertaking, signed by the drawer to pay a certain sum of money only at a specified time to a certain person or according to his order or to the holder of the instrument." (Part 2, p. 77)
+B State the characteristics of a promissory note. = In writing; certain amount; definite and clear; promise to pay money only; unconditional promise; signed by the drawer; period and date stated; revenue stamp; can be drawn jointly by more than one person. (Part 2, p. 77)
+B How many parties are there in a promissory note ? = Two: the drawer or maker (generally the debtor) and the payee (generally the creditor or holder). (Part 2, p. 78)
+B Explain the difference between bill of exchange and promissory note. = Bill: an unconditional order, drawn by creditor on debtor, three parties, needs acceptance, three days of grace, notice needed on dishonour, accommodation bills possible. Promissory note: an unconditional promise, made by debtor, two parties, no acceptance needed, no days of grace, no notice of dishonour, no accommodation notes; only the RBI can issue one payable to bearer on demand. (Part 2, pp. 78-79)
+B What is bills receivable and bills payable ? = A bill is a bill receivable for the drawer (creditor), a current asset, and a bill payable for the acceptor (debtor), a current liability. (Part 2, pp. 79-80)
+B What is the term of bill ? = The period allowed by the drawer to the acceptor for payment, e.g. two months bill, three months bill. (Part 2, p. 80)
+B What is the maturity date of a bill ? = The date found by adding the period of the bill to the date of drawing; three days of grace are added to it. (Part 2, p. 80)
+B What are the days of grace ? = Three additional days added to the due date to facilitate payment of the bill. (Part 2, p. 80)
+B What if the maturity date of a bill falls on a public holiday ? = The preceding day is considered the maturity date. (Part 2, p. 80)
+B What is bill at sight ? = A bill whose amount the acceptor must pay immediately whenever the holder demands; a bill with no payment period stated is also a bill at sight. (Part 2, p. 81)
+B What is bill after date ? = A bill whose amount is payable after a definite or stipulated period. (Part 2, p. 81)
+B Explain the four alternatives of the disposal or use of a bill. = (a) Keep it till maturity and collect the money (b) discount it with a bank or shroff before maturity (c) endorse it in favour of a creditor (d) send it to a bank or shroff for collection. (Part 2, pp. 81-82)
+B What is discount of bills ? = The amount the bank or shroff deducts from the bill amount when discounting it before maturity; it is income for the bank. (Part 2, pp. 81-82)
+B What is endorsement ? = Transferring a bill by writing details on its back and signing it, e.g. in favour of a creditor, who then collects the money on maturity. (Part 2, p. 82)
+B What is dishonour of a bill ? = When on the maturity date the acceptor is not in a position to pay, does not want to pay, or does not pay for any other reason, the bill is dishonoured. (Part 2, p. 88)
+B Is noting of dishonour compulsory ? = Not compulsory but essential and advisable; in foreign trade it is compulsory. (Part 2, p. 88)
+B What are noting charges ? = The fee charged by the notary for noting a dishonoured bill; the final legal responsibility to pay it is the acceptor's. (Part 2, p. 89)
+B Write a short note on insolvency of the acceptor of a bill. = If the acceptor is declared insolvent, the bill is treated as dishonoured on that date. The court appoints a receiver who sells the assets and pays creditors proportionately (dividend); the amount not received is written off as bad debts. (Part 2, p. 94)
+B What is renewal of a bill ? Which points are considered in that ? = When a new bill for an extended period is given in exchange of an old bill. Points: (1) cancel the old bill treating it as dishonoured (2) calculate and record interest for the extra period (3) record acceptance of the new bill. (Part 2, p. 95)
+B Write a short note on accommodation bill. = A bill drawn and accepted without a debtor-creditor relationship, by traders with credit and prestige, to meet each other's short term financial needs; it is discounted with a bank and the acceptor pays on maturity. (Part 2, p. 98)
+CH 16 | Financial Statements of Business Organisations | 106 | 2
+T * Financial statements: meaning, objectives and importance
+T * Trading account: items and closing entries
+T * Profit and loss account: items and closing entries
+T Types of profit: gross, operating and net profit
+T * Balance sheet; comparison with trial balance
+T * Adjustments
+Q#1 Debit balance of Trading Account means .......... | Gross Profit | Gross Loss | Net Profit | Net Loss | b
+Q#2 Credit balance of Profit & Loss Account means .......... | Gross Profit | Gross Loss | Net Profit | Net Loss | c
+Q#3 Which balance of the following balances of trial balance is shown in the Profit & Loss Account ? | Salary-Wages | Wages-Salary | Outstanding Salary-Wages | Outstanding Wages-Salary | a
+Q#4 Where is closing stock of stationery of Trial Balance shown ? | Debit side of Trading Account | Credit side of Profit & Loss Account | Deducted from stationery expense in Profit & Loss account | Assets side of Balance-sheet | d
+Q#5 Where is provident fund interest of trial balance shown ? | Credit side of Profit & Loss Account | Debit side of Profit & Loss Account | Added in provident fund investment on asset side of balance sheet | Added in provident fund on liabilities side of balance sheet | d
+Q#6 At which price is closing stock shown in the final accounts ? | Original Cost | Cost Price | Market Price | Cost price or market price whichever is lower | d
+Q#7 Adjusted purchase means .......... | Purchase + purchase expenses | Purchase - Purchase return | Opening stock + purchase - closing stock | Opening stock + purchase - purchase return - closing stock | d
+Q#8 .......... shows the financial-economic position of the business. | Trial Balance | Trading Account | Profit & Loss Account | Balance-sheet | d
+Q#9 If bad debt reserve is given only in Trial Balance then where would its effect appear in final accounts ? | Debit side of Profit & Loss Account | Credit side of Profit & Loss Account | Deducted from debtors, from assets side of balance sheet | Added in assets side of debtors in balance sheet | c
+Q#10 If goods are destroyed by fire and the insurance company accepted a claim of full amount, where would its effect appear in final accounts ? | Only on credit side of Trading Account | Debit side of Trading Account (deducted from purchase) and debit side of Profit & Loss Account | Debit side of Trading Account (deducted from purchase) and assets side of Balance Sheet | Credit side of Trading Account, debit side of Profit & Loss Account and assets side of Balance sheet | c
+# Q11 left out: it asks where depreciation shown in the trial balance appears "in the balance sheet", but the Answers page gives (a) "Debit side of Profit & Loss Account", which is not a balance sheet item.
+B What are financial statements ? = Financial statements are organised summaries of detailed information about the financial position of an enterprise: trading and profit and loss account, and balance sheet. (Part 2, p. 106)
+B State the objectives of financial statements. = (1) To know gross profit or gross loss (trading account) (2) to know net profit or net loss (profit and loss account) (3) to know the financial position (balance sheet) (4) legal requirements. (Part 2, pp. 106-107)
+B State the importance of financial statements. = They give information to short-term and long-term creditors, present and potential investors, management, employees, tax authorities, customers, government, researchers and the public. (Part 2, pp. 107-108)
+B What are closing entries ? = Journal entries passed to close accounts related to trading account and profit and loss account and transfer them to these accounts. (Part 2, pp. 108, 111)
+B What is Trading Account ? = A financial statement which shows the result of buying and selling of goods and services during an accounting period; prepared to know gross profit or gross loss. (Part 2, p. 109)
+B What items are shown on the debit side of trading account ? = Opening stock, purchases less purchase returns, expenses relating to purchase (wages, carriage inward, railway freight etc.) and expenses relating to production. (Part 2, p. 109)
+B What items are shown on the credit side of trading account ? = Sales less sales returns, and closing stock; goods going out other than sales are now deducted from purchases. (Part 2, p. 109)
+B What is Demurrage ? = The amount of penalty payable on late removal of goods from the railway or port is called demurrage. (Part 2, p. 110)
+B What is Wharfage ? = The amount of difference payable when less freight is calculated from the place of goods consigned is called wharfage. (Part 2, p. 111)
+B What is Darmayo ? = Monthly salary or wages. (Part 2, p. 110)
+B What are Kharajat expenses ? = Wages or expenses incurred on goods due to wastage. (Part 2, p. 111)
+B What is Profit and Loss Account ? = After gross profit or loss is known from trading account, the account prepared to find net profit or net loss after considering other income and expenses. (Part 2, p. 114)
+B Explain the objective of Profit & Loss Account. = To ascertain the net profit or net loss incurred during the accounting period. (Part 2, p. 114)
+B Explain the difference between Trading Account and Profit & Loss Account. = Trading account finds gross profit or loss, shows stock, purchases, sales and direct expenses, its balance goes to profit and loss account, and it is not compulsory. Profit and loss account finds net profit or loss, shows indirect expenses and other incomes, its balance goes to capital account, and it is compulsory. (Part 2, p. 118)
+B Explain the meaning of Gross Profit, Operating Profit and Net Profit. = Gross profit: excess of sales over cost of goods sold (credit balance of trading account). Operating profit: gross profit minus operating expenses. Net profit: excess of all incomes over all expenses (credit balance of profit and loss account). (Part 2, pp. 118-119)
+B What are operating expenses ? = General administrative expenses + selling-distribution expenses + depreciation; also called managerial expenses. (Part 2, p. 119)
+B Explain the objectives of Balance sheet. = To show the financial position of a business. (Part 2, p. 123)
+B What are current liabilities ? = Liabilities payable within 12 months from the date of the balance sheet, e.g. creditors, bills payable, outstanding expenses. (Part 2, p. 123)
+B What are non-current liabilities ? = Liabilities not payable within 12 months from the date of balance sheet, e.g. long term bank loan, debentures. (Part 2, p. 123)
+B What are the two forms of presenting a Balance Sheet ? = (1) Horizontal or 'T' form (2) Vertical or 'I' form. (Part 2, p. 127)
+B Explain the difference between Trial Balance and Balance sheet. = Trial balance shows debit and credit balances to check arithmetical accuracy, may be prepared any time, shows personal, real and nominal accounts, is not compulsory and has no adjustments or net profit. Balance sheet shows the financial position on a date, is prepared at year end, shows only personal and real accounts, is essential and includes adjustments and net profit or loss. (Part 2, pp. 128-129)
+B What are adjustment entries ? = Entries for financial transactions which are not recorded or wrongly recorded in accounts and need rectification, to know true and fair profit or loss and financial position. (Part 2, p. 131)
+B What are the rules for giving effect of adjustments ? = (1) Give debit and credit effect of the same amount (2) give the effect in trading account, profit and loss account and balance sheet as per the rules of debit and credit. (Part 2, p. 131)
+B What is the adjustment entry for closing stock ? = Closing Stock A/c Dr. To Trading A/c; shown on the credit side of trading account and assets side of balance sheet. (Part 2, p. 131)
+B If closing stock is shown in the trial balance, where is it shown ? = Only one effect is given, on the assets side of the balance sheet. (Part 2, p. 109)
+B If provision for doubtful debts is given only in the trial balance, how is it treated ? = It is the last year's provision; only one effect is given, deducted from debtors on the assets side of the balance sheet. (Part 2, p. 144)
+CH 17 | Conventions, Assumption, Concepts and Principles of Accounting | 201 | 2
+# MCQs 1-12 are the chapter's own fill-in-the-blank illustration; the answers are printed with it (Part 2, p. 216). Section B situation items are from Exercise 15-16, answers from the Answers page (Part 2, p. 322).
+T Need for accounting principles (GAAP)
+T * Going concern, consistency and accrual (fundamental assumptions)
+T * Accounting entity, money measurement and periodicity
+T * Full disclosure, materiality and prudence
+T * Cost and dual aspect concepts
+Q#1 .......... Concept suggests that method of valuation of stock should not be changed year after year. | Materiality | Cost | Consistency | Dual Aspect | c
+Q#2 Fixed assets are depreciated based on the Principle of .......... | Materiality | Money Measurement | Accounting Entity | Going Concern | d
+Q#3 Based on .......... Concept, provision for outstanding salary for March is made in March while finalising accounts even though it is paid in April. | Accrual | Cost | Money Measurement | Dual Aspect | a
+Q#4 Based on .......... Concept, amount paid for personal travelling expenses of the proprietor is debited to his drawings account. | Materiality | Accounting Entity | Periodicity | Dual Aspect | b
+Q#5 Based on .......... Concept, no accounting entry is made for the advantage of having a team of sincere, honest and efficient employees. | Materiality | Full Disclosure | Money Measurement | Dual Aspect | c
+Q#6 Based on .......... Concept, Profit and Loss Account and Balance Sheet are prepared at the end of each accounting period. | Materiality | Cost | Money Measurement | Periodicity | d
+Q#7 When the method of providing depreciation changes, its impact on profit or loss and on the value of asset should be disclosed based on .......... Concept. | Full Disclosure | Cost | Going Concern | Dual Aspect | a
+Q#8 Pens, erasers, pads, pencils and other stationery items are grouped under one Stationery Expense Account based on .......... Concept. | Dual Aspect | Materiality | Consistency | Accounting Entity | b
+Q#9 Based on .......... Concept, provision may be made for contingent liabilities but not for contingent assets. | Materiality | Cost | Dual Aspect | Prudence or Conservatism | d
+Q#10 A factory building bought for Rs 5 crores is recorded at Rs 5 crores even though its market value rose to Rs 6 crores, based on .......... Concept. | Materiality | Dual Aspect | Consistency | Cost | d
+Q#11 The accounting equation Assets = Liabilities + Capital is based on .......... Concept. | Materiality | Cost | Dual Aspect | Consistency | c
+Q#12 The reason for valuing work in process on the basis of the cost incurred thereon is .......... Concept. | Materiality | Going Concern | Full disclosure | Accounting Entity | b
+B Explain the need for accounting principles. = To ensure uniformity in accounting and avoid divergent practices; they give accounting a theoretical and logical base. As they are widely accepted they are called Generally Accepted Accounting Principles (GAAPs). (Part 2, p. 201)
+B Give the AICPA definition of principles of accounting. = "Principles of Accounting are the general law or rule adopted or proposed as a guide to action, a settled ground or basis of conduct or practice." (Part 2, p. 201)
+B Explain the going concern concept with example. = When business is started it is assumed it will continue for a very long period. E.g. fixed assets are shown at depreciated value, not market value; prepaid expenses are shown as assets; work-in-progress is valued at cost. (Part 2, p. 202)
+B When should the going concern assumption not be followed ? = When the object of the business is achieved or will be shortly; when an industrial unit is declared sick; when the business is in severe financial crisis and likely to be liquidated; when a liquidator is appointed. (Part 2, p. 203)
+B Explain the consistency concept with example. = The same policies, procedures and methods should be followed every year so that accounts remain comparable, e.g. if stock is valued by FIFO, the same method should be followed year after year. (Part 2, p. 203)
+B Explain the accrual concept with example. = Revenue and costs are recognised as they are earned or incurred, not only when cash is received or paid, e.g. salary for March paid in April is an expense of March. (Part 2, p. 204)
+B Which three concepts are treated as fundamental accounting assumptions by ICAI ? = (1) Going concern (2) Consistency (3) Accrual. (Part 2, p. 205)
+B Explain the accounting entity concept with example. = The business is treated as having a separate existence from its owner; e.g. money withdrawn by the proprietor is debited to drawings, and capital brought in is credited to capital account. (Part 2, p. 205)
+B Explain the money measurement concept with example. = Only transactions that can be measured in money are recorded, in monetary terms; e.g. 5 chairs and 10 tables are recorded at their amount in Furniture Account. (Part 2, p. 207)
+B Explain the periodicity concept. = The life of the business is divided into specific accounting periods, at the end of each of which financial statements are prepared; it is also called accounting period concept. (Part 2, p. 207)
+B Explain the full disclosure concept. = All material information should be disclosed in the financial statements so that users can take informed decisions; nothing material should be concealed. (Part 2, p. 208)
+B Explain the materiality concept with example. = Information is shown in detail only when it is relevant and significant; e.g. small tools like hammers and nails are kept in one Loose Tools account. (Part 2, p. 209)
+B Explain the prudence concept with example. = Anticipate no profits but anticipate all losses and provide for them; e.g. closing stock is valued at cost or market price whichever is lower; provision for doubtful debts is made. (Part 2, pp. 209-210)
+B Explain the cost concept. = Transactions are recorded at their monetary cost of acquisition, not at any more or less value; if there is no cost, the transaction is not recorded. (Part 2, p. 210)
+B Explain the dual aspect concept with example. = Every transaction has a two-fold effect, from the angle of benefit received and benefit given; e.g. furniture of Rs 10,000 bought for cash: furniture comes in and cash goes out. It is the basis of double entry. (Part 2, p. 211)
+B Revenue expenses paid in advance are shown on the asset side of balance sheet. Which concept ? = Going concern concept. (Part 2, p. 322)
+B Semi finished goods are valued at cost incurred and not at realisable value. Which concept ? = Going concern concept. (Part 2, p. 322)
+B Financial statements are prepared at the end of the accounting period. Which concept ? = Periodicity concept or going concern concept. (Part 2, p. 322)
+B The same depreciation method should be followed every year. Which concept ? = Consistency concept. (Part 2, p. 322)
+B Goods purchased on credit are recorded immediately though cash is not yet paid. Which concept ? = Accrual concept. (Part 2, p. 322)
+B A partner's withdrawal is debited to his drawings account. Which concept ? = Accounting entity concept. (Part 2, p. 322)
+B No entry is recorded for the death of a key employee. Which concept ? = Money measurement concept. (Part 2, p. 322)
+B An item not exceeding one percent of revenue or Rs 1,00,000 need not be shown separately. Which concept ? = Materiality concept. (Part 2, p. 322)
+B A change in method of stock valuation and its impact is disclosed. Which concept ? = Full disclosure concept. (Part 2, p. 322)
+B Discount reserve is made on debtors but not on creditors. Which concept ? = Prudence or conservatism. (Part 2, p. 322)
+B A shop bought for Rs 10 lakhs is recorded at Rs 10 lakhs whatever the parties feel it is worth. Which concept ? = Cost concept. (Part 2, p. 322)
+B Advance received from a customer cannot be credited to sales account. Which concept ? = Accrual concept. (Part 2, p. 322)
+B Capital is shown on the liability side of the balance sheet. Which concept ? = Business entity concept. (Part 2, p. 322)
+B The owner takes goods of Rs 3000 for personal use. Where will you debit this ? = Drawings account, as per business entity concept. (Part 2, p. 322)
+B "Fixed assets are shown in the balance sheet at cost or market price whichever is less." True or false ? = False. Fixed assets are shown in the balance sheet at depreciated cost, as per going concern concept. (Part 2, p. 322)
+B According to which concept does a bank credit interest on doubtful advances to Interest Suspense Account ? = Prudence or conservatism concept. (Part 2, p. 322)
+CH 18 | Accounting Standards : Concept and Objectives | 219 | 2
+T * Meaning and concept of accounting standards
+T * Objectives and utility of accounting standards
+T Accounting standards issued by ICAI (Ind AS)
+A IASC = International Accounting Standards Committee
+A IASB = International Accounting Standards Board
+A ASB = Accounting Standards Board
+A ICAI = Institute of Chartered Accountants of India
+A IFRS = International Financial Reporting Standards
+A Ind AS = Indian Accounting Standards
+A NACAS = National Advisory Committee on Accounting Standards
+B Why are accounting standards needed ? = If different entities adopt different policies for the same accounting matter, accounts do not remain comparable; standards bring uniformity in preparation and presentation of financial statements. (Part 2, p. 219)
+B In which year was the International Accounting Standards Committee (IASC) established ? = In 1973. (Part 2, p. 219)
+B In which year was ASB set up by ICAI ? = In 1977 (on 21st April, 1977). (Part 2, p. 219)
+B For what purpose was ASB set up ? = For preparation (formulation) of accounting standards. (Part 2, p. 219)
+B Which body took over setting International Accounting Standards from 1st April, 2001 ? = International Accounting Standards Board (IASB). (Part 2, p. 219)
+B What does IASB issue ? = International Financial Reporting Standards (IFRS), to unify accounting practices worldwide. (Part 2, p. 219)
+B State the meaning of Accounting Standards. = Accounting standards are written statements of uniform accounting rules and guidelines issued by accounting bodies (like ICAI or IASB) to be followed while preparing and presenting financial statements. (Part 2, p. 219)
+B How did Kohlar describe accounting standards ? = Accounting Standards are a Code of Conduct imposed on accountants by custom, law and a professional body. (Part 2, p. 219)
+B When did the Companies (Indian Accounting Standards) Rules, 2015 come into force ? = From 1st April, 2015 (notified on 16th February, 2015). (Part 2, p. 220)
+B How is an accounting standard issued ? = The professional body identifies areas with diverse practices, issues a draft standard, invites suggestions and comments, and then issues the standard; it may be recommendatory at first and mandatory later. (Part 2, p. 220)
+B What happens in case of conflict between an accounting standard and law ? = The law shall prevail. (Part 2, p. 220)
+B State the objectives and utility of accounting standards. = (1) Uniformity in policies and practices with transparency, consistency and comparability (2) flexibility to adopt a practice with suitable disclosure (3) enhance reliability of financial statements (4) rules and guidance for preparing and presenting financial statements (5) compliance certified by auditors increases reliability. (Part 2, p. 220)
+B Which Ind AS deals with Inventories ? = Ind AS-2. (Part 2, p. 221)
+B Which Ind AS deals with Presentation of Financial Statements ? = Ind AS-1. (Part 2, p. 221)
+B Which Ind AS deals with Statement of Cash Flows ? = Ind AS-7. (Part 2, p. 221)
+B Which Ind AS deals with Property, Plant and Equipment ? = Ind AS-16. (Part 2, p. 221)
+B Which Ind AS deals with Earnings Per Share ? = Ind AS-33. (Part 2, p. 221)
+CH 19 | Introduction of Deshi Nama System | 223 | 2
+T * Characteristics of Deshi Nama system
+T * Books of accounts: Rojmel, Bethomel, Khatavahi, Peta Nondh, Aavro
+T * Terms of Deshi Nama (Shri Gharkharch, Vatav, Shah, Tasalmat, Ublek khata)
+T Kacha khata and paka khata; Utaro
+T * Havala and Havalamel; methods of determining profit or loss; Sarvaiyu
+Q#1 Which is the oldest Indian method of writing books of accounts ? | Deshi Nama System | Double Entry System | Single Entry System | Deshi Nama and Double Entry system | a
+Q#2 What is the sign used in Deshi Nama between rupees and paise while writing an amount called ? | Avro | Olayo | Utaro | Fanku Marvu | b
+Q#3 Out of following, what is called 'Sudiu' or 'Daniu' ? | Subsidiary book | Bethomel | Kachi Nondh | Rojmel | c
+Q#4 Which books in Deshi Nama are called basic or primary books ? | Aam Nondh | Karar Nondh | Khatavahi | Rojmel | d
+Q#5 Which Mel is known as Tham Mel ? | Rojmel | Jama Kharchi Mel | Bethomel | Dagina Mel | c
+Q#6 If the name of a person with whom a financial transaction has taken place is forgotten, the transaction is recorded by which name ? | Shri Tasalmat Khate | Shri Shah Khate | Shri Hatthu Khate | Shri Vatav Khate | b
+# Q7: the textbook question says "credited"; the chapter text (Part 2, p. 227) says the amount is debited to Shri Hatthu Khate instead of the creditor's account, so the verb is corrected here. The answer is the textbook's own.
+Q#7 The amount payable to a creditor of the business is sent through a person or aangadia; the amount is debited to which account instead of the creditor ? | Shri Hatthu Khate | Shri Shah Khate | Shri Desavar Khate | Shri Tasalmat Khate | a
+Q#8 When money is lent to a person for one day, the amount is known by which name ? | Ublek | Upar Tapke | Desavar | None of three | b
+Q#9 Transactions of credit purchase of goods of business are recorded in which subsidiary book ? | Jama Nondh | Udhar Nondh | Kabala Vahi | Hundi Vahi | a
+Q#10 The book kept in Deshi Nama for recording receipt and issue of goods is known by which name ? | Ankda Vahi | Sudha Vahi | Kabala Vahi | Janas Vahi | d
+Q#11 Which book is maintained by the traders of forward market to record forward transactions ? | Hundi Vahi | Kabala Vahi | Sudha Vahi | Vyaj Vahi | b
+Q#12 Havala Mel is known by which name ? | Utaro | Sarvaiyu | Rojmel | Achal Mel | d
+Q#13 Which account of the following is not a Kachu Khatu ? | Shri Ghar Kharch Khatu | Shri Pagar Khatu | Shri Vakara Khatu | Shri Commission Khatu | a
+Q#14 Which accounts are closed at the end of the year in Deshi Nama ? | Paka Khata | Kacha Khata | Milkat Khata | Personal accounts | b
+Q#15 Where is the entry of closing Kacha Khata in Deshi Nama made ? | Sudha Vahi | Jama-Kharchi Mel | Jama Vahi | Udhar Vahi | b
+Q#16 Where are the Paka Khata recorded in Deshi Nama system ? | Havala Mel | Kharid-Vakara Khata | Vatav Khata | Sarvaiyun | d
+Q#17 The difference between the credit side and the debit side of Sarvaiyun in Deshi Nama is recorded on debit side as .......... | Akhar stock | Silak-Vadhghat | Shri Purant Janse | Shri Purant Baki | d
+Q#18 In Deshi Nama system, the nature of Sarvaiya is like .......... | Utaro | Dagina Mel | Rojmel | Udhar Nondh | a
+Q#19 Which value of closing stock is taken for havala nondh of Akhar stock to calculate profit or loss at the end of the year ? | Cost price | Market price | Cost price or market price, whichever is less | Cost price or market price, whichever is more | c
+Q#20 Profit or loss of Kharid-Vakara Khata is transferred to which account while preparing final accounts by Vatav Khata method ? | Bhandol Khate | Vatav Khate | Havala Mel | Ghar-kharch Khate | b
+B By which other name is the Deshi Nama system known ? = 'Vahi Khata paddhati', because the books are known as 'Vahi'. (Part 2, p. 223)
+B State the characteristics of Deshi Nama system. = Red-cloth hard bound books; kept for Vikram Samvat year; page for pooja; use of the word 'Shri'; pages with folds (sal); left side jama, right side udhar; amount in first fold; 'Olayo' sign between rupees and paise; regional language; black ink. (Part 2, pp. 223-224)
+B Which is the jama side and which is the udhar side in Deshi Nama books ? = Of eight folds, the first four on the left are the jama (credit) side and the remaining four on the right are the udhar (debit) side. (Part 2, p. 224)
+B What is 'Olayo' ? = The sign put between the amount in rupees and paise in Deshi Nama books; many now use the equality sign (=). (Part 2, p. 224)
+B What is the rough book in Deshi Nama called ? = Small traders record on a slate or loose sheets (tanchan or tippan); big businessmen use a book termed 'Ghadiya', 'Sudiyun' or 'Daniya'. (Part 2, p. 224)
+B What is Rojmel ? = The basic or primary book of Deshi Nama, maintained every day like a journal; cash and credit transactions are recorded and the closing cash balance (Purant Baki) is found. (Part 2, p. 225)
+B By whom and when is the Bethomel kept ? = By small traders with fewer transactions, at the end of a week, fortnight or month; it is a collective Rojmel, also called 'Thammel'. (Part 2, p. 225)
+B What is Khatavahi ? = The ledger, the main book of accounts, in which accounts are opened and posted from Rojmel, Bethomel and subsidiary books. (Part 2, p. 225)
+B What is Aavro ? = A book in which transactions of Rojmel, Bethomel and subsidiary books are again recorded at the end of fifteen days or a month, prepared like Rojmel. (Part 2, p. 225)
+B What is Shri Gharkharch Khatu ? = The account to which withdrawals by the owner for personal purposes (goods, assets, cash or personal expenses) are debited. (Part 2, p. 226)
+B What is Shri Vatav Khatu ? = An account with wider meaning than discount account: cash discount, allowance, commission, loss by fire, bad debts and other losses are debited to it. (Part 2, p. 226)
+B What is Vigat Khatu ? = When more than one account is affected in one transaction, the total is recorded against Shri Vigat Khate and the affected accounts are written in sub folds below it; it is not opened in the ledger. (Part 2, p. 226)
+B What is Shah Khatu ? = When the name of the person in a transaction is forgotten (or not to be disclosed), the receipt or payment is recorded to Shri Shah Khate and later transferred to the correct account. (Part 2, p. 226)
+B When there is an expense or revenue but the name of the account is not remembered, in which account is it recorded ? = Shri Tasalmat Khate, a temporary account like the suspense account. (Part 2, p. 226)
+B What is Desavar Khatu ? = A temporary account debited with the amount given to the munim or owner going out of station for business; it is closed when he returns with details. (Part 2, p. 227)
+B What is Hatthu Khatu ? = When an amount payable to a creditor is sent through a person or aangadia, it is debited to Shri Hatthu Khate; it is closed when the creditor's receipt is received. (Part 2, p. 227)
+B What is Ublek amount ? = An amount lent for a few days to a person; it is debited to Shri Ublek Khate and 'U' is written instead of L.F. as it is not posted. (Part 2, p. 227)
+B What is Upar Tapke ? = An amount lent for one day; if not received the next day it is treated as ublek. It is also called 'Haath Uchhini'. (Part 2, p. 227)
+B Explain the meaning of 'Miti' in Deshi Nama. = Vikram Samvat, deshi month, paksh and tithi are known as Miti, e.g. Samvat 2071 na Chaitra Sud 1. (Part 2, p. 228)
+B What is 'Shri Purant Baki' ? = The closing cash balance of Rojmel or Bethomel; if it tallies with actual cash it is called 'Mel Malyo'. (Part 2, p. 231)
+B What is 'Kabulat' and 'Havalo' ? = Kabulat: agreeing to pay a creditor's amount to another person, or to accept an amount from another person instead of a debtor. Havalo: an instruction or order given for such a transfer. (Part 2, p. 229)
+B What is 'Sankaliyu' or 'Panotri' ? = The table of contents page in Khatavahi giving the name of each account and its page number. (Part 2, p. 241)
+B What is Fanku Marvu ? = Marking the sign '(0)' below the amount in Rojmel, Bethomel or Petanondh to show that posting is done. (Part 2, p. 242)
+B What is Khatanu Sandhan ? = Carrying forward an account to another blank page in Khatavahi when its page is fully used. (Part 2, p. 242)
+B What is Bethi Khatavahi ? = A khatavahi kept by businessmen with fewer transactions containing only personal (debtors and creditors) accounts, also called Thham Khatavahi. (Part 2, p. 243)
+B What are kacha khata ? = Accounts of purchase and sale of goods and of incomes and expenses; they are closed at the end of the year. (Part 2, p. 244)
+B What are paka khata ? = Accounts of persons and assets (personal and real accounts); they are not closed at year end and their balances, 'Baki Deva' (credit) or 'Baki Lena' (debit), are carried forward. (Part 2, p. 244)
+B What is Mand Chhod Mel ? = Another name of Havalamel, also known as Jama Kharchimel or Achal mel, in which havala nondh are recorded. (Part 2, p. 246)
+B Which two methods are prevalent in Deshi Nama for calculating profit or loss ? = (1) By Kharid-Vakara Khata (2) By Vatav Khata. (Part 2, p. 249)
+B What is Sarvaiyu ? = The statement showing the financial position of the business on a particular day, of assets, liabilities and bhandol; it is a statement and not an account. (Part 2, p. 251)
+CH 20 | Accounts of Non-Trading Concerns | 255 | 2
+T * Meaning and characteristics of non-trading concerns
+T Difference between trading and non-trading concerns
+T * Classification of incomes and expenses (capital, revenue, deferred revenue)
+T Special issues: capital fund, specific funds, legacy, subscription
+T * Receipt-payment account and income-expenditure account
+Q#1 What kind of concern has not the aim of profit generation but undertakes activity of welfare and provides service to members ? | Company | Government | Trading | Non-trading | d
+Q#2 Receipt-Payment Account is similar to .......... Account, while Income-Expenditure Account is similar to .......... Account. | Profit and Loss, Cash | Balance Sheet, Profit and Loss | Profit and Loss, Balance Sheet | Cash, Profit and Loss | d
+Q#3 Where are the capital type expenses disclosed ? | Asset side of balance sheet | Liability side of balance sheet | Debit side of Income-Expenditure A/c | Debit side of Receipt-Payment A/c | a
+Q#4 A significant expense of painting work is a .......... kind of expense. | Revenue Expense | Capital Expense | Deferred Revenue Expense | Administration Expense | c
+Q#5 Where is capitalised income recorded ? | Debit side of Income-Expenditure Account | Credit side of Income-Expenditure Account | Added to Capital fund in balance sheet | Deducted from capital fund in balance sheet | c
+Q#6 What is the credit balance of Income-Expenditure Account ? | Excess of income over expenditure | Excess of expenditure over income | Opening cash / bank balance | Closing cash / bank balance | a
+Q#7 In which account will interest on investments of permanent fund be recorded ? | Added to permanent fund in Balance Sheet | Added to capital fund in balance sheet | Added to investments of permanent fund in balance sheet | Recorded on the credit side of the Income-Expenditure Account | d
+Q#8 Where will the prizes distribution be recorded ? | Debited to Income-Expenditure Account | Debited to Receipt-Payment Account | Deducted from prize fund in Balance Sheet | Deducted from prize fund investments in Balance Sheet | c
+Q#9 The credit balance of receipt and payment account of a non-trading concern is .......... | Bank balance | Cash balance | Bank overdraft | Excess of income over expenditure | c
+Q#10 The accounting treatment of depreciation is not recorded in .......... | Receipt-payment account | Income-Expenditure account | Balance sheet | All of the above three | a
+B What is a non-trading concern ? Give its illustrations. = Concerns whose aim is not profit but social service, welfare of members, academic, sports or cultural activities, e.g. sports clubs, Rotary-Lions clubs, chambers of commerce, public hospitals, libraries, educational institutes, orphanages, religious organisations. (Part 2, p. 255)
+B State the characteristics of non-trading concerns. = Service objective; no trading account; income-expenditure account instead of profit and loss account; receipt-payment account; balance sheet; capital called capital fund or permanent fund; main income is subscription. (Part 2, pp. 255-256)
+B Which are the main methods of maintaining accounts ? = (1) Mercantile system, which considers outstanding and prepaid items (2) cash system, which considers only cash incomes and expenses. (Part 2, p. 256)
+B What is mainly prepared in the accounts of a non-trading concern ? = (1) Receipt and payment account (2) income and expenditure account (3) balance sheet. (Part 2, p. 256)
+B What is the capital of a non-trading concern called ? = Capital fund or permanent fund. (Part 2, p. 256)
+B Distinguish between accounts of a trading concern and a non-trading concern. = Trading: profit objective, trading and profit and loss account, result is net profit or loss, main income from sales, capital, cash book. Non-trading: service objective, no trading account, income-expenditure account, result is excess of income or expenditure, main income subscription, capital fund, receipt-payment account. (Part 2, p. 257)
+B What is capital income ? = Income which is not regular and whose benefit is available for a long period, e.g. donation for a specific purpose, legacy, life membership fees; it is capitalised. (Part 2, p. 257)
+B What kind of income is regularly received and arises from routine activities ? = Revenue income, e.g. annual subscription, fees, interest on investments, sale of old newspapers, lockers rent, government aid. (Part 2, pp. 257-258)
+B Distinguish between capital income and revenue income. = Capital income is not regular, gives long term funds, is shown on the liability side of balance sheet and carried forward. Revenue income is regular, from routine activities, shown on the credit side of income-expenditure account. (Part 2, p. 258)
+B What is capital expense ? = Expense not incurred regularly, whose benefit lasts long, by which fixed assets are acquired, e.g. land, building, library books, X-ray machines; shown on the asset side of balance sheet. (Part 2, p. 258)
+B What is revenue expense ? = Expense incurred regularly to run routine activities, whose benefit is for the year only, e.g. salary, rent, postage, stationery, repairs, depreciation. (Part 2, p. 258)
+B What is deferred revenue expense ? = An expense whose benefit is available for subsequent years too, so it is written off proportionately; the written-off part is debited to income-expenditure account and the rest shown on the asset side, e.g. building colour work, ground levelling. (Part 2, p. 259)
+B What is capital fund or permanent fund ? = Capital income (except special funds) is added to it; excess of income over expenditure is added and excess of expenditure is deducted from it. (Part 2, p. 259)
+B Write a short note on specific purpose fund. = Donation received for a specific purpose is used only for that purpose; it is not added to capital fund but shown separately on the liability side, e.g. prize fund, building fund; expenses on it are deducted from the fund. (Part 2, p. 260)
+B What is legacy ? Where is it recorded ? = Assets given by individuals through a will; it is capital income added to the capital fund. (Part 2, p. 260)
+B In which account are only cash transactions recorded ? = Receipt-payment account. (Part 2, p. 262)
+B What is receipt-payment account ? = A summary of cash transactions (cash and cheque receipts and payments) of a non-trading concern during the year; its form is like a cash book. (Part 2, p. 262)
+B Write the points to be considered for the preparation of receipt-payment account. = Opening cash and bank balance on the debit side (overdraft on credit side); all receipts on the debit side and all payments on the credit side; receipts and payments of any year are included; the closing balance shows cash and bank balance. (Part 2, p. 262)
+B What is income-expenditure account ? = The account prepared at the end of the period to know the result of a non-trading concern; revenue expenses of the current year on the debit side and revenue incomes on the credit side; it is like a profit and loss account. (Part 2, p. 264)
+B What is the debit balance of income-expenditure account called ? = Excess of expenditure over income (deficit). (Part 2, p. 265)
+B Distinguish between receipt-payment account and income-expenditure account. = Receipt-payment: summary of cash, like cash account, has opening and closing cash or bank balances, shows receipts and payments. Income-expenditure: shows the result, like profit and loss account, no opening balance, closing balance is excess of income or expenditure, shows revenue items only. (Part 2, p. 265)
+CH 21 | Accounts from Incomplete Records | 295 | 2
+T * Single entry system: meaning, characteristics, uses and limitations
+T * Difference between single entry and double entry system
+T * Statement of affairs; difference from balance sheet
+T Capital comparison method of finding profit or loss
+Q#1 Normally who uses single entry accounting methods ? | Businessmen | Small retailers | Public companies | Government companies | b
+Q#2 Which statement is prepared to find out opening capital in single entry system ? | Trading account | Statement of affairs | Statement of profit-loss | Statement of stock | b
+Q#3 Under single entry system .......... | Only one effect for all transactions | Two effects for all transactions | No effect for any transaction | Only one effect for some transactions and two effects for the remaining transactions | d
+Q#4 What should be prepared to find capital in capital comparison method ? | Statement of Profit/Loss | Statement of affairs | Statement of goods for business | Balance sheet | b
+Q#5 Single entry system is also called .......... | Accounts from complete records | Accounts from incomplete records | Double entry accounting system | Independent accounting system | b
+B What is single entry system ? = Small traders keep only a cash book and ledger and record cash and personal account transactions; only one effect is given to some transactions, so it is called single entry system. It is not an independent method of keeping accounts. (Part 2, p. 295)
+B Why are such accounts called accounts from incomplete records ? = Small traders do not give double entry effect to every transaction; their books are in incomplete form. (Part 2, p. 295)
+B Give the characteristics of single entry system. = Double entry principle followed where two effects are given; used by small retailers; personal accounts kept; books as per requirement; no uniformity; incomplete records; no entry for internal transactions like depreciation and interest on capital. (Part 2, pp. 295-296)
+B Describe the uses of single entry system. = (1) Useful for small traders with limited objects (2) less expensive and less time (3) limited books are needed. (Part 2, p. 296)
+B Discuss the limitations of single entry system. = Trial balance cannot be prepared; profit or loss cannot be ascertained; final accounts cannot be prepared; difficulty in decisions; more possibility of errors, fraud or manipulation; no accurate information. (Part 2, p. 296)
+B How does single entry system differ from double entry system ? = Single entry: not every transaction has two effects, mainly personal accounts, no trial balance, true profit and financial position not known, not reliable for banks or tax authorities. Double entry: two effects for every transaction, all accounts, trial balance possible, correct profit and true and fair view, reliable. (Part 2, p. 297)
+B What are the two methods of finding profit or loss under single entry ? = (1) Statement of affairs or capital comparison method (2) conversion of single entry into double entry. (Part 2, p. 298)
+B Which capitals are compared in capital comparison method ? = Opening capital and closing capital: if closing capital is more, the difference is profit; if less, it is loss. (Part 2, p. 298)
+B What is statement of affairs ? = A statement like a balance sheet with liabilities on the left and assets on the right; the difference after deducting all liabilities (excluding capital) from total assets is the capital. (Part 2, p. 298)
+B Explain the difference between statement of affairs and balance sheet. = Statement of affairs is prepared from incomplete records and estimates, without trial balance, does not give a clear or reliable picture. Balance sheet is prepared from complete double entry records after a trial balance and shows a true and fair, reliable view. (Part 2, pp. 298-299)
+B State the steps to find profit or loss by capital comparison method. = (1) Prepare opening statement of affairs for opening capital (2) prepare closing statement of affairs for closing capital (3) prepare statement showing profit or loss with adjustments (4) prepare balance sheet. (Part 2, p. 299)
+B Which items are added to and deducted from closing capital in the statement showing profit or loss ? = Added: cash and goods withdrawn and personal expenses paid from business (drawings). Deducted: opening capital and additional capital brought during the year. (Part 2, p. 300)
+B How is interest on additional capital calculated ? = From the date the capital is brought into the business; interest on opening capital is for the whole year. (Part 2, p. 300)
+CH 22 | Computers and Accounting | 312 | 2
+# The textbook gives no MCQ exercise or answer key for this chapter, so it has Section B only.
+T * Components and features of computerised accounting system
+T * Accounting software: readymade, customised and tailor-made
+T * Advantages and limitations of computerised accounting
+T Accounting information system (AIS)
+T * Manual vs computerised accounting system
+A CPU = Central Processing Unit
+A AIS = Accounting Information System
+A MIS = Management Information System
+A TDS = Tax Deducted at Source
+B What is a computer ? = An electronic machine capable of computations, storing and analysing data and generating useful information or reports by acting on a set of instructions at phenomenal speed and accuracy. (Part 2, p. 312)
+B What are the components of a computerised accounting system ? = (1) Hardware (2) Software (3) Humanware. (Part 2, p. 312)
+B What is hardware ? = Computer components that can be physically touched, like keyboard, CPU, monitor, mouse, pen drive, printer; classified as input devices, CPU and output devices. (Part 2, p. 312)
+B Why is CPU called the brain of computer ? = It does all calculations and logical decisions and controls the activities of the machine; it has a control unit, memory unit and arithmetic and logic unit. (Part 2, p. 312)
+B What is software ? State its types. = A set of instructions that performs special tasks. Types: (1) system software, which controls the computer's operations, e.g. Windows 7 (2) application software, which performs specific functions, e.g. Tally. (Part 2, p. 313)
+B What is humanware ? = The people who work with computer and software, like programmers, data entry operators, software and hardware engineers and system analysts. (Part 2, p. 313)
+B State the features of computerised accounting system. = (1) Speed (2) accuracy (3) reliability (4) versatility (5) cleanliness (6) automation of accounting process (7) instant information and statements. (Part 2, pp. 313-314)
+B What is readymade accounting software ? = Software developed for users in general, e.g. Tally, Tata Ex, Busy, Professional Accountant; it is economical, easily available and has maximum features, but may lack features a particular user needs. (Part 2, p. 314)
+B What is customised software ? = Readymade software modified according to the need of the customer. (Part 2, p. 314)
+B How does accounting software provide facility for data exchange with other information systems ? = Information can be accessed through a web browser from anywhere, uploaded (e.g. for GST returns), sent by e-mail, and exported. (Part 2, p. 315)
+B State the advantages of computerised accounting system. = Speedy information; fewer errors; information at any place and time; different reports; easy transfer of information; more reliable information; easy uploading; lower cost; less fraud; easy legal compliance; little storage space. (Part 2, p. 316)
+B State the limitations of computerised accounting system. = Need for trained manpower; improper investment; unemployment; resistance; outdated technology; defective programmes; limitation of machines; danger of data theft and data loss; lack of decision making; chances of manipulation. (Part 2, pp. 316-317)
+B What is Accounting Information System (AIS) ? = A system of processing data of financial transactions so that useful information is available for internal decisions and to outsiders; it is a part of Management Information System (MIS). (Part 2, p. 317)
+B What reports can an accounting information system provide ? = (1) Profit and loss statement (2) balance sheet (3) debtors' report (4) creditors' report (5) other reports as per need. (Part 2, pp. 317-318)
+B Compare manual and computerised accounting system. = Manual: recording in books, manual posting, trial balance and statements prepared by hand, rectification entries needed, opening balances carried forward, more errors, groups designed manually. Computerised: recording through software, automatic posting, trial balance and statements, easy correction, opening balances stored, fewer errors, readymade groups. (Part 2, pp. 318-319)

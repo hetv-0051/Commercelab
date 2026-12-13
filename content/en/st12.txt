@@ -1,0 +1,647 @@
+# Statistics Std 12, English medium. Source: GSEB textbook Part 1 (Ch 1-4) and Part 2 (Ch 5-9).
+# CH n | title | textbook page | part
+# T topic (from the chapter's contents; "* " = asked often)   F name = formula
+# Q question | A | B | C | D | answer (textbook answer key)
+# B question = answer (from the textbook: its Answers pages, Summary, or the page shown); answers come from the Answers pages, or else the chapter's Summary / explanation (page shown)   A abbreviation = meaning
+
+CH 1 | Index Number | 1 | 1
+T Definition, meaning and characteristics of index number
+T Uses of index number
+T Base year; fixed base method and chain base method
+T Conversion of fixed base index numbers to chain base and back
+T * Laspeyre's, Paasche's and Fisher's index numbers
+T * Cost of living index number: method of total expenditure and method of family budget
+T Uses and limitations of cost of living index number
+T Purchasing power of money, real wage and rate of inflation
+F Price relative = (p₁ / p₀) × 100
+F Laspeyre's index Iₗ = (Σp₁q₀ / Σp₀q₀) × 100
+F Paasche's index Iₚ = (Σp₁q₁ / Σp₀q₁) × 100
+F Fisher's index I_F = √(Iₗ × Iₚ)
+F Family budget method: Index = ΣIW / ΣW, where I = (p₁/p₀) × 100 and W = p₀q₀
+F Chain base index = (Value in current year / Value in preceding year) × 100
+F Fixed base index = (Chain base index of current year × Fixed base index of preceding year) / 100
+F Purchasing power of money = 1 / Cost of living index × 100
+F Real wage = Wage / Cost of living index × 100
+F Rate of inflation = (I₂ − I₁) / I₁ × 100
+Q Which method is useful to compare the long term variations in the values of the variable ? | Chain base method | Laspeyre's method | Fixed base method | Paasche's method | c
+Q Which consumption is used in the calculation of Laspeyre's index number ? | Consumption of base year | Consumption of current year | Consumption of average year | Consumption of any year | a
+Q Which prices are considered in the construction of the cost of living index number ? | Market price | Wholesale price | Average price | Retail price | d
+Q Which expenditure of items is assigned as weights in the method of family budget ? | Expenditure of selected year | Average annual expenditure | Expenditure of base year | Expenditure of current year | c
+Q Which average is considered as the best average in construction of the index number ? | Harmonic mean | Arithmetic mean | Weighted mean | Geometric mean | d
+Q Which index number gives idea of the standard of living of people ? | Index number of industrial production | Quantity index number | Fisher's index number | Cost of living index number | d
+Q The price of an item increased by 4.5 times in the current year as compared to the base year. What will be the price index number ? | 45 | 450 | 550 | 350 | c
+Q If the purchasing power of money is 0.75 in the year 2016 with respect to the base year 2015 then what will be the price index number for the year 2016 ? | 750 | 175 | 133.33 | 275 | c
+Q If the cost of living index number for the people of a class is 200 for the year 2016 with respect to the year 2015, which of the following statements is true ? | There is an average 200 percent rise in the current year prices of the items consumed by that class. | There is an average 100 percent decrease in the current year prices of the items consumed by that class. | Purchasing power of money is 0.5. | The current year prices of the items consumed by that class are stable. | c
+Q If Iₚ = I_F, which of the following statements is true ? | Iₚ = 2Iₗ | I_F = Iₗ / 2 | I_F = Iₚ = Iₗ | 4I_F = Iₗ | c
+Q If the average disposable income of families of a class is ₹ 20,000 in the year 2013 and if the cost of living index number of that class for the year 2015 with the base year 2013 is 130, what should be the average disposable income of the families of this class in the year 2015 ? | ₹ 26,000 | ₹ 20,130 | ₹ 20,000 | ₹ 14,000 | a
+Q What weight is assigned as expenditure to the price relatives p₁/p₀ of the items to obtain the formula for Paasche's index number ? | p₀q₀ | p₁q₁ | p₀q₁ | p₁q₀ | c
+B What is a price relative ? = The ratio p₁/p₀ of the current year price to the base year price of an item is called the price relative of that item. (p. 3)
+B Which method is more suitable to compare the changes in a variable at two different time periods ? = The method of relative measure (ratio); the method of absolute measure (difference) is not appropriate to compare the variations in a variable. (p. 2)
+B If the quantity index number of an item for a certain year is 130, interpret it. = It indicates that there is a rise of 30 percent in the quantity of the item in that year as compared to the base year (as the book reads an index number of 120 as "an overall rise of 20 percent"). (p. 3)
+B What is a base year ? = When the price of an item is compared with the price of the same item in some specific (fixed) year of the past, then that specific year is called the base year. (Summary)
+B Write the formula for the conversion of chain base index number into fixed base index number. = Fixed base index number = (Chain base index number of current year × Fixed base index number of preceding year) / 100. (List of formulae)
+B Define the index number. = The average of the percentage change in the values of a variable associated with one or more items for the given period compared to its value in the fixed (base) period is called general index number for the group. (Summary)
+B Define the cost of living index number. = The number showing the percentage of relative changes in the cost of living of the people of a certain section of the society in the current year (period) as compared to the base year (period) is called the cost of living index number. (Summary)
+B What is weight ? = In the construction of index number, the number associated with the selected items in proportion to their importance is called weight of that item. (Summary)
+B What is implicit weight ? = The weights are included in the selection of items and they cannot be expressed numerically. This indirect method of assigning weight is called implicit weight. (Summary)
+B Name the important basic tests of index numbers. = Time reversal test and factor reversal test. (p. 21)
+B What is a chain base index number ? = For every current year, its preceding year is taken as a base year; since the base year is repeatedly changed, this method is called chain base method. (p. 10)
+B 'The price index number of oil is ₹ 500.' State whether this statement is true or false and if false, correct and rewrite it. = The statement is false. Price index number of oil is 500. (Answers)
+B Which index number is used to find the rate of inflation ? Write the formula to find the rate of inflation. = Wholesale price index number. Rate of inflation = (Wholesale price index number of current year − Wholesale price index number of previous year) / Wholesale price index number of previous year × 100. (p. 5)
+B Which index number is used in India to find the rate of dearness allowance ? = Cost of living index number; it helps to determine purchasing power of money, salary to employees, dearness allowance and bonus. (p. 5)
+B State the main difference between fixed base method and chain base method. = In the fixed base method a stable year is selected as the base year and is kept constant; in the chain base method a fixed year is not taken as the base year, and for every current year its preceding year is taken as the base year. (pp. 6, 10)
+B In which method does the base year change each year ? = Chain base method. (p. 10)
+B Which is the appropriate average for the construction of index number ? = The geometric mean, which is the best average for the construction of index number. (p. 21)
+B How should be the base year in the calculation of index number ? = The year selected as base year should be standard or normal, and it should not be from a distant past. (p. 6)
+B Which points should be considered while choosing the base year ? = The base year should be standard or normal, free from natural calamities (floods, drought, earthquake) and abnormal man-made events (war, revolt, riot, strike, agitation, political events, economic disturbance). It should not be from a distant past. An unusual base year makes the index number misleading. (p. 6)
+B State the characteristics of index number. = (1) It is free from the unit as it is a relative measure. (2) Changes in variables having different units can be compared, so it is a comparative measure. (3) It is a relative measure showing percentage change. (4) It is a special average with all the characteristics of an average. (5) The situation at two different periods can be compared by ratio with the standard (base) period. (pp. 4-5)
+B What is quantity index number ? = The measure showing the percentage relative change in the quantities of an item at different time periods is called quantity index number. (Summary)
+B What is weight in the construction of index numbers ? State the types of weight. = The number associated with the selected items in proportion to their importance is called weight of that item. There are two types of weights: (i) Implicit weights (ii) Explicit weights. (Summary)
+B Why is Fisher's index number called an ideal number ? = (1) Quantities of both base year and current year are used. (2) It satisfies both time reversal and factor reversal tests. (3) The geometric mean, the best average for index numbers, is used. (4) It is free from bias as it balances the demerits of Laspeyre's and Paasche's index numbers. (p. 21)
+B State the main difference between explicit weight and implicit weight. = Implicit weights are included in the selection of items (as per the number of varieties of items) and cannot be expressed numerically — an indirect method. Explicit weights are determined in proportion to the importance of the item (consumption, sale, production or expenditure) and are expressed numerically — a direct method. (p. 31)
+B The cost of living index number increased from 280 to 340 during a certain time period and the wage increased from ₹ 13,500 to ₹ 14,750. Find the real gain or loss of the worker. = Real wage ₹ 16,392.85 and loss to worker ₹ 1642.85 (decrease in purchasing power). (Answers)
+B The cost of living index numbers for the years 2010 to 2013 are 120, 150, 130 and 160 and the average monthly wages are ₹ 35,000, ₹ 40,000, ₹ 42,000 and ₹ 50,000 respectively. Find the real wage for each year. = Real wages ₹ 29166.67, 26666.67, 32307.69, 31250 (Answers)
+B The wholesale price index numbers for the year 2014 and 2015 are found to be 177.6 and 181.2 respectively. Find the rate of inflation using index numbers of both the years. = Rate of inflation for year 2015 : 2.03 % (Answers)
+B The percentage increase in the price relatives of three items are 315, 328 and 390 respectively. If the importance of these items has ratio 5 : 7 : 8, find the general price index number. = 449.55 (Answers)
+B If the average disposable income of family of a class is ₹ 25,000 in the year 2014 and if the cost of living index number of that class for the year 2016 with the base year 2014 is 120, estimate the average disposable income of the family of that class in the year 2016. = Average monthly disposable income = ₹ 30,000 (Answers)
+B The average monthly income of a worker was ₹ 16,000 in the year 2015 and it increased to ₹ 20,000 in the year 2016. Find the index number of income for the year 2016 in comparison to the year 2015. = Index number of income = 125 (Answers)
+B If the production of an item increased by 9/5 times in the year 2016 as compared to the base year, find the index number of production for the year 2016. = Index number of production = 280 (Answers)
+B If I_L = 221.5 and I_F = 222, find I_P. = I_P = 222.5 (Answers)
+B State the merits and limitations of fixed base method. = Merits: (1) uniformity in calculation and comparison as the base year is constant; (2) useful to compare long term changes; (3) easy to understand and compute. Limitations: (1) items with reduced usage cannot be removed; (2) selecting a normal base year is difficult; (3) not suitable for short term changes; (4) weights cannot be changed with changing quality; (5) comparison with a remote base year is not proper. (p. 10)
+B State the merits and limitations of chain base method. = Merits: (1) no problem of selecting the base year as the preceding year is the base; (2) new items can be included and items not in use removed; (3) useful in economics, trade and commerce as comparison is with the recent past. Limitations: (1) suitable only for short term comparison; (2) an error in one year's calculation continues in the succeeding year; (3) no uniformity in computation; (4) if information for a year is not available, the next year's index cannot be obtained. (p. 11)
+B Differentiate between fixed base and chain base methods. = In the fixed base method a stable normal year is kept constant as base, giving uniformity and suiting long term comparison, but the base may become remote and items cannot be changed. In the chain base method the preceding year is the base for every current year, so new items can be included and it suits short term comparison, but there is no uniformity and an error carries forward. (pp. 6, 10-11)
+B Give the meaning of cost of living index number and state the points to be considered for its construction. = It shows the percentage relative change in the cost of living of people of a certain section of the society in the current year compared to the base year. Points: (1) purpose (2) family budget inquiry (3) availability of prices of items (4) base year (5) average (6) weight. (pp. 31, Summary)
+B State the uses of cost of living index number. = (1) To measure purchasing power of money and real income (purchasing power = 1/COLI × 100; real income = income/COLI × 100). (2) To suggest changes in wage, dearness allowance, bonus. (3) Guides government on items to be controlled and kept for free trade. (4) To frame tax policies, price-regulation and fare-regulation. (5) To determine necessity of special facilities to elevate the standard of living. (p. 37)
+B State the limitations of cost of living index number. = (1) One common index for all sections of society is not possible. (2) Index of one region cannot be used for another region. (3) It cannot measure changes in cost of living of an individual. (4) Separate indices are needed for different classes and regions. (5) Expenditure depends on family size, life style, liking and habits. (6) It assumes life style does not change; so family budget inquiry is needed at regular intervals. (p. 37)
+
+CH 2 | Linear Correlation | 58 | 1
+T Meaning and definition of linear correlation; positive and negative correlation
+T Correlation coefficient
+T Scatter diagram method and its limitations
+T * Karl Pearson's product moment method
+T Properties of correlation coefficient
+T Interpretation of the value of correlation coefficient
+T * Spearman's rank correlation method (including repeated ranks)
+T Precautions in the interpretation of correlation coefficient
+F Karl Pearson's r = Cov(x, y) / (sₓ · s_y)
+F Cov(x, y) = Σ(x − x̄)(y − ȳ) / n
+F r = [nΣxy − (Σx)(Σy)] / [√(nΣx² − (Σx)²) · √(nΣy² − (Σy)²)]
+F Spearman's rank correlation r = 1 − 6Σd² / [n(n² − 1)]
+F Correction for repeated ranks = add (m³ − m)/12 to Σd² for each repeated value
+Q In context with correlation, what do you call the graph, if the points of paired observations (x, y) are shown in a graph ? | Histogram | Circle diagram | Scatter diagram | Frequency curve | c
+Q Which kind of the correlation exists if the scatter diagram of two variables X and Y shows all points on a straight line rising from left to right ? | Perfect Positive correlation | Partial Positive correlation | Perfect Negative correlation | Partial Negative correlation | a
+Q Which kind of the correlation exists if the scatter diagram of two variables X and Y shows points scattered in a band falling from left to right ? | Perfect Positive correlation | Partial Positive correlation | Perfect Negative correlation | Partial Negative correlation | d
+Q What is the value of r, if all the points plotted in a scatter diagram lie on a single line only ? | 0 | 1 or −1 | 0.5 | −0.5 | b
+Q What is the range of the correlation coefficient r ? | −1 < r < 1 | 0 to 1 | −1 ≤ r ≤ 1 | −1 to 0 | c
+Q The measurement unit of a variable 'Weight' is kg. and that of 'Height' is cm. What can you say about the measurement unit of the correlation coefficient between them ? | kg | cm | km | does not have any unit | d
+Q Which kind of the correlation can be obtained if the two variables are varying in opposite direction in constant proportion ? | Partial Positive Correlation | Perfect Negative Correlation | Perfect Positive Correlation | Partial Negative Correlation | b
+Q What does the numerator indicate in the formula for calculating the correlation coefficient by Karl Pearson's method ? | Product of variance of X and Y | Covariance of X and Y | Variance of X | Variance of Y | b
+Q Which of the following values is not possible as a value of r ? | 0.99 | −1.07 | −0.85 | 0 | b
+Q If u = (x − A)/cₓ and v = (y − B)/c_y, cₓ > 0, c_y > 0 then which of the following statement is correct ? | r(x, y) ≠ r(u, v) | r(x, y) > r(u, v) | r(x, y) = r(u, v) | r(x, y) < r(u, v) | c
+Q If r(x, y) = 0.7 then what is the value of r(x + 0.2, y + 0.2) ? | 0.7 | 0.9 | 1.1 | −0.7 | a
+Q If r(−x, y) = −0.5 then what is the value of r(x, −y) ? | 0.5 | −0.5 | 1 | 0 | b
+Q What is the value of the rank correlation coefficient if Σd² = 0 ? | 0 | −1 | 1 | 0.5 | c
+Q In the method of rank correlation, in usual notations if Rₓ = R_y for each pair of observations then what is the value of r ? | 0 | −1 | 1 | 0.1 | c
+Q In the method of rank correlation, what is the sum of differences of the ranks of two variables ? | 0 | −1 | 1 | Any real number | a
+Q In the method of rank correlation, if the ranks of two variables are exactly in reverse order then what is the value of r ? | r = 0 | r = −1 | r = 1 | r = 0.1 | b
+Q In usual notations, which term is added in Σd² for each repeated observation in the rank correlation ? | (m² − 1)/12 | (m³ − m)/12 | (6m³ − m)/12 | n(n² − 1) | b
+Q Which kind of correlation will you get between the number of units sold and its revenue at constant price ? | Perfect Positive | Partial Positive | Perfect Negative | Partial Negative | a
+B Define correlation. = If there are simultaneous changes in the values of two variables due to direct or indirect cause-effect then it is said that there is correlation between two variables. (p. 60)
+B Define correlation coefficient. = The numerical measure showing the strength of linear correlation between two variables is a correlation coefficient. (Summary)
+B Identify positive or negative correlation: the age of an adult person and life insurance premium at the time of taking an insurance under a plan. = Positive (Answers)
+B Identify positive or negative correlation: the sales and profit of last five years for a mostly accepted product of a company. = Positive (Answers)
+B Identify positive or negative correlation: the rate of inflation and the purchase power of common man of a country when income of the common man is stable. = Negative (Answers)
+B Identify positive or negative correlation: altitude and amount of Oxygen in air. = Negative (Answers)
+B What can be said about the correlation between the annual import of crude oil and the number of marriages during the same time period ? = Nonsense correlation (Answers)
+B The correlation coefficient between X and Y is 0.4. What will be the value of correlation coefficient if 5 is added in each observation of X and 10 is subtracted from each observation of Y ? = r remains unchanged due to change of origin, so r = 0.4 (Answers)
+B What is the main limitation of scatter diagram method ? = This method gives nature of correlation and some idea about strength of correlation but it does not give exact degree of relationship between two variables. (p. 66)
+B If the value of n(n² − 1) is six times the value of Σd² then what is the value of r ? = r = 0 (Answers)
+B What will be the sign of r if the value of the covariance is negative ? = Negative (Answers)
+B Explain the meaning of positive correlation with an illustration. = When the changes in the values of two correlated variables are in the same direction, the correlation between them is said to be positive. e.g. price and supply of an item, age of husband and age of wife, number of vehicles and number of accidents on a road, sale and profit of an item, rainfall and yield of crop in a region. (p. 60)
+B Explain the meaning of negative correlation with an illustration. = When the changes in the values of two correlated variables are in opposite direction, the correlation between them is said to be negative. e.g. price and demand of an item, expenditure and saving of a person, minimum day temperature and sale of woollen clothes in winter, altitude and amount of Oxygen in air. (p. 60)
+B Write the assumptions of Karl Pearson's method. = (1) There is a linear relationship between two variables. (2) There is a cause-effect relationship between two variables; correlation is meaningless if there is no such relationship. (p. 68)
+B Define : Scatter Diagram. = The values of variable X on X-axis and the values of variable Y on Y-axis are plotted on the graph by taking proper scale. The graph showing the plotted points corresponding to the pairs (x₁, y₁), (x₂, y₂), ..., (xₙ, yₙ) is called a Scatter Diagram. (p. 61)
+B What is spurious correlation ? = When r is calculated without prior knowledge about cause and effect relationship, two variables may show a high correlation (r near 1) though there cannot be a meaningful relationship between them, e.g. number of persons died in road accidents in a city and the price of Tuver Dal during the same period. Such correlation is known as nonsense or spurious correlation. (p. 100)
+B Explain the cause and effect relationship. = Simultaneous changes in two variables may be due to a cause-effect relation, e.g. rainfall is a 'cause' and yield of rice is an 'effect'; expenditure is a 'cause' and savings is the 'effect'. Sometimes both variables are mutually dependent (e.g. demand and supply), and sometimes changes are due to a third variable (e.g. sale of raincoats and rain shoes due to monsoon) — an indirect cause-effect relationship. (p. 59)
+B Explain : Perfect positive correlation = If r = 1, there is a perfect positive correlation: an increase (decrease) in the value of one variable results in an increase (decrease) in the value of the other variable in constant proportion, and all points lie on the same straight line in increasing direction in the scatter diagram. (p. 69)
+B Explain : Perfect negative correlation = If r = −1, there is a perfect negative correlation: an increase (decrease) in the value of one variable results in a decrease (increase) in the value of the other variable in constant proportion, and all points lie on the same straight line in decreasing direction in the scatter diagram. (p. 69)
+B When is it necessary to use rank correlation ? = When we deal with qualitative variables (attributes) such as beauty, honesty, skill, morality, proficiency in elocution, music, dance, which cannot be measured quantitatively but can be ranked; also preferred when there is more dispersion among the observations. (p. 85)
+B In which situation, the values of Karl Pearson's correlation coefficient and Spearman's rank correlation coefficient are equal ? = When the values of two variables are some arrangement of first n natural numbers. (p. 86)
+B Find the value of r if Cov(x, y) = 120, sₓ = 12, s_y = 15. = r = 0.67 (Answers)
+B Find the value of r if Σ(x − x̄)(y − ȳ) = −65, sₓ = 3, s_y = 4 and n = 10. = r = −0.54 (Answers)
+B For 10 pairs of observations, Σd² = 120. Find the value of the rank correlation coefficient. = r = 0.27 (Answers)
+B Write merits and limitations of scatter diagram method. = Merits: (1) simple method to know the nature of correlation; (2) less mathematical knowledge is required; (3) gives some idea about strength of correlation; (4) scatteredness of the points suggests whether the correlation is linear or not; (5) no difficulty even if some extreme observations are present. Limitation: it does not give exact degree of relationship between two variables. (p. 66)
+B Write the properties of correlation coefficient. = (1) −1 ≤ r ≤ 1. (2) r is free from unit of measurement. (3) r(x, y) = r(y, x). (4) r does not change with the change of origin and scale. (5) r(−x, y) = r(x, −y) = −r(x, y) and r(−x, −y) = r(x, y). (p. 68)
+B Write the merits and limitations of Karl Pearson's method. = Merits: (1) type and degree of relationship can be known; (2) most popular method of measuring linear correlation; (3) summarises the degree of correlation in a single number. Limitations: (1) depends on the assumption of linear relationship, otherwise interpretation will be misleading; (2) highly affected by extreme observations; (3) utmost care is required to interpret it. (p. 83)
+B Interpret r = 1, r = −1 and r = 0. = r = 1: perfect positive correlation; r = −1: perfect negative correlation; r = 0: no linear correlation (the variables are linearly uncorrelated), though there may be nonlinear correlation. (p. 69)
+B Write merits and limitations of Spearman's rank correlation method. = Merits: (1) easy to understand; (2) calculation is easier than Karl Pearson's; (3) the only method when the data is qualitative; (4) preferred when dispersion is more or extreme observations are present. Limitations: (1) loss of some information as ranks are used, so less accurate; (2) tedious to assign ranks when observations are many; (3) cannot be used for a bivariate frequency distribution. (p. 99)
+B How would you interpret partial correlation ? = If 0 < |r| < 1 there is partial (imperfect) correlation. When |r| is near 1 the relationship is close to perfect linear correlation and a reliable estimate of changes in one variable can be obtained; when |r| is near 0 the linear relation is very weak and a reliable estimate cannot be obtained. (p. 70)
+B State the necessary precautions to be taken while interpreting the value of correlation coefficient. = (1) r measures only the strength of linear relationship, gives no indication of cause and effect (beware nonsense or spurious correlation). (2) |r| may be close to 1 due to other external factors though the variables are not related. (3) r = 0 only means lack of linear correlation; there may be a nonlinear relationship. (4) The interpretation should be limited to the region, class or time period of the data. (pp. 100-101)
+
+CH 3 | Linear Regression | 116 | 1
+T Meaning of regression; linear regression model
+T Method of scatter diagram and method of least squares
+T * Fitting the regression line of Y on X and estimation
+T Regression coefficient from covariance and correlation coefficient
+T Coefficient of determination
+T Properties of regression coefficient
+T Precautions while using regression
+F Regression line of Y on X: ŷ = a + bx
+F b = b_yx = [nΣxy − (Σx)(Σy)] / [nΣx² − (Σx)²]
+F a = ȳ − b·x̄
+F b_yx = Cov(x, y) / sₓ² = r · s_y / sₓ
+F For u = (x − A)/cₓ, v = (y − B)/c_y: b_yx = b_vu × c_y / cₓ
+F Coefficient of determination = r²
+F Error e = y − ŷ
+Q Which of the following indicates the functional relation between the two variables ? | Correlation | Regression | Mean | Variance | b
+Q The best fitted line of regression can be obtained by which method ? | Least Square Method | Karl Pearson's Method | Maximum Square Method | Bowley's Method | a
+Q In usual notation, what is b_yx ? | Intercept | Dependent Variable | The approximate change in the value of Y for a unit change in the value of X. | The approximate change in the value of X for a unit change in the value of Y. | c
+Q Which of the following is correct ? | b_yx = r · sₓ / s_y | b_yx = r · s_y² / sₓ² | b_yx = Cov(x, y) / s_y² | b_yx = r · s_y / sₓ | d
+Q The regression line always passes through which point ? | (x̄, ȳ) | (0, ȳ) | (x̄, 0) | (0, 0) | a
+Q What is error e in estimation in case of line of regression of Y on X ? | y − ŷ | x̂ − ŷ | x − x̂ | ŷ − x̂ | a
+Q Which regression line is used if the sale of a commodity depends on its advertisement cost ? | Regression line of advertisement cost on sale | Regression line of advertisement cost on advertisement cost | Regression line of sales on advertisement cost | Regression line of sales on sales | c
+Q Which of the following is a regression line of Y on X ? | ŷ = a + bx + cx² | x̂ = c + by | ŷ = a + bx | ŷ = a + bx² | c
+Q For which value of the correlation coefficient (r), the regression coefficient becomes zero ? | 1 | −1 | 1/2 | 0 | d
+Q What is coefficient of determination in the study of regression for two variables ? | Product of two standard deviations | Square of correlation coefficient | Square of covariance | Product of two variances | b
+Q If the regression line is ŷ = 10 + 3x, what is the estimate of Y for X = 20 ? | 13 | 60 | 70 | 203 | c
+Q What is the value of b_yx if the regression line is 2x + 3y − 50 = 0 ? | 3/2 | −3/2 | −2/3 | 2 | c
+Q The regression line of Y on X is ŷ = 30 − 1.5x. What is the value of ŷ if x = 10 ? | 28.5 | 20 | 15 | 45 | c
+Q If u = (x − 15)/10 and v = (y − 50)/2 and b_yx = 7.5, what is the value of b_vu ? | 7.5 | 1.5 | 37.5 | 150 | c
+Q If r = 0.8, how much part of the total variation in the dependent variable can be explained by the regression model ? | 80 % | 64 % | 36 % | 20 % | b
+B Define : Linear Regression = A mathematical or functional relationship between two correlated variables which helps in estimating the value of dependent variable for some given (known) value of independent variable is called Linear Regression. (p. 118)
+B Define : Regression Coefficient = The approximate change in the value of dependent variable for a unit change in the value of independent variable. It is also known as slope of the regression line. (Summary)
+B State the Linear Regression model. = Y = α + βX + u, where Y = dependent variable, X = independent variable, α and β = constants, u = disturbance variable of the model. (p. 117)
+B What is an error in context with a regression line ? = The difference (distance parallel to Y-axis) between observed value yᵢ and the estimated value ŷᵢ is called an error in the estimation. (p. 119)
+B Give the name of a method to obtain the best fitted regression line. = The method of least squares. (p. 118)
+B The regression coefficient is independent of which transformation ? = Change of origin. (p. 125)
+B The regression coefficient is not independent of which transformation ? = Change of scale. (p. 125)
+B What is the value of error if a sample point is on the fitted line ? = Error = 0 (Answers)
+B Will the regression coefficient change if the values of both the variables are doubled with the help of transformation of scale ? = Both variables are multiplied by 2, therefore cₓ = 1/2 and c_y = 1/2. ∴ Regression coefficient will not change. (Answers)
+B If r = 0.5, sₓ = 2, s_y = 4, what is the value of b_yx ? = b_yx = 0.5 × 4/2 = 1 (Answers)
+B If a regression line is ŷ = 31.5 + 1.85x, estimate Y for X = 10. = ŷ = 50 (Answers)
+B If Y and X have the relation y = a + bx, where b > 0 then what is the value of r ? = r = 1 (Answers)
+B If y = 5 − 3x is the relation between Y and X then what is the value of r ? = r = −1 (Answers)
+B What are the constants a and b in the regression line ŷ = a + bx ? = a is the intercept of the regression line and b is the regression coefficient (slope of the regression line) of Y on X. (p. 120)
+B The fitted regression line of Y on X is ŷ = 23.2 − 1.2x and one of the observations used in fitting of the line is (6, 17). Find the error in estimating Y for X = 6. = Error e = 1 (Answers)
+B If x̄ = 30, ȳ = 20 and b = 0.6, find the intercept of the regression line of Y on X and write equation of the line. = a = 2 and ŷ = 2 + 0.6x (Answers)
+B Interpret b_yx = 5. = Because of increase of 1 unit in x, there is approximate 5 units of increase in y. (Answers)
+B If b = 1.5, r = 0.8 and standard deviation of X is 1.6, find the standard deviation of Y. = s_y = 3 (Answers)
+B If the regression coefficient of the regression line of Y on X is 0.6 and the standard deviations of X and Y are 5 and 3 respectively, find the coefficient of determination. = R² = 1 (Answers)
+B If the regression line of Y on X is ŷ = 35 + 2x and Cov(x, y) = 50, find the standard deviation of X. = sₓ = 5 (Answers)
+B For the regression line ŷ = 35 + 2x, if the value of Y is to be increased by 10 units, how many units should be increased in the value of X ? = 5 units (Answers)
+B If x̄ = 10, ȳ = 25, Σ(x − 10)(y − 25) = 120 and Σ(x − 10)² = 100, find the values of a and b for the regression line of Y on X. = b_yx = 1.2 and a = 13 (Answers)
+B If b_yx = 0.75, u = 6(x − 20) and v = 2(y − 15) for the data in the study of a regression line then find the value of b_vu. = b_vu = b_yx × cₓ/c_y = 0.75 × (1/6)/(1/2) = 0.25 (Answers)
+B Explain the statement, "There is a cause and effect relationship between two variables" by giving a suitable example. Also define independent variable and dependent variable. = Out of two variables having cause-effect relationship, the causal variable X is called the independent or explanatory variable and the effect variable Y is called the dependent or explained variable. e.g. 'advertisement cost' (X) and 'sales' (Y); 'rainfall' (X) and 'yield of rice' (Y), since yield of rice depends on rainfall. (p. 117)
+B Explain the method of scatter diagram for fitting a line of regression and state its limitation. = A scatter diagram of the n ordered pairs is drawn and a line is drawn close to almost all the points; it is the regression line of Y on X. It is an easy and quick method as no computation is required. Limitation: different persons may draw different lines and get different estimates of Y for the same X, so the method is subjective and the line is not the best fitted line. (p. 118)
+B Explain the method of least square for fitting a regression line. = The values of constants a and b of the fitted line ŷ = a + bx are obtained in such a way that the sum of the squares of the errors Σe² = Σ(yᵢ − ŷᵢ)² is minimum. The line passes as close as possible to the points of the scatter diagram; since the sum of squares of errors is minimised, the method is called the method of least squares. (p. 119)
+B State the utility of regression. = (1) A functional relation between two correlated variables can be determined. (2) It can be used to predict the unknown value of dependent variable Y from the known value of X. (3) The approximate change in Y for a unit change in X can be determined. (4) The error in the estimation can be determined. (5) It is very useful for economists, planners, businessmen, administrators, researchers, etc. (p. 125)
+B State properties of regression coefficient. Also state the point through which a regression line always passes. = (1) Correlation coefficient r and regression coefficient b are either both positive or both negative. (2) Regression coefficient is independent of change of origin but not independent of change of scale. The regression line of Y on X always passes through the point (x̄, ȳ). (p. 141)
+B Explain : coefficient of determination = It is a measure to find the reliability of an estimate obtained from the regression line. The square of the correlation coefficient between the observed values y and the estimated values ŷ is called the coefficient of determination, R² = [r(y, ŷ)]², which is the same as r². (p. 138)
+B State precautions which are necessary while using the regression. = (1) The estimate should be used only after ascertaining the linearity of regression by the coefficient of determination R². (2) The regression relation should not be used for values which are very far from the given values of the independent variable (e.g. estimating yield of wheat for heavy rain). (p. 148)
+B For two related variables X and Y, Σ(x − x̄)² = 80, Σ(x − x̄)(y − ȳ) = 60, x̄ = 8, ȳ = 10. Obtain the regression line of Y on X. = ŷ = 4 + 0.75x (Answers)
+B If x̄ = 30, ȳ = 50, r = 0.8 and the standard deviations of X and Y are 2 and 5 respectively, obtain the regression line of Y on X. = ŷ = −10 + 2x (Answers)
+B If the regression line of Y on X is ŷ = 11 + 3x and sₓ : s_y = 3 : 10, find the coefficient of determination. = R² = 0.81; 81 % of the total variation in y can be explained by the regression model. (Answers)
+B In usual notations, n = 7, Σu = 2, Σv = 25, Σu² = 160 and Σuv = 409. Obtain the regression coefficient of a regression line of Y on X and interpret it. = b_yx = 2.52, so because of increase of 1 unit in x, there is approximate 2.52 units of increase in y. (Answers)
+B If b_yx = 0.8 then find the value of b_vu for (i) u = x − 105 and v = y − 90 (ii) u = (x − 1400)/100 and v = (y − 750)/50 (iii) u = 10(x − 4.6) and v = y − 75. = (i) b_vu = 0.8 (ii) b_vu = 1.6 (iii) b_vu = 0.08 (Answers)
+B For a bivariate data with 8 observations, x̄ = 100, ȳ = 100, Σ(x − x̄)² = 130, Σ(y − ȳ)² = 145 and Σ(x − x̄)(y − ȳ) = 115. Obtain the regression line of Y on X. = ŷ = 12 + 0.88x (Answers)
+
+CH 4 | Time Series | 156 | 1
+T Meaning of time series and analysis of time series
+T * Components of time series: trend, seasonal, cyclical and random
+T Additive model of time series
+T Methods of finding trend: graphical method
+T * Method of moving averages
+T * Method of least squares (linear trend)
+T Seasonal variation and its uses
+F Additive model: yₜ = Tₜ + Sₜ + Cₜ + Rₜ
+F Linear trend: ŷ = a + bt
+F b = [nΣty − (Σt)(Σy)] / [nΣt² − (Σt)²], a = ȳ − b·t̄
+Q Which type of variations are produced in the time series variable due to seasonal component ? | Long-term | Irregular | Regular | Zero | c
+Q Which variation is shown in 'decrease in the production of a company' due to strike ? | Random | Trend | Seasonal | Cyclical | a
+Q Name the method for fitting the linear equation to find linear trend. | Graphical Method | Method of least squares | Method of moving average | Method of partial average | b
+Q How do you show the additive model of the time series ? | yₜ = Tₜ + Sₜ + Cₜ − Rₜ | yₜ = Tₜ + Sₜ + Cₜ + Rₜ | yₜ = Tₜ × Sₜ + Cₜ × Rₜ | yₜ = Sₜ + Cₜ + Rₜ | b
+Q State the independent variable of time series. | yₜ | Sₜ | t | xₜ | c
+Q Which component of the time series is impossible to predict ? | Random component | Trend | Seasonal component | Cyclical component | a
+Q Which of the following variations are due to cyclical component ? | Rise in demand during winter | Decrease in the share prices due to recession in share market | Decrease in the agricultural produce due to excessive rains | Continuously decreasing death rate | b
+Q The trend equation obtained from a time series from January 2016 to December 2016 is ŷ = 30.1 + 1.5t. Find the value of trend for April 2016. | 30.1 | 34.6 | 36.1 | 33.1 | c
+Q Which of the following fluctuations is the effect of seasonal component ? | Increase in the migration to cities from rural areas | Increasing number of vehicles on roads in a city | Increase in the number of tourists during school vacation | Increased death rate during a certain epidemic | c
+Q Which method of finding trend is best to eliminate the effect of repetitive short-term variations ? | Graphical Method | Method of least squares | Karl Pearson's method | Method of moving average | d
+B Give an example of time series having decreasing trend. = Decreasing child mortality rate in India over the years. (p. 158)
+B What is a time series ? = The data collected and arranged according to time is called Time Series. (Summary)
+B Which of the components of time series produce short-term variations ? = Short-term fluctuations are found in the time series due to seasonal component, cyclical component and random component. (Summary)
+B What is meant by analysis of time series ? = A detailed study conducted for the time series is called the analysis of time series; it is done in two stages, first to identify the various factors affecting the variable of the time series. (p. 159)
+B What is the notation to show the cyclical component of the time series ? = Cₜ (p. 161)
+B State the names of methods of measuring trend. = (1) Graphical Method (2) Method of least squares (3) Method of moving average (Summary)
+B The effect of which component indicates fluctuations repeating within one year ? = Seasonal component; the variation occurring in the time series variable almost regularly over a very short period of time is the effect of seasonal component. (p. 160)
+B State the components of time series. = (1) Long-term Component (Trend) (2) Seasonal Component (3) Cyclical Component (4) Random (Irregular) Component (Summary)
+B When is the method of moving average more useful to find trend ? = The method of moving averages is very useful to find trend by eliminating the effect of short term variations, which are usually regular and have repetitions. (p. 173)
+B The linear equation fitted using the data of 7 weeks for a variable y is ŷ = 25.1 − 1.3t. Estimate the value of y for the eighth week. = ŷ = 14.7 for eighth week (Answers)
+B Describe the additive model of time series. = The value of the variable yₜ is determined by the combined effect of trend (Tₜ), seasonal component (Sₜ), cyclical component (Cₜ) and random component (Rₜ): yₜ = Tₜ + Sₜ + Cₜ + Rₜ. Sₜ does not appear if yearly values are given. Trend is found first; the random component is found in the end as Rₜ = yₜ − (Tₜ + Sₜ + Cₜ). (p. 161)
+B What is meant by cyclical component ? = The variations occurring in the time series variable at approximately regular intervals of more than one year (usually 2 to 10 years) are the effects of cyclical component, e.g. cycles of boom and recession passing through depression, recovery, boom and recession. It is denoted by Cₜ. (p. 161)
+B How does seasonal component differ from the cyclical component ? = Seasonal variations occur almost regularly over a very short period, usually less than a year (e.g. demand of fans in summer, kites during Uttarayan); cyclical variations occur at approximately regular intervals of more than one year (2 to 10 years) and are less regular than seasonal variations (e.g. cycles of boom and recession). (pp. 160-161)
+B Explain the irregular component. = If the values in the series change due to sudden and unpredictable causes, the changes are random (irregular) variations. Their time-interval and effect are not certain; they cannot be predicted or controlled, e.g. earthquake, floods, war, strike, political upheaval. It is denoted by Rₜ. (p. 161)
+B State the limitations of graphical method. = (1) Different people may draw different curves, so uniformity is not maintained in the trend and its estimates. (2) The estimates cannot be accurate as it is not a mathematical method and the reliability of the estimates cannot be known. (p. 162)
+B Explain the meaning of moving average. = The average of the observations corresponding to the period of repetition of short-term variations is found successively (e.g. means of y₁, y₂, y₃; then y₂, y₃, y₄; and so on) and written against the centre of those values. These averages, free from short-term fluctuations, are called moving averages and indicate the trend. (p. 173)
+B Define time series. = 'A time series is a set of observations taken at specified time periods.' Usually these observations are taken at equal intervals of time. (p. 159)
+B State the merits of the method of moving average to measure trend. = (1) The effect of short-term component is eliminated to a large extent and the trend of the series is obtained. (2) The calculation is easy to understand as it is comparatively less and simple. (p. 177)
+B Describe the graphical method to measure trend. = Points are plotted by taking time t on X-axis and yₜ on Y-axis and joined in order by line segments. A smooth curve is drawn through the middle of the points by personal judgement; it shows the trend ignoring short-term fluctuations. Future estimates are obtained by extending the curve. (p. 162)
+B Explain the importance of time series. = (1) The direction and pattern of variations can be known from the past data. (2) Variations in the future can be estimated. (3) Important decisions can be taken and industrial and government policies can be framed. (4) Two or more industrialists or government institutions can make a comparative study. (p. 159)
+B State the uses of analysis of time series. = (1) To know the past situation and obtain the type and measure of the variation. (2) To estimate the value of the variable in future. (3) To take proper decisions and plan activities. (4) To carry out a comparative study at different places or time intervals. (5) To compare estimates with present values and investigate the reasons for discrepancies. (p. 159)
+B What is meant by trend of a time series ? Explain with an illustration. = The variation seen in the variable over a very long period of time (continuous increase or decrease) is the effect of trend, e.g. decreasing value of rupee in the international market, increasing usage of mobile phones, rising population, decreasing death rates. Almost constant increase or decrease is a linear trend; otherwise it is non-linear (curvi-linear). It is denoted by Tₜ. (p. 160)
+B Write a short note on seasonal component. = Variation occurring almost regularly over a very short period, usually less than a year. Effect of natural factors: seasons or weather (demand of fans, coolers in summer, woollens in winter). Effect of man-made factors: festivals, customs, habits (ornaments in marriage season, kites during Uttarayan). They are regular variations; it is denoted by Sₜ and cannot be studied from yearly values. (pp. 160-161)
+B Explain the method of fitting a linear equation to the given data using the method of least squares. = The model yₜ = α + βt + uₜ is fitted as ŷ = a + bt by the method of least squares, where b = [nΣty − (Σt)(Σy)] / [nΣt² − (Σt)²] and a = ȳ − b t̄. This is the best linear equation for the data and gives the estimate of trend for the future. (p. 165)
+B State the merits and limitations of the method of least squares. = Merits: (1) absolutely mathematical, so estimates do not change with the person; (2) trend estimates for each given value of t; (3) trend estimates for intermediate periods (e.g. t = 2.5). Limitations: (1) extensive calculations are required; (2) reliability is less if an appropriate trend curve is not fitted. (p. 165)
+B Describe the method of moving average to find trend. = The period of repetition of short-term variations is found and the average of that many observations is found successively. For 3 years, the total y₁ + y₂ + y₃ is divided by 3 and written against y₂; the next total is found by subtracting y₁ and adding y₄, and so on. These three yearly moving averages indicate the trend. (p. 173)
+B Discuss the limitations of the method of moving average. = (1) The trend is not accurate if the interval for the moving averages is not chosen correctly. (2) The estimates of trend for some initial and last time periods cannot be obtained. (3) A specific mathematical formula is not obtained for future estimates. (p. 177)
+
+CH 5 | Probability | 1 | 2
+T Random experiment and sample space
+T Events: certain, impossible, union, intersection, difference, complementary, mutually exclusive, exhaustive
+T Mathematical (classical) definition of probability
+T * Laws of addition of probability
+T * Conditional probability and independent events
+T * Law of multiplication of probability; selection with and without replacement
+T Statistical definition of probability
+F P(A) = m / n (favourable outcomes / total outcomes)
+F P(A ∪ B) = P(A) + P(B) − P(A ∩ B)
+F P(A ∪ B ∪ C) = P(A) + P(B) + P(C) − P(A∩B) − P(B∩C) − P(A∩C) + P(A∩B∩C)
+F P(A') = 1 − P(A)
+F P(A − B) = P(A) − P(A ∩ B)
+F P(A / B) = P(A ∩ B) / P(B), P(B) > 0
+F Independent events: P(A ∩ B) = P(A) × P(B)
+Q Which event is given by a special subset ϕ of the sample space U ? | Certain event | Complementary event of ϕ | Union of events U and ϕ | Impossible event | d
+Q What is the value of P(A ∩ A') for events A and A' ? | 1 | 0 | 0.5 | between 0 and 1 | b
+Q Which of the following options is true for any event of the sample space ? | P(A) < 0 | 0 ≤ P(A) ≥ 1 | 0 ≤ P(A) ≤ 1 | P(A) > 1 | c
+Q Which of the following options is not true for any two events A and B in the sample space U where A ⊂ B ? | P(A ∩ B) = P(B) | P(A ∩ B) = P(A) | P(A ∪ B) ≥ P(A) | P(B − A) = P(B) − P(A) | a
+Q What is the other name of the classical definition of probability ? | Mathematical definition | Axiomatic definition | Statistical definition | Geometric definition | a
+Q Which of the following statement for probability of elementary events H and T of random experiment of tossing a balanced coin is not true ? | P(T) = 0.5 | P(H) + P(T) = 1 | P(H ∩ T) = 0.5 | P(H) = 0.5 | c
+Q Which random experiment from the following random experiments has an infinite sample space ? | Throwing two dice | Selecting two employees from an office | To measure the life of electric bulb | Select a card from 52 cards | c
+Q If A ∪ A' = U then what type of events are A and A' ? | Independent events | Complementary events | Certain events | Impossible events | b
+Q If P(A/B) = P(A) and P(B/A) = P(B) then what type of events are A and B ? | Independent events | Complementary events | Certain events | Impossible events | a
+Q Two events A and B of a sample space are mutually exclusive. Which of the following will be equal to P(B − A) ? | P(A) | P(B) | P(A ∩ B) | P(A ∪ B) | b
+Q What is the total number of sample points in the sample space formed by throwing three six-faced balanced dice simultaneously ? | 6² | 3⁶ | 6 × 3 | 6³ | d
+Q If one number is randomly selected between 1 and 20, what is the probability that the number is a multiple of 5 ? | 1/2 | 1/6 | 1/5 | 1/3 | b
+Q If events A and B are independent, which of the following options is true ? | P(A ∩ B) = P(A) × P(B) | P(A ∪ B) = P(A) + P(B) | P(A ∪ B) = P(A) × P(B) | P(A ∩ B) = P(A) + P(B) | a
+Q What is the probability of having 5 Thursdays in the month of February in a year which is not a leap year ? | 0 | 1/7 | 2/7 | 3/7 | a
+Q If P(A) = 0.4 and P(B') = 0.3 for two independent events A and B of a sample space then state the value of P(A ∩ B). | 0.12 | 0.42 | 0.28 | 0.18 | c
+Q For two events A and B of a sample space, state the event (A ∩ B) ∪ (A ∩ B'). | ϕ | B | A | U | c
+Q According to the mathematical definition of probability, what is the probability of each outcome among the n outcomes of a random experiment ? | 0 | 1/n | 1 | can not say | b
+B Give two examples of random experiment. = Tossing a coin; throwing a die. (p. 2)
+B Define an event. = A subset of the sample space of a random experiment is called an event. (p. 5)
+B Write the sample space of a random experiment of throwing one balanced die and a balanced coin simultaneously. = The set of all possible outcomes: U = {(1, H), (2, H), (3, H), (4, H), (5, H), (6, H), (1, T), (2, T), (3, T), (4, T), (5, T), (6, T)}, n = 12. (p. 3)
+B Define conditional probability. = The probability of occurrence of event B under the condition that A occurs is called the conditional probability: P(B/A) = P(A∩B) / P(A), P(A) ≠ 0. (p. 36)
+B State the formula for the probability of occurrence of at least one event out of three events A, B and C. = P(A∪B∪C) = P(A) + P(B) + P(C) − P(A∩B) − P(A∩C) − P(B∩C) + P(A∩B∩C) (law of addition of probability, p. 27)
+B Define independent events. = If the probability of occurrence of event A does not change due to occurrence (or non-occurrence) of event B then the events A and B are called the independent events. (p. 37)
+B Write the law of multiplication of probability for two independent events A and B in a sample space. = P(A∩B) = P(A) × P(B) (MCQ 13 key)
+B Interpret P(A/B) and P(B/A). = P(A/B) is the probability of occurrence of event A under the condition that event B occurs; P(B/A) is the probability of occurrence of event B under the condition that event A occurs. (p. 36)
+B When can we say that three events A, B and C in a sample space are exhaustive ? = If the group of favourable outcomes of events of a random experiment is the sample space then the events are called exhaustive events. (Summary)
+B Arrange P(A ∪ B), P(A), P(A ∩ B), 0, P(A) + P(B) in the ascending order. = 0 ≤ P(A∩B) ≤ P(A) ≤ P(A∪B) ≤ P(A) + P(B), since probability is never negative and P(A∪B) = P(A) + P(B) − P(A∩B). (pp. 26–27)
+B Define : Random Experiment = The experiment which can be independently repeated under identical conditions and all its possible outcomes are known but which of the outcomes will appear can not be predicted with certainty before conducting the experiment is called a random experiment. (Summary)
+B Define : Sample Space = The set of all possible outcomes of a random experiment is called a sample space of that experiment. (Summary)
+B Define : Equi-probable Events = If there is no apparent reason to believe that out of one or more events of a random experiment, any one event is more or less likely to occur than the other events then the events are called equi-probable events. (Summary)
+B Define : Favourable Outcomes = If some outcomes out of all the elementary outcomes in the sample space of random experiment indicate the occurrence of a certain event A then these outcomes are called the favourable outcomes of the event A. (p. 16)
+B Define : Probability (Mathematical definition) = The number of mutually exclusive, exhaustive and equi-probable outcomes in the sample space U of a random experiment is n. If m outcomes among them are favourable for the event A then probability of event A is P(A) = m/n. (Summary)
+B Define : Probability (Statistical definition) = Suppose a random experiment is repeated n times under identical conditions. If an event A occurs in m trials then the relative frequency m/n gives the estimate of P(A); when n tends to infinity, the limiting value of m/n is called the probability of event A. (Summary)
+B Define : Impossible Event = The special subset ϕ or { } of the sample space of a random experiment is called an impossible event. It never occurs. (p. 6)
+B Define : Certain Event = The special subset U of the sample space of random experiment is called a certain event. It always occurs. (p. 6)
+B For two events A and B in a sample space, A ∩ B = ϕ and A ∪ B = U. State the values of P(A ∩ B) and P(A ∪ B). = P(A∩B) = 0, P(A∪B) = 1 (Answers)
+B If two events A and B in a sample space are independent then state the formula for P(A ∪ B). = P(A∪B) = 1 − P(A' ∩ B') = 1 − P(A') × P(B'), because A' and B' are also independent. (pp. 38, 46)
+B If A = {x | 0 < x < 1} and B = {x | 1/4 ≤ x ≤ 3} then find A ∩ B. = A∩B = {x | 1/4 ≤ x < 1} (Answers)
+B For two independent events A and B, P(A) = 0.5 and P(B) = 0.7. Find P(A' ∩ B'). = 0.15 (Answers)
+B If P(A) = 0.8 and P(A ∩ B) = 0.25, find P(A − B). = 0.55 (Answers)
+B If P(A) = 0.3 and P(A ∩ B) = 0.03, find P(B/A). = 0.1 (Answers)
+B If P(A) = P(B) = K for two mutually exclusive events A and B, find P(A ∪ B). = 2K (Answers)
+B If P(A' ∩ B) = 0.45 and A ∩ B = ϕ, find P(B). = 0.45 (Answers)
+B Two events A and B in a sample space are mutually exclusive and exhaustive. If P(A) = 1/3, find P(B). = 2/3 (Answers)
+B 2% items in a lot are defective. What is the probability that an item randomly selected from this lot is non-defective ? = 0.98 (Answers)
+B State the number of sample points in the random experiment of tossing five balanced coins. = 2⁵ = 32 (Answers)
+B State the number of sample points in the random experiment of tossing one balanced coin and two balanced dice simultaneously. = 2 × 6 × 6 = 72 (Answers)
+B Is it possible that P(A) = 0.7 and P(A ∪ B) = 0.45 for two events A and B in a sample space ? = Not possible, as P(A ∪ B) ≥ P(A) (Answers)
+B Two cards are selected one by one with replacement from 52 cards. State the number of elements in the sample space of this random experiment. = 2704 (Answers)
+B For two independent events A and B, P(B/A) = 1/2 and P(A ∩ B) = 1/5. Find P(A). = 2/5 (Answers)
+B 1998 tickets out of 2000 tickets do not have a prize. If a person randomly selects one ticket from 2000 tickets then what is the probability that the ticket selected is eligible for prize ? = 1/1000 (Answers)
+B Define : Mutually exclusive events = If two events A and B of a finite sample space U do not occur together, i.e. A ∩ B = ϕ, they are called mutually exclusive events, e.g. getting H and getting T when a coin is tossed. (p. 8)
+B Define : Union of events = The event where event A occurs or event B occurs or both A and B occur, i.e. at least one of A and B occurs, is called the union of events A and B, denoted by A ∪ B. (p. 7)
+B Define : Intersection of events = The event where events A and B occur simultaneously is called the intersection of two events A and B, denoted by A ∩ B. (p. 7)
+B Define : Difference event = The set of outcomes where event A happens but event B does not happen is called the difference of events A and B, denoted by A − B = A ∩ B' = A − (A ∩ B), i.e. only A happens. (p. 8)
+B Define : Exhaustive events = If the group of favourable outcomes of events of a random experiment is the sample space, the events are called exhaustive events; A and B are exhaustive if A ∪ B = U. (p. 9)
+B Define : Complementary event = The set of all outcomes of U which are not in the event A is called the complementary event of A, denoted by A' = U − A (non-occurrence of A). (p. 6)
+B Give the illustrations of finite and infinite sample space. = Finite: tossing a coin U = {H, T}; throwing a die U = {1, 2, 3, 4, 5, 6}. Infinite: life of electric bulbs in hours U = {L | L ≥ 0, L ∈ R}; selecting one number from natural numbers U = {1, 2, 3, ...}. (pp. 4-5)
+B Give the illustrations of impossible and certain event. = Impossible event (ϕ): getting both head and tail on a balanced coin. Certain event (U): the day next to Saturday is Sunday; the number on the upper side of a balanced die is less than 7. (p. 6)
+B State the characteristics of random experiment. = (1) It can be independently repeated under almost identical conditions. (2) All possible outcomes are known but which outcome will appear cannot be predicted before conducting the experiment. (3) It results into a certain outcome. (p. 3)
+B State the assumptions of mathematical definition of probability. = (1) The number of outcomes in the sample space is finite. (2) The number of outcomes in the sample space is known. (3) The outcomes in the sample space are equi-probable. (p. 17)
+B State the limitations of mathematical definition of probability. = Probability cannot be found by this definition if (1) there are infinite outcomes in the sample space, (2) the total number of outcomes is not known, or (3) the elementary outcomes are not equi-probable. (p. 25)
+B State the limitations of statistical definition of probability. = (1) The probability can be obtained only if n → ∞, but an infinite value of n cannot be taken in practice. (2) The probability obtained is an estimated value; the exact value cannot be known. (p. 53)
+B Explain the equiprobable events with illustration. = If there is no apparent reason to believe that any one event is more or less likely to occur than the other events, the events are equiprobable, e.g. an item randomly selected from a well-mixed lot made equally on machines M₁ and M₂ is equally likely to be from M₁ or M₂. (p. 16)
+B State the law of addition of probability for two events A and B. Write the law of addition of probability if these two events are mutually exclusive. = P(A ∪ B) = P(A) + P(B) − P(A ∩ B). If A and B are mutually exclusive, P(A ∪ B) = P(A) + P(B). (p. 27)
+B State the law of multiplication of probability for two events A and B. Write the law of multiplication of probability if these two events are independent. = P(A ∩ B) = P(A) × P(B/A), P(A) ≠ 0; P(A ∩ B) = P(B) × P(A/B), P(B) ≠ 0. If A and B are independent, P(A ∩ B) = P(A) × P(B). (p. 38)
+B State the results P(A ∩ B), P(A' ∩ B'), P(A ∩ B') and P(A' ∩ B) for two independent events A and B. = P(A ∩ B) = P(A) × P(B); P(A' ∩ B') = P(A') × P(B'); P(A ∩ B') = P(A) × P(B'); P(A' ∩ B) = P(A') × P(B). (p. 38)
+B If P(A) = 1/3, P(B) = 2/3 and P(A ∩ B) = 1/6 then find P(A' ∩ B'). = 1/6 (Answers)
+B If P(B) = 2P(A/B) = 0.4 then find P(A ∩ B). = 0.08 (Answers)
+B If the events A and B are independent and 3P(A) = 2P(B) = 0.12 then find P(A ∩ B). = 0.0024 (Answers)
+B If 5P(A) = 3P(B) = 2P(A ∪ B) = 3/2 for two events A and B then find P(A' ∪ B'). = 19/20 (Answers)
+B If P(A ∩ B) = 0.12 and P(B) = 0.3 for two independent events A and B then find P(A ∪ B). = 0.58 (Answers)
+B If A = {x | 1 < x < 3} and B = {x | 1/2 ≤ x < 2} then find A ∪ B and A ∩ B. = A ∪ B = {x | 1/2 ≤ x < 3}, A ∩ B = {x | 1 < x < 2} (Answers)
+B The probability of occurrence of at least one of the two events A and B is 1/4. The probability that event A occurs but event B does not occur is 1/5. Find the probability of event B. = 1/20 (Answers)
+B If P(B) = 3/5 and P(A' ∩ B) = 1/2, for two events A and B, find P(A/B). = 1/6 (Answers)
+B 6 persons have a passport in a group of 10 persons. If 3 persons are randomly selected from this group, find the probability that (1) all the three persons have a passport (2) two persons among them do not have a passport. = (1) 1/6 (2) 3/10 (Answers)
+B The probability that the tax-limit for income of males increases in the budget of a year is 0.66, for income of females is 0.72 and for both is 0.47. Find the probability that (1) the tax-limit increases for only one of the two (2) the tax-limit does not increase for males as well as females. = (1) 0.44 (2) 0.09 (Answers)
+B The price of petrol rises in 80% of the cases and the price of diesel rises in 77% of the cases after the rise in price of crude oil. Both rise in 68% cases. Find the probability that the price of diesel rises under the condition that there is a rise in the price of petrol. = 17/20 (Answers)
+B The probabilities for rains on Thursday, Friday and Saturday in the next week are 0.8, 0.7 and 0.6 respectively (independent). Find the probability that it rains on at least one of the three days. = 0.976 (Answers)
+B 6 LED and 4 LCD televisions are displayed in store A whereas 5 LED and 3 LCD televisions are displayed in store B. One store is randomly selected and one television is selected from it. Find the probability that it is an LCD television. = 31/80 (Answers)
+B One number is randomly selected from the natural numbers 1 to 100. Find the probability that the number selected is either a single digit number or a perfect square. = 4/25 (Answers)
+B A balanced coin is tossed thrice. If the first two tosses have resulted in tail, find the probability that tail appears on the coin in all the three trials. = 1/2 (Answers)
+B If events A, B and C are independent events and P(A) = P(B) = P(C) = p then find the value of P(A ∪ B ∪ C) in terms of p. = p(3 − 3p + p²) (Answers)
+B Of 6000 government employees, class 3 has 3600 males and 900 females and class 4 has 400 males and 1100 females. One employee is randomly selected. (1) If the employee is a male, find the probability that he belongs to class 3. (2) If the employee belongs to class 3, find the probability that he is a male. = (1) 9/10 (2) 4/5 (Answers)
+
+CH 6 | Random Variable and Discrete Probability Distribution | 63 | 2
+T Random variable: discrete and continuous
+T Discrete probability distribution and its conditions
+T * Mean and variance of a discrete random variable
+T * Binomial distribution: conditions (Bernoulli trials), probability function
+T Properties of binomial distribution: mean, variance, shape
+F Conditions: p(x) ≥ 0 and Σp(x) = 1
+F Mean E(X) = Σx·p(x)
+F Variance V(X) = E(X²) − [E(X)]², where E(X²) = Σx²·p(x)
+F Binomial: p(x) = ⁿCₓ pˣ qⁿ⁻ˣ, x = 0, 1, …, n; q = 1 − p
+F Binomial mean = np, variance = npq (variance < mean)
+Q Which variable of the following will be an illustration of discrete variable ? | Height of a student | Weight of a student | Blood Pressure of a student | Birth year of a student | d
+Q Which variable of the following will be an illustration of continuous variable ? | Number of accidents occuring at any place | Number of rainy days during a year | Maximum temperature during a day | Number of children in a family | c
+Q A random variable X assumes the values −1, 0 and 1 with respective probability 1/5, K and 1/3, where 0 < K < 1 and X does not assume any value other than these values. What will be the value of E(X) ? | 2/5 | 3/5 | 2/15 | 3/15 | c
+Q A random variable X assumes the values −2, 0 and 2 only with respective probabilities 1/5, 3/5 and K. If 0 < K < 1, what will be the value of K ? | 1/5 | 4/5 | 2/5 | 3/5 | a
+Q Mean and variance of a discrete probability distribution are 3 and 7 respectively. What will be E(X²) for this distribution ? | 10 | 4 | 40 | 16 | d
+Q For the probability distribution of a discrete random variable, E(X) = 5 and E(X²) = 35. What will be the variance of this distribution ? | 40 | 30 | 20 | 10 | d
+Q For a positively skewed binomial distribution with n = 10, which of the following values might be the value of mean ? | 5 | 3 | 9 | 7 | b
+Q For which value of x, the value of p(x) of binomial distribution with parameters n = 4 and p = 1/2 becomes maximum ? | 0 | 2 | 3 | 4 | b
+Q The binomial distribution has mean 5 and variance 10/7. What will be the type of this distribution ? | Positively skewed | Negatively skewed | Symmetric | Nothing can be said about the distribution | b
+Q Which of the following is the formula of probability of an event of not getting a success in the binomial distribution with parameters n and p ? | ⁿC₀ pⁿ q⁰ | ⁿC₀ p⁰ qⁿ | ⁿC₀ p qⁿ | ⁿC₀ pⁿ q | b
+B Define discrete random variable. = A random variable X which can assume a finite or countable infinite number of values in the set R of real numbers is called a discrete random variable. (Summary)
+B Define continuous random variable. = A random variable X which can assume any value in R, the set of real numbers or in any interval of R is called continuous random variable. (Summary)
+B Define discrete probability distribution. = If X assumes the values x₁, x₂, …, xₙ with probabilities p(xᵢ), where p(xᵢ) ≥ 0 and Σp(xᵢ) = 1, then the set of values and their probabilities is called the discrete probability distribution of the random variable X. (Summary)
+B State the formula to find mean of discrete variable. = μ = E(X) = Σ xᵢ p(xᵢ) (List of formulae)
+B State the formula to find variance of discrete variable. = σ² = V(X) = E(X²) − [E(X)]² (List of formulae)
+B Mean of a symmetrical binomial distribution is 7. Find the value of its parameter n. = 14 (Answers)
+B The parameters of a binomial distribution are 10 and 2/5. Calculate its variance. = 12/5 (Answers)
+B State the relation between the probability of success and failure in Bernoulli trials. = p + q = 1 (Answers)
+B State the relation between mean and variance of binomial distribution. = Mean > Variance (Answers)
+B The probability of failure in a binomial distribution is 0.6 and the number of trials in it is 5. Find the probability of success. = 0.4 (Answers)
+B The probability distribution of a random variable X is: X = 2, 3, 4, 5 with p(x) = 0.2, 0.3, 4C, C. Determine the value of constant C. = C = 0.1 (Answers)
+B Calculate mean of the discrete probability distribution p(x) = (x − 1)/6 for x = 2, 3 and p(x) = 1/2 for x = 4. = 10/3 (Answers)
+B The probability distribution of a random variable is p(x) = (x + 3)/10, x = −2, 1, 2. Hence calculate E(X²). = 2.8 (Answers)
+B If n = 4 for a symmetrical binomial distribution then find p(4). = 1/16 (Answers)
+B Define Bernoulli trials. = Suppose a dichotomous random experiment has two outcomes, success (S) and failure (F). If this experiment is repeated n times under identical conditions and the probability p (0 < p < 1) of getting a success at each trial is constant then such trials are called Bernoulli trials. (p. 80)
+B For a binomial distribution, if probability of success is double the probability of failure and n = 4 then find variance of the distribution. = 8/9 (Answers)
+B Find the standard deviation of the binomial distribution having n = 8 and probability of failure 2/3. = 4/3 (Answers)
+B Find parameters of the binomial distribution where mean = 4 and variance = 2. = n = 8, p = 1/2 (Answers)
+B For a binomial distribution with n = 10 and q − p = 0.6, find mean of this distribution. = 2 (Answers)
+B For a binomial distribution, standard deviation is 0.8 and probability of failure is 2/3, find the mean of this distribution. = 0.96 (Answers)
+B The probability distribution of X is p(x) = K(x − 1) for x = 2, 3; K for x = 4; K(6 − x) for x = 5. Find the value of constant K and the probability that X assumes even numbers. = K = 1/5; probability of even numbers = 2/5 (Answers)
+B The probability distribution of a random variable X is p(x) = C(x² + x), x = −2, 1, 2. Find the value of C and show that p(2) = 3p(−2). = C = 1/10 (Answers)
+B The distribution of a random variable X is p(x) = K · ⁵Pₓ, x = 0, 1, 2, 3, 4, 5. Find constant K and mean of this distribution. = K = 1/326, Mean = 1305/326 (Answers)
+B What is discrete probability distribution ? State its properties. = If a random variable X assumes values x₁, x₂, ..., xₙ with probabilities p(xᵢ) such that p(xᵢ) ≥ 0 and Σp(xᵢ) = 1, then the set of values and their probabilities is called the discrete probability distribution of X. Properties: 0 ≤ p(xᵢ) ≤ 1, i = 1, 2, ..., n and Σp(xᵢ) = 1. (p. 68)
+B State properties of binomial distribution. = (1) It is a discrete distribution. (2) Its parameters are n and p. (3) Mean = np. (4) Variance = npq, standard deviation = √(npq). (5) Mean is always greater than variance. (6) If p < 1/2 skewness is positive. (7) If p = 1/2 the distribution is symmetric. (8) If p > 1/2 skewness is negative. (p. 81)
+B The probability that Ramesh will fail in hitting the target is 2/5. If he is given 3 trials, find the probability that he hits the target successfully in 2 trials. State mean of this distribution. = 54/125, Mean = 9/5 (Answers)
+B A person selects a number from positive integers 1 to 7. If the number selected is odd he gets a prize. If he takes 5 trials, find the probability that he will get a prize in only one trial. = 1620/16807 (Answers)
+B The mean and variance of the binomial distribution are 2 and 6/5 respectively. Find p(1) and p(2). = p(1) = 162/625, p(2) = 216/625 (Answers)
+B 10 % apples are rotten in a box of apples. Find the probability that half of the 6 apples selected from the box with replacement will be rotten and find the variance of the number of rotten apples. = 0.0146, Variance = 0.54 (Answers)
+B If the probability that any 50 year old person will die within a year is 0.01, find the probability that out of a group of 5 such persons (i) none of them will die within a year (ii) at least one of them will die within a year. = (i) 0.9510 (ii) 0.0490 (Answers)
+B The probability that a 12th science student will get admission to engineering branch is 0.3. If 5 students are selected, find the probability that the number admitted is more than the number not admitted. = 0.1631 (Answers)
+B The probability that a bomb dropped from a plane will hit a bridge is 1/5. Two bombs are enough to destroy the bridge. If 6 bombs are dropped, find the probability that the bridge will be destroyed. = 0.3447 (Answers)
+
+CH 7 | Normal Distribution | 100 | 2
+T Normal distribution: introduction and probability density function
+T Standard normal variable and standard normal distribution
+T * Finding probability (area) from the table of the standard normal curve
+T * Properties of normal distribution
+T Properties of standard normal distribution
+F f(x) = 1/(σ√(2π)) · e^(−½((x − μ)/σ)²), −∞ < x < ∞
+F Z = (X − μ) / σ; mean of Z = 0, variance of Z = 1
+F Quartiles: Q₁ = μ − 0.675σ, Q₃ = μ + 0.675σ
+F Quartile deviation, mean deviation = QD ≈ (2/3)σ, MD ≈ (4/5)σ
+F Area under normal curve = μ ± σ: 68.26 %, μ ± 2σ: 95.45 %, μ ± 3σ: 99.73 % of observations
+Q Which of the following is probability density function for normal variable X with mean μ and standard deviation σ ? | f(x) = 1/(σ√(2π)) · e^(−½((x − μ)/σ)), −∞ < x < ∞ | f(x) = 1/(σ√(2π)) · e^(−((x − μ)/σ)²), −∞ < x < ∞ | f(x) = 1/(σ√(2π)) · e^(−½((x − μ)/σ)²), −∞ < x < ∞ | f(x) = 1/(σ√(2π)) · e^(−½((x − μ)/σ)²), 0 ≤ x < ∞ | c
+Q For a normal variable X with mean μ and standard deviation σ, which of the following is standard normal variable Z for it ? | Z = (x − σ)/μ | Z = (σ − x)/μ | Z = (μ − x)/σ | Z = (x − μ)/σ | d
+Q Which of the following is probability density function for standard normal variable ? | f(z) = e^(−½z²), −∞ < z < ∞ | f(z) = 1/√(2π) · e^(−½z²), −∞ < z < ∞ | f(z) = 1/√(2π) · e^(−½z²), 0 < z < ∞ | f(z) = 1/√(2π) · e^(−z²), −∞ < z < ∞ | b
+Q Which of the following are mean and variance of standard normal variable ? | Mean = 0, Variance = 1 | Mean = 1, Variance = 0 | Mean = 0, Variance = 0 | Mean = 1, Variance = 1 | a
+Q What is the total area under normal curve among the following ? | −1 | 0 | 1 | 0.5 | c
+Q What is the area under the normal curve to the right hand side of perpendicular line at X = μ ? | 0 | 0.5 | 1 | −0.5 | b
+Q In normal distribution, usually which limits include 99 % of the observations ? | μ ± 1.96σ | μ ± 2σ | μ ± 3σ | μ ± 2.575σ | d
+Q In normal distribution, usually what percentage of the observations are included in the limits μ ± σ ? | 34.13 % | 95.45 % | 68.26 % | 50 % | c
+Q Which of the following is approximate value of mean deviation for normal variable ? | (4/5)σ | (4/5)μ | (2/3)σ | (2/3)μ | a
+Q Which of the following is approximate value of quartile deviation for standard normal variable ? | (2/3)σ | 2/3 | (4/5)σ | 4/5 | b
+Q Mean and the first quartile for a normal distribution are 11 and 3 respectively. Which of the following is the value of the third quartile ? | 8 | 14 | 19 | 10 | c
+Q For a normal distribution, approximate value of mean deviation is 20. Which of the following is the value of quartile deviation ? | 25/3 | 32/3 | 24 | 50/3 | d
+Q In usual notation of normal distribution, x = 25, μ = 20 and σ = 5 then which of the following is the value of standard normal variable ? | 1 | −1 | 4 | 10/3 | a
+Q Mean of a normal variable X is 50. If the value of Z-score is −2.5 for x = 25 then which of the following is a variance of the distribution ? | 10 | 100 | 50 | 25 | b
+Q If the distribution of normal variable is shown as N(20, 4) then which of the following intervals includes 99.73 % of observations ? | (18, 22) | (16, 24) | (14, 26) | (12, 28) | c
+B Give the values of the constants used in probability density function of normal variable. = π = 3.1416 and e = 2.7183 (p. 101)
+B What is the probability that a continuous random variable takes definite value ? = 0 (Answers)
+B What is the shape of normal curve ? = Normal curve is completely bell shaped. (Summary)
+B What is the skewness of normal distribution ? = 0 (Answers)
+B "Standard score is independent of unit of measurement". Is this statement true or false ? = Yes (true) (Answers)
+B For which value of standard normal variable, the standard normal curve is symmetric on both the sides ? = z = 0 (Answers)
+B Which value of normal variable divides the area of normal curve in two equal parts ? = Mean (Answers)
+B What percentage of area is covered under the normal curve within the range μ − 2σ to μ + 2σ ? = 95.45 % (Answers)
+B Mean of a normal distribution is 13.25 and its standard deviation is 10. Estimate the value of its third quartile. = 20 (Answers)
+B For a normal distribution having mean 10 and standard deviation 6, estimate the value of quartile deviation. = 4 (Answers)
+B The approximate value of mean deviation for a normal distribution is 8. Find its standard deviation. = 10 (Answers)
+B For a normal distribution, the estimated value of quartile deviation is 12. Find the value of its standard deviation. = 18 (Answers)
+B For a probability distribution of standard normal variable, state the estimated limits for the middle 50% observations. = (−0.675, 0.675) (Answers)
+B The extreme quartiles of normal distribution are 20 and 30. Find its mean. = 25 (Answers)
+B The monthly expense of a group of persons follows normal distribution with mean ₹ 10,000 and standard deviation ₹ 1000. A student has obtained a Z-score = ₹ 1 for randomly selected person having monthly expense ₹ 11,000. Is this calculation of Z-score true ? Give reason. = No; the observed value of standard normal variable (Z-score) is independent of unit of measurement. (Answers; Summary)
+B The age of a group of persons follows normal distribution with mean 45 years and standard deviation 10 years. Calculate Z-score for a randomly selected person having age 60 years. = 1.5 (Answers)
+B Marks obtained by students of a school in Economics subject follows normal distribution with mean μ and standard deviation σ. The value of standard score that a randomly selected student obtained 60 marks is 1. If the variance of variable is 100 (marks)² then find average marks. = 50 (Answers)
+B Define probability density function of continuous random variable. = A function for obtaining probability that a continuous random variable assumes value between a specified interval is called probability density function of that variable. (p. 101)
+B Write the conditions for probability density function for continuous variable. = (1) The probability that the value of random variable lies within the specified interval is non negative. (2) The total probability that the random variable assumes any value within the specified interval is one. (p. 101)
+B How is the normal curve drawn ? = A curve drawn by considering different values of normal random variable X and its respective values of probability density function f(x) is called normal curve; it is completely bell shaped and symmetric. (p. 101)
+B Define probability density function for normal variable. = If X is a random variable with mean μ and standard deviation σ and its probability density function is f(x) = (1/(σ√(2π))) e^(−½((x − μ)/σ)²), −∞ < x < ∞, −∞ < μ < ∞, 0 < σ < ∞, where π = 3.1416 and e = 2.7183, then X is a normal random variable and f(x) is the probability density function of normal random variable; it is denoted by N(μ, σ²). (p. 101)
+B What is the shape of standard normal curve ? To which value of variable it is symmetric ? = It is a completely bell shaped curve and it is symmetrical to both the sides of Z = 0. (p. 102)
+B Define standard normal variable and write its probability density function. = If X is a normal variable with mean μ and standard deviation σ then Z = (X − μ)/σ is called standard normal variable, with f(z) = (1/√(2π)) e^(−z²/2), −∞ < z < ∞; it has mean 0 and standard deviation 1. (p. 102)
+B A normal variable X has the probability density function f(x) = constant × e^(−(1/50)(x − 10)²), −∞ < x < ∞. Find the first quartile. = Q₁ = 6.63 (Answers)
+B The extreme quartiles of a normal variable are 10 and 30. Find its mean deviation. = 12 (Answers)
+B For a normal variable, mean deviation is 48 and its third quartile is 120. Estimate its first quartile. = Q₁ = 40 (Answers)
+B A normal variable X has the probability density function f(x) = (1/(10√(2π))) e^(−½((x − 100)/10)²). Obtain the limits which include middle 68.26% of the observations. = (90, 110) (Answers)
+B The probability that the value of standard normal variable lies between 0 and Z-score (z₁) is 0.4950. Find the possible values of Z-score. = ± 2.575 (Answers)
+B Define normal distribution and state the characteristics of normal curve. = The distribution of a normal random variable X with mean μ and standard deviation σ is called normal distribution N(μ, σ²). The normal curve is completely bell shaped, symmetric about μ, asymptotic to X-axis (tails never touch X-axis), and the total area under it is 1. (pp. 101, 109)
+B State the properties of normal distribution. = (1) Continuous distribution with parameters μ and σ. (2) Symmetric about μ, skewness zero. (3) Mean = median = mode. (4) Quartiles are equidistant from median. (5) Bell shaped curve, asymptotic to X-axis. (6) Q₁ = μ − 0.675σ, Q₃ = μ + 0.675σ. (7) Q.D. ≈ (2/3)σ, M.D. ≈ (4/5)σ. (8) Areas: μ ± σ = 0.6826, μ ± 2σ = 0.9545, μ ± 3σ = 0.9973, μ ± 1.96σ = 0.95, μ ± 2.575σ = 0.99. (p. 109)
+B State the properties of standard normal distribution. = (1) Continuous distribution. (2) Mean 0 and standard deviation 1. (3) Symmetric to Z = 0, skewness zero. (4) Bell shaped, asymptotic to X-axis. (5) Q₁ = −0.675, Q₃ = 0.675. (6) Q.D. ≈ 2/3. (7) M.D. ≈ 4/5. (8) Areas: Z = ±1 is 0.6826, ±2 is 0.9545, ±3 is 0.9973, ±1.96 is 0.95, ±2.575 is 0.99. (p. 110)
+B A normal distribution has mean 50 and variance 9. Find the probability that (1) X lies between 50 and 53 (2) X lies between 47 and 53. = (1) 0.3413 (2) 0.6826 (Answers)
+B If X is a normal variable with mean 100 and standard deviation 15 then find the percentage of observations (1) having value more than 85 (2) having value less than 130. = (1) 84.13 % (2) 97.72 % (Answers)
+B The weight of 500 adults follows normal distribution with mean 55 kg and standard deviation 7 kg. (1) Estimate the number of persons having weight between 41 kg to 62 kg. (2) Estimate the number having weight less than 41 kg. = (1) 409 approximately (2) 11 approximately (Answers)
+B Estimate the Z-score (z₁) if (1) area to the left of Z = z₁ is 0.9928 (2) area to the right of Z = z₁ is 0.0250. = (1) z₁ = 2.445 (2) z₁ = 1.96 (Answers)
+B Estimate the Z-score (z₁) if (1) area to the left of Z = z₁ is 0.15 (2) area to the right of Z = z₁ is 0.75. = (1) z₁ = −1.035 (2) z₁ = −0.675 (Answers)
+B Estimate z₁ so that (1) P(−2 ≤ Z ≤ z₁) = 0.2857 (2) P(z₁ ≤ Z ≤ 1.75) = 0.10. = (1) z₁ = −0.5 (2) z₁ = 1.08 (Answers)
+B The monthly production in a factory is normally distributed. The Z-scores for 2400 units and 1800 units are 1 and −0.5 respectively. Find its mean and standard deviation. = μ = 2000, σ = 400 (Answers)
+B A normal variable X has f(x) = (1/(6√(2π))) e^(−(1/72)(x − 100)²). Obtain the estimated limits for the exact middle 50% of the observations. = Q₁ = 95.95, Q₃ = 104.05 (Answers)
+B For a normal distribution, the first quartile is 35 and its third quartile is 65. Estimate the limits that include exactly middle 95.45% of the observations. = (5, 95) (Answers)
+B For a normal distribution, the third quartile and mean deviation are 36 and 24 respectively. Find the mean of the distribution. = μ = 15.75 (Answers)
+B A normal variable X has mean 200 and variance 100. (1) Estimate the extreme quartiles. (2) Find the approximate quartile deviation. (3) Find the approximate mean deviation. = (1) Q₁ = 193.25, Q₃ = 206.75 (2) 6.67 (3) 8 (Answers)
+B An amount of purchase of a customer in a mall follows normal distribution with mean ₹ 800 and standard deviation ₹ 200. Find the probability that the amount is (1) between ₹ 850 and ₹ 1200 (2) between ₹ 600 and ₹ 750. = (1) 0.3785 (2) 0.2426 (Answers)
+
+CH 8 | Limit | 140 | 2
+T Real line and intervals
+T Modulus and neighbourhood
+T Limit of a function
+T Working rules of limit
+T * Standard forms of limit
+F δ-neighbourhood of a, N(a, δ) = |x − a| < δ, i.e. the interval (a − δ, a + δ)
+F lim(x→a) (xⁿ − aⁿ)/(x − a) = n·aⁿ⁻¹
+F lim(x→0) (eˣ − 1)/x = 1;  lim(x→0) (aˣ − 1)/x = logₑ a
+F lim(x→0) (1 + x)^(1/x) = e;  lim(n→∞) (1 + 1/n)ⁿ = e
+Q What is the modulus form of 0.3 neighbourhood of 3 ? | \|x − 0.3\| < 3 | \|x − 3\| < 0.3 | \|x + 3\| < 0.3 | \|x − 3\| > 0.3 | b
+Q What is the interval form of 0.02 neighbourhood of −2 ? | (1.98, 2.02) | (−1.98, 2.02) | (−2.02, −1.98) | (−2.02, 1.98) | c
+Q What is the interval form of \|x − 5\| < 0.25 ? | (4.75, 5.25) | (−4.75, 5.25) | (−5.25, −4.75) | (−5.25, 4.75) | a
+Q What is the interval form of \|2x + 1\| < 1/5 ? | (−6/5, −4/5) | (−6/10, −4/10) | (4/10, 6/10) | (−6/10, 4/10) | b
+Q What is the modulus form of N(5, 0.02) ? | \|x + 5\| < 0.02 | \|x − 0.02\| < 5 | \|x − 5\| > 0.02 | \|x − 5\| < 0.02 | d
+Q If modulus form of N(a, 0.07) is \|x − 10\| < k then what will be the value of k ? | a | 0.7 | 0.07 | 9.93 | c
+Q What is the value of lim(x→3) (3x − 1) ? | 9 | 10 | 4/3 | 8 | d
+Q What is the value of lim(x→4) √(4x + 9) ? | 5 | 25 | 7/4 | 7 | a
+Q What is the value of lim(x→−2) 10 ? | 10 | −2 | 8 | Indeterminate | a
+Q What is the value of lim(x→3) (x⁴ − 81)/(x − 3) ? | 192 | 324 | 36 | 108 | d
+Q What is the value of lim(x→−1) (x⁵ + 1)/(x + 1) ? | −5 | 5 | 4 | −4 | b
+Q If y = 10 − 3x and x → −3 then y tends to which value ? | 1 | 9 | 19 | 7 | c
+B Express 0.09 neighbourhood of 0 in interval form. = (−0.09, 0.09) (Answers)
+B Express 0.001 neighbourhood of −5 in modulus form. = |x + 5| < 0.001 (Answers)
+B Express |x − 10| < 1/10 in neighbourhood form. = N(10, 1/10) (Answers)
+B Express |2x| < 1/2 in interval form. = (−1/4, 1/4) (Answers)
+B Express N(50, 0.8) in modulus form. = |x − 50| < 0.8 (Answers)
+B If N(a, 0.2) = |x − 7| < b then find the value of a. = a = 7 (Answers)
+B If |x + 4| < 0.04 = (k, −3.96) then find the value of k. = k = −4.04 (Answers)
+B Find the value of lim(x→5) (3x + 5). = 20 (Answers)
+B Find the value of lim(x→−3) ∛(2 − 2x). = 2 (Answers)
+B Find the value of lim(x→0) (3x² − 4x + 10)/(2x + 5). = 2 (Answers)
+B Find the value of lim(x→2) (x⁵ − 32)/(x − 2). = 80 (Answers)
+B Find the value of lim(x→−a) (xᵐ + aᵐ)/(x + a), where m is an odd number. = m·aᵐ⁻¹ (Answers)
+B If lim(x→−1) (4x + k) = 6 then find the value of k. = k = 10 (Answers)
+B If lim(x→3) 2/(3x + k) = 1/7 then find the value of k. = k = 5 (Answers)
+B Define an open interval. = If a ∈ R, b ∈ R and a < b then the set of all real numbers between a and b, not including a and b, is called an open interval. It is denoted by (a, b). (p. 142)
+B Define the δ neighbourhood of a. = If a ∈ R and δ is a non-negative real number then the open interval (a − δ, a + δ) is called δ neighbourhood of a. It is denoted by N(a, δ). (p. 143)
+B Define the punctured δ neighbourhood of a. = If a ∈ R and δ is a non-negative real number then the open interval (a − δ, a + δ) − {a} is called punctured δ neighbourhood of a. It is denoted by N*(a, δ). (p. 145)
+B Express the interval form (−0.5, 0.5) in modulus form. = |x| < 0.5 (Answers)
+B Express the interval form (−8.75, −7.25) in neighbourhood form. = N(−8, 0.75) (Answers)
+B If N(k₁, 0.5) = (19.5, k₂) then find the value of k₁ and k₂. = k₁ = 20, k₂ = 20.5 (Answers)
+B Express |3x + 1| < 2 in neighbourhood and interval form. = Neighbourhood form: N(−1/3, 2/3); Interval form: (−1, 1/3) (Answers)
+B If |x − A₁| < 0.09 = (A₂, 4.09) then find the value of A₁ and A₂. = A₁ = 4, A₂ = 3.91 (Answers)
+B Explain the meaning of x → a. = If the value of variable x is brought very close to a number 'a' by increasing or decreasing its value then it can be said that x tends to a, denoted by x → a. x approaches very close to a but it will not be equal to a. (p. 146)
+B Explain the meaning of x → 0. = If the value of x is brought very close to '0' by increasing or decreasing its value, x tends to 0 (from left or right hand side), denoted by x → 0; x will not be equal to 0. (p. 146)
+B Define limit of a function. = The function f(x) has limit l as x tends to 'a' if for each given predetermined ε > 0, however small, we can find a positive number δ such that |f(x) − l| < ε for all x such that 0 < |x − a| < δ. (p. 161)
+B State multiplication working rule of limit. = If lim(x→a) f(x) = l and lim(x→a) g(x) = m then lim(x→a) [f(x) × g(x)] = l × m; the limit of the product of two functions is equal to the product of their limits. (p. 150)
+B State division working rule of limit. = If lim(x→a) f(x) = l and lim(x→a) g(x) = m then lim(x→a) [f(x)/g(x)] = l/m, m ≠ 0; the limit of the division of two functions is equal to the division of their limits, provided the limit of the denominator is not zero. (p. 150)
+B State the standard form of limit of a polynomial. = If f(x) = a₀ + a₁x + a₂x² + ... + aₙxⁿ then lim(x→b) f(x) = a₀ + a₁b + a₂b² + ... + aₙbⁿ = f(b). (p. 150)
+B Find lim(x→1) (3x² − 4x + 1)/(x − 1). = 2 (Answers)
+B Find lim(x→3) (x − 3)/(2x² − 3x − 9). = 1/9 (Answers)
+B Find lim(x→−1) (3x² − 2x − 5)/(x + 1). = −8 (Answers)
+B Find lim(x→1) (x² + 2x − 3)/(x² − 1). = 2 (Answers)
+B Find lim(x→1/2) (2x² + 5x − 3)/(4x² − 1). = 7/4 (Answers)
+B Find lim(x→−3) (2x² + 9x + 9)/(2x² + 7x + 3). = 3/5 (Answers)
+B Find lim(x→−1/2) (2x² + 3x + 1)/(2x² − x − 1). = −1/3 (Answers)
+B Find lim(x→−2) (9x² + 5x − 26)/(5x² + 17x + 14). = 31/3 (Answers)
+B Find lim(x→0) (1/x)[(5x + 14)/(3x + 7) − 2]. = −1/7 (Answers)
+B Find lim(x→2) [2/(x − 2) − 4/(x² − 2x)]. = 1 (Answers)
+B Find lim(x→0) 1 + 2/(3 + 4/x). = 1 (Answers)
+B Find lim(x→−p) (x⁴ − p⁴)/(x³ + p³). = −(4/3)p (Answers)
+B Find lim(x→3) (x⁶ − 729)/(x⁴ − 81). = 27/2 (Answers)
+B Find lim(x→−2) (x¹⁰ − 1024)/(x⁵ + 32). = −64 (Answers)
+B Find lim(x→−1) (x²⁰¹⁷ + 1)/(x²⁰¹⁸ − 1). = −2017/2018 (Answers)
+B Find lim(x→1) (x^(7/2) − 1)/(x^(3/2) − 1). = 7/3 (Answers)
+B Find lim(x→1) (∛x − 1)/(√x − 1). = 2/3 (Answers)
+
+CH 9 | Differentiation | 167 | 2
+T Definition of differentiation and derivative
+T Standard derivatives
+T * Working rules of differentiation: sum, product and quotient rules
+T Second order derivative
+T Increasing and decreasing functions
+T * Maximum and minimum values of a function
+T * Marginal revenue and marginal cost
+T * Price elasticity of demand
+F f'(x) = lim(h→0) [f(x + h) − f(x)] / h
+F d/dx (xⁿ) = n·xⁿ⁻¹;  d/dx (k) = 0;  d/dx (eˣ) = eˣ;  d/dx (log x) = 1/x
+F Product rule: d/dx (uv) = u·dv/dx + v·du/dx
+F Quotient rule: d/dx (u/v) = (v·du/dx − u·dv/dx) / v²
+F Maximum at x = a: f'(a) = 0 and f''(a) < 0;  minimum: f'(a) = 0 and f''(a) > 0
+F Marginal revenue = dR/dx;  marginal cost = dC/dx
+F Price elasticity of demand η = −(p/x) · (dx/dp)
+Q What is the formula for derivative of function f(x) ? | lim(h→x) [f(x + h) − f(x)] / h | lim(h→0) [f(x + h) + f(x)] / h | lim(h→0) [f(x + h) − f(x)] / h | lim(h→x) [f(x) − f(x + h)] / h | c
+Q What is dy/dx if y = axⁿ, a is a constant ? | nxⁿ⁻¹ | anxⁿ⁻¹ | 0 | anxⁿ⁺¹ | b
+Q If y = ax + b, a and b are constant then what will be dy/dx ? | a | b | a + b | 0 | a
+Q What is the derivative of f(x) = 4/x² ? | 4/(2x) | −8/x³ | 8/x³ | 0 | b
+Q If u and v are two functions of x then what is the formula of derivative of their product ? | u·du/dx + v·dv/dx | u·dv/dx − v·du/dx | du/dx × dv/dx | u·dv/dx + v·du/dx | d
+Q If u and v are functions of x then what is the formula for derivative of v/u ? | (v·du/dx − u·dv/dx) / v² | (v·du/dx + u·dv/dx) / v² | (u·dv/dx + v·du/dx) / u² | (u·dv/dx − v·du/dx) / u² | d
+Q If the function f(x) is increasing at x = a then which is the correct option from the following ? | f'(a) < 0 | f'(a) > 0 | f'(a) = 0 | f''(a) > 0 | b
+Q What are the necessary and sufficient conditions for a function to be minimum at x = a ? | f'(a) = 0, f''(a) < 0 | f'(a) > 0, f''(a) > 0 | f'(a) = 0, f''(a) > 0 | f'(a) < 0, f''(a) > 0 | c
+Q What is the formula for elasticity of demand ? | −(p/x) · (dx/dp) | (p/x) · (dx/dp) | −(x/p) · (dp/dx) | −(p/x) · (dp/dx) | a
+Q What are the conditions of revenue function R to be maximum ? | dR/dx = 0, d²R/dx² < 0 | dR/dx = 0, d²R/dx² > 0 | dR/dx > 0, d²R/dx² < 0 | dR/dx > 0, d²R/dx² > 0 | a
+B Define differentiation. = The process of obtaining derivative of a function is called differentiation. (p. 169)
+B Find f'(x) for the function f(x) = 50. = 0 (Answers)
+B Find dy/dx if y = aⁿ, a is constant. = 0 (Answers)
+B State the rule for derivative for product of two functions of x. = If u and v are differentiable functions of x and y = u·v then dy/dx = u·dv/dx + v·du/dx. (Summary)
+B How will be the first order derivative of a function at x = a if function is decreasing at x = a ? = Negative (Answers)
+B How will be the second order derivative of a function at x = a if function is maximum at x = a ? = Negative (Answers)
+B What are the stationary points of a function ? = The points where maximum or minimum values occur are known as stationary points. (p. 184)
+B What is marginal revenue ? = The change in revenue due to small change in demand is called marginal revenue; Marginal revenue = dR/dx. (p. 187)
+B Define marginal cost. = The change in cost due to small change in production is called marginal cost; Marginal cost = dC/dx. (p. 187)
+B State the formula of elasticity of demand. = Elasticity of demand = −(p/x)·(dx/dp) (Summary)
+B Find f'(x) if f(x) = 7x² − 6x + 5. = 14x − 6 (Answers)
+B Find dy/dx if y = 6x³ + (7/2)x² + (6/5)x − 8. = 18x² + 7x + 6/5 (Answers)
+A r = Correlation coefficient
+A Cov(x, y) = Covariance of x and y
+A b_yx = Regression coefficient of Y on X
+A Iₗ, Iₚ, I_F = Laspeyre's, Paasche's and Fisher's index numbers
+A Tₜ, Sₜ, Cₜ, Rₜ = Trend, seasonal, cyclical and random components of a time series
+A U = Sample space
+A ϕ = Impossible event (empty set)
+A P(A/B) = Conditional probability of A given B
+A E(X), V(X) = Expected value (mean) and variance of X
+A N(μ, σ²) = Normal distribution with mean μ and variance σ²
+A Z = Standard normal variable
+A N(a, δ) = δ-neighbourhood of a
+A MR, MC = Marginal revenue, marginal cost
+B Define derivative. = Let f : A → R and a ∈ A, where A is an open interval of R. If lim(h→0) [f(a + h) − f(a)]/h exists, then this limit is called derivative of f at x = a, denoted by f'(a). (p. 169)
+B State the division rule of derivative. = If u and v are differentiable functions of x and y = u/v, v ≠ 0, then dy/dx = [v · du/dx − u · dv/dx]/v². (p. 173)
+B State necessary and sufficient conditions for a function to be maximum at x = a. = (i) f'(a) = 0 (ii) f''(a) < 0 (p. 183)
+B Explain marginal cost and give its formula. = If C is the cost of producing x units, the change in cost due to small change in production is called marginal cost. Marginal cost = dC/dx. (p. 187)
+B Define elasticity of demand. = The ratio of percentage change in the demand of a commodity due to percentage change in its price is called elasticity of demand; Elasticity of demand = −(p/x) · (dx/dp). (p. 189)
+B What are the conditions for profit function P to be maximum ? = dP/dx = 0 and d²P/dx² < 0 (p. 191)
+B State the conditions for production cost function C to be minimum. = dC/dx = 0 and d²C/dx² > 0 (p. 190)
+B Find f''(x) if f(x) = ∜x. = −3/(16x^(7/4)) (Answers)
+B Write the chain rule of differentiation. = If y is a differentiable function of u and u is a differentiable function of x then dy/dx = (dy/du) × (du/dx). (p. 173)
+B Find f''(0) if f(x) = x⁴ − 4x³ + 3x² + x + 1. = 6 (Answers)
+B Find marginal revenue if revenue function is 90x − x²/2. = 90 − x (Answers)
+B What is maximum value of a function ? = If h is a small positive number and f(a) > f(a + h) and f(a) > f(a − h) then f(x) is said to be maximum at x = a; it means the value is maximum in a small interval around x = a. (pp. 183-184)
+B When can it be said that a function is decreasing at a point ? = If h is a very small positive number and f(a + h) < f(a) and f(a) < f(a − h), then f(x) is decreasing at x = a; then f'(a) < 0. (p. 181)
+B Determine whether the function y = 12 + 4x − 7x² is increasing or decreasing at x = 2. = Decreasing (Answers)
+B Find the derivative of y = 4x² + 4x + 8. For which value of x will the derivative be zero ? = dy/dx = 8x + 4; it is zero at x = −1/2 (Answers)
+B If f(x) = 3x² + 3 then for which value of x, f'(x) = f(x) ? = x = 1 (Answers)
+B Find d²y/dx² if y = 2x³ + 5x² − 3 + 4/x² − 5/x³. = 12x + 10 + 24/x⁴ − 60/x⁵ (Answers)
+B Find d²y/dx² if y = √x + 1/√x. = −1/(4x^(3/2)) + 3/(4x^(5/2)) (Answers)
+B Obtain marginal cost if the production cost function is C = 0.0012x² − 0.18x + 25. = 0.0024x − 0.18 (Answers)
+B Find derivative of y = ax + b (a and b are constants) using definition. = a (Answers)
+B Find derivative of f(x) = x¹⁰ using definition. = 10x⁹ (Answers)
+B Find derivative of 2/(3 + 4x) using definition. = −8/(3 + 4x)² (Answers)
+B y = x³ − 3x² − 3x + 80. For which value of x, dy/dx = −6 ? = 1 (Answers)
+B Find f'(2) if f(x) = (4x⁵ + 3x³ + 2x² + 24)/x². = 45 (Answers)
+B Find the derivative of y = (3x² + 4x − 2)(3x + 2) with respect to x. = 27x² + 36x + 2 (Answers)
+B Find dy/dx if y = (ax + b)/(bx + a) (a and b are constants). = (a² − b²)/(bx + a)² (Answers)
+B Find the derivative of y = 1 + 1/(1 + 1/x) with respect to x. = 1/(x + 1)² (Answers)
+B Find dy/dx if (2x + 3)(y + 2) = 15. = −30/(2x + 3)² (Answers)
+B Find dy/dx if y = 5 + 6/(7x + 8). = −42/(7x + 8)² (Answers)
+B Find f'(x) if f(x) = √(x² + 5). = x/√(x² + 5) (Answers)
+B Find the derivative of (3x³ − 2x² + 1)^(5/2) with respect to x. = (5/2)(3x³ − 2x² + 1)^(3/2) (9x² − 4x) (Answers)
+B Find f'(x) if f(x) = (x² + 3x + 4)⁷. = 7(x² + 3x + 4)⁶ (2x + 3) (Answers)
+B If f(x) = 3x² + 4x + 5 then for which value of x, f'(x) = f''(x) ? = 1/3 (Answers)
+B Find marginal revenue if demand function is p = (2500 − x²)/100. = 25 − 3x²/100 (Answers)
+B Determine whether the function y = 3x² − 10x + 7 is increasing or decreasing at x = 1 and x = 2. = Function is decreasing at x = 1 and decreasing at x = 2. (Answers)
+B Determine whether the function y = 2x³ − 7x² − 11x + 5 is increasing or decreasing at x = 1/2 and x = 3. = Function is decreasing at x = 1/2 and decreasing at x = 3. (Answers)
+B Determine whether the function y = 3 + 2x − 7x² is increasing or decreasing at x = −4 and x = 4. = Function is increasing at x = −4 and decreasing at x = 4. (Answers)
+B Production cost of a factory producing sugar is C = x²/10 + 5x + 200. Find the marginal cost if the production is 100 units and interpret it. = Marginal cost = x/5 + 5; at x = 100, marginal cost = 25 (Answers)
+B The cost function of producing x units of a commodity is C = 50 + 2x + √x. Find the marginal cost if the production is 100 units. = Marginal cost = 2 + 1/(2√x); at x = 100, marginal cost = 2.05 (Answers)
+B State the method of obtaining maximum or minimum value of a function. = Find dy/dx = f'(x); put dy/dx = 0 and solve to get the stationary points; find the second order derivative and put these values of x in it; if it is negative the function is maximum and if positive it is minimum there; put these values of x in the function to obtain the maximum and minimum values. (p. 184)
+B What is minimum value of a function ? State the conditions for minimum value. = If h is a small positive number and f(a) < f(a + h) and f(a) < f(a − h) then f(x) is said to be minimum at x = a. Conditions: (i) f'(a) = 0 (ii) f''(a) > 0. (p. 184)
+B Give working rules for differentiation. = If u and v are differentiable functions of x: (1) y = u ± v ⇒ dy/dx = du/dx ± dv/dx. (2) y = u · v ⇒ dy/dx = u · dv/dx + v · du/dx. (3) y = u/v, v ≠ 0 ⇒ dy/dx = (v · du/dx − u · dv/dx)/v². (4) Chain rule: dy/dx = (dy/du) × (du/dx). (p. 173)
+B How can it be decided using derivative that the function is increasing or decreasing at a point ? = If f'(a) > 0 the function is increasing at x = a; if f'(a) < 0 the function is decreasing at x = a. (p. 181)
+B In a factory, production cost per hundred tons of steel is (1/10)x³ − 4x² + 50x + 300. Determine the production for minimum cost. = 50/3 hundred tons (Answers)
+B The cost of producing x units of an item is C = 1000 + 8x + 5000/x. What should be the production for minimum cost ? Also find the minimum cost. = x = 25, Minimum cost = 1400 (Answers)
+B The demand function of an item is p = 30 − x²/10. Find the demand and price for maximum revenue. = x = 10, p = 20 (Answers)
+B In a market, demand law of rice is x = 3(60 − p). Find the demand for maximum revenue. Also find the price and revenue for that demand. = p = 30, x = 90, R = 2700 (Answers)
+B If the demand function is p = 75 − x²/2500 then at which demand is revenue maximum ? Also find the price for maximum revenue. = x = 250, p = 50 (Answers)

@@ -1,0 +1,410 @@
+# OCM (BS) Std 12, English medium. Source: GSEB textbook "Organisation of Commerce and Management, Std 12"
+# (exercise MCQs, Section B one-sentence questions and diagrams supplied by the owner). Built by tools/build_content.js.
+# Format:  CH n | title | textbook page
+#          Q question | A | B | C | D | answer letter          (textbook MCQ, exercise 1)
+#          B question = answer                                 (Section B: exercise 2, answer in one sentence)
+#          D kind | title                                       (diagram; indented lines below it, 2 spaces per level)
+# Diagram kinds: tree (indented hierarchy), pyramid (bottom to top), pillars (top, then legs), matrix (cols, then rows),
+#                hub (centre, then items around it), flow (steps; "a + b" = items side by side)
+
+CH 1 | Nature and Significance of Management | 1
+Q Art of getting work done from others is known as .......... | Planning | Management | Directing | Co-ordinating | B
+Q What type of an activity is management? | Universal | Inefficient | Defining objectives | Transparent | A
+Q What is the method that puts knowledge easily into practice called? | Profession | Science | Art | Direction | C
+Q What does management association frame for its own profession? | Inconsistency | Improper | Code of conduct | Decisions | C
+Q How many levels of management are there? | One | Two | Three | Four | C
+Q Who are included in top level management? | Experts | Workers | Departmental heads | Board of directors | D
+Q What is the other name for bottom level management? | Functional level | Worker's level | Policy making level | Officer's level | A
+Q Which of the following is not included in any of the level of management? | Supervisor | Jobber | Workers | Accountant | C
+Q If planning is the brain of business then what is organisation? | Heart | Limbs | Structure | Blood | C
+Q Which of the following is the function of marketing management? | Distribution of income | Production | Product-mix | Use of finance | C
+Q Which of the following is not included in Human Resource Management? | Repairing and maintenance | Training and development | Promotion and transfer | Recruitment and selection | A
+B What is management? = Management is the art of getting work done through others, by planning, organising, directing and controlling, to achieve set objectives efficiently.
+B In which activities is management necessary? = Management is necessary in every activity: business, government, schools, hospitals, clubs and even the family, because it is universal.
+B Which level of management has the supreme authority to manage the business? = Top level management (Board of Directors, Chief Executive Officer).
+B What is the other name of middle level of management? = Officers' level (executive level) of management.
+B Which level of management follows the order and instruction given by chief executive officer? = Middle level management (departmental heads and officers).
+B Which level of management does the function of machinery layout and repairing? = Lower level (supervisory or functional) management.
+B What are the elements included in product-mix? = Product design, quality, size, packaging, branding, labelling and after-sales service.
+B Give the full form of IIM. = Indian Institute of Management.
+B Give the full form of MBA. = Master of Business Administration.
+B Give the full form of CEO. = Chief Executive Officer.
+
+CH 2 | Principles of Management | 18
+Q What is principles of management? | Result of experience | Management decide it | Decided by experiments | Managers decide it | A
+Q Why need arises to make changes in principles of management? | Change in assets | Change in capital | Change in technology | Change in managers | C
+Q Who is the promoter of Scientific Management? | Luther Gulick | Fredrick Taylor | Henry Fayol | Peter F. Drucker | B
+Q Which thoughts were presented till the end of 19th century? | Neo classical | Pre-classical | Classical | Modern | C
+Q Who was the promoter of Neo classical thought? | Harzburg | Henry Fayol | Fredrick Taylor | Elton Mayo | D
+Q Who said that "You save your employees, your employees will save yours" everything? | C. K. Prahlad | Prof. Urvik | Aargris | Peter F. Drucker | B
+Q Which Management Gurus given below have contributed in modern thought? | C. K. Prahlad | Elton Mayo | Max Weber | Henry Gantt | A
+Q Who had given general principles of management? | Fredrick Taylor | Peter F. Drucker | Henry Fayol | Chester Barnard | C
+Q Method of removing waste generated from unnecessary movement done in wrong direction from any work? | Time Study | Motion Study | Different Wage Rates | Employee Observation | B
+Q Who was the founder of principles of management by objective? | Peter F. Drucker | Frederick Taylor | Henry Fayol | Max Weber | A
+Q Which activity from the following is possible by implementing labour division? | Aggregation | Specialization | Simplification | Integration | B
+Q If employee does not get appropriate compensation then what rises? | Labour turnover | Promotion of labour | Absence of labour | Decline of labour | A
+B What is 'Principle of management'? = A basic guideline, formed from experience, that helps managers take decisions and do their work properly.
+B What is time study? = Finding the standard time needed to do a job by observing and recording the time taken for each part of it.
+B What is unity of command? = An employee should get orders from, and be answerable to, only one superior.
+B What is management thoughts? = The ideas and approaches given by management experts over time about how to manage work and people.
+B Which concepts are included in behavior related thoughts? = Human relations, motivation, leadership, communication and group behaviour of employees.
+B In modern thoughts which other subjects are related with management? = Psychology, sociology, economics, mathematics and statistics, and computer science.
+
+CH 3 | Planning | 29
+Q Mention first function of management. | Organising | Planning | Directing | Controlling | B
+Q Planning is related to .......... | Past | Present | Production | Future | D
+Q What is the first step of planning process? | Defining objectives | Clarifying planning premises | Preparing alternative | Formation of subsidiary plan | A
+Q Planning function means .......... | Routine function | Fixed function | Function of choice | Difficult function | C
+Q Decisions and strategies are decided by management for accomplishment of objectives; known as .......... | Programme | Policy | Rules | Budget | B
+Q What is pre-condition for successful planning? | Long term | Short term | Organisation | Flexibility | D
+Q State the last step of planning process. | Evaluation of plan | Selection of best plan | Verification of planning | Determination of alternative | A
+Q Which of the following is the element of planning? | Continuous process | Controlling | Directing | Rules | D
+Q Which of the following plans determines the objectives of business? | Standing plan | Strategic plan | Tactical plan | Single use plan | B
+B In which fields is planning found? = Planning is found in every field: business, government, education, defence and even family life.
+B Give full form of OR. = Operations Research.
+B What are the first and last functions of management? = Planning is the first function and controlling is the last function of management.
+B When is the principle of 'Look before you leap' adopted? = In planning: deciding in advance what to do, how and when, before acting.
+B State types of budget. = Sales budget, production budget, purchase budget, cash budget, capital expenditure budget and master budget.
+B Mention reasons for the uncertainties in planning. = Future changes in economic and political conditions, technology, competition, government policy and consumer tastes.
+B What is planning premises? = Assumptions about future conditions (demand, prices, policies, etc.) on which plans are based.
+B What is method / procedure? = A fixed series of steps, in order, for doing a particular work.
+D tree | Elements (components) of planning
+  Elements of planning
+    Objectives
+    Strategy
+    Policy
+    Method / Procedure
+    Rules
+    Budget
+    Programme
+D tree | Types of plan
+  Types of plan
+    Standing plan
+    Strategic plan
+    Tactical plan
+    Operational plan
+    Single use plan
+    Contingency plan
+
+CH 4 | Organizing | 36
+Q When more than one person is working towards the achievement of common goal, the structure so formed is called .......... | Planning | Organisation | Control | Directing | B
+Q What is possible from the following due to departmentalization of work? | Specialisation | Planning | Co-ordination | Directing | A
+Q Which organisation is called Army Organisation? | Matrix | Functional | Linear | Informal | C
+Q In which type of organisation, work is given more importance than department? | Linear | Functional | Informal | Matrix | B
+Q The network framed naturally by human relations is called? | Informal Organisation | Linear Organisation | Formal Organisation | Matrix Organisation | A
+Q A person who is at bottom level and receives orders is called? | Subordinate | Superior | Project Manager | Officer | A
+Q Organisation framed with the mixture of project structure and general structure is called? | Matrix Organisation | Linear Organisation | Functional Organisation | Informal Organisation | A
+Q What is it called where authority is centrally delegated at higher management level? | Decentralisation | Centralisation | Decapitalisation | Transmission | B
+Q From the following, what should be implemented to prepare future managers? | Decentralisation | Centralisation | Decapitalisation | Work Distribution | A
+Q What can not be delegated from the following? | Authority | Responsibility | Accountability | Work | C
+B What is organization? = Dividing the work, grouping it into departments and fixing authority and responsibility so that people work together for common goals.
+B What is called delegation of authority? = Giving a subordinate responsibility for a work along with the authority needed to do it, which creates accountability.
+B What is informal organisation? = A network of personal and social relations formed naturally among employees, outside the formal structure.
+B What is matrix organisation? = A structure that combines functional departments with project teams; employees answer to both a functional and a project manager.
+B What is responsibility? = The duty assigned by a superior to a subordinate to do a particular work.
+B What is accountability? = The obligation of a subordinate to answer to the superior for the work assigned; it flows from lower to upper level and cannot be delegated.
+D tree | Linear organization
+  Board of Directors
+    General Manager
+      Production Department
+        Purchase Officer
+          Clerk
+        Production Officer
+          Supervisor
+            Foremen
+              Workers
+      Administrative Department
+        Administrative Officer
+          Clerks
+        Accounts Officer
+          Clerks
+      Sales Department
+        Sales Officer
+          Salesmen
+        Advertisement Officer
+          Employees
+D tree | Functional organisation (each specialist gives orders to the workers in his field)
+  Chief Officer
+    Administrative Department
+      Information / Public relation Officer
+      Discipline Officer
+      Account Officer
+      Guidance Officer
+    Factory Department
+      Group Officer
+      Time Officer
+      Quality Control Officer
+      Maintenance Engineer
+D matrix | Matrix organization (General Manager at the top)
+  Production | Purchase | Engineering | Research and Development
+  Project 1 Manager
+  Project 2 Manager
+  Project 3 Manager
+D pillars | Process of delegation of authority
+  Delegation of authority
+  Responsibility | Entrusted
+  Authority | Delegated
+  Accountability | Created
+
+CH 5 | Staffing | 50
+Q Employees are .......... for business. | equal to capital | responsibility | strength | invaluable assets | D
+Q The main function of Human Resource Management is .......... | Increase in sales | Quality control | Man power planning | Production | C
+Q First step or stage of the selection process is .......... | Receiving and screening of applications | Preliminary meeting and welcome | Personal interview | Employment test | B
+Q The procedure up to obtaining candidates' application is .......... | Recruitment function | Ordinary function | Advertisement function | Selection function | A
+Q Which test decides the ability of the candidate? | IQ test | Aptitude test | Psychological test | Trade test | D
+Q Selection procedure for non-managerial staff is .......... | difficult | short and simple | expensive | long and special | B
+Q Which type of function of management is Staffing? | Productive | Objective oriented | Managerial | Administrative | C
+Q .......... is the second step after recruitment. | To give promotion | Selection | Training | Transfer | B
+Q Which test is conducted to know the nature and self confidence of the employee? | IQ test | Trade test | Aptitude test | Psychological test | D
+B Give the full forms of IIM, IIT, HRM. = IIM: Indian Institute of Management; IIT: Indian Institute of Technology; HRM: Human Resource Management.
+B What is an organization without staff compared to? = An organisation without staff is like a body without a soul.
+B State the names of various types of tests conducted for selection process. = Intelligence (IQ) test, aptitude test, trade test and psychological (personality) test.
+B Which is the base of the selection process? = Job analysis: the job description and job specification.
+B State the reasons for recruitment. = Starting or expanding the business, and vacancies caused by retirement, resignation, promotion, transfer or death.
+D tree | Sources of recruitment
+  Sources of recruitment
+    (A) Internal sources
+      Promotion
+      Transfer
+      Friends and relatives of employees
+      Recalling retrenched employees
+      Promotion with transfer
+      Waiting list
+    (B) External sources
+      Through advertisement
+      Through employment exchange
+      Through educational institutions
+      Through trade unions
+      Through contractors and jobbers
+      Recruitment at the gate
+      Modern methods
+
+CH 6 | Directing | 61
+Q What does direction include other than order, instruction and guidance? | Suggestion | Control | Supervision | Training | C
+Q At which level of management, direction is required? | Bottom | Middle | Top | All of them | D
+Q In which element of direction is supervision, rules and analysis included? | Supervision | Motivation | Leadership | Training | A
+Q In directing process, by giving .......... objectives are achieved. | Motivation | Supervision | Training | Guidance | A
+Q Which is the first need as per Maslow's hierarchy of needs? | Physical needs | Safety needs | Social needs | Esteem needs | A
+Q Which of these is related to financial incentives? | Promotion | Appreciation | Job security | Appreciation of work and reward | A
+Q Which of the following is needed for the existence of leadership? | Supervisors | Planners | Subordinates | Managers | C
+Q What do you mean by passing clear information from one person to another? | Communication | Correspondence | Courier | Reporting | A
+Q The process of sending information in the form of report from bottom level to upper level is .......... | Communication | Reporting | Correspondence | Postal services | B
+Q In which form is informal communication carried out? | Oral | Written | Written and oral | Formal | A
+B Define direction. = Direction is giving orders, instructions and guidance to subordinates, and supervising, motivating and leading them, so that work is done as planned.
+B Which needs are included in physiological needs? = Basic needs of life: food, clothing, shelter, water and sleep.
+B Who implements the decision taken at the stages of planning and organising? = Decisions of planning and organising are put into action through the directing function.
+B Which function is referred as a supervision function? = Directing.
+B Which need is considered to be the most preferred need according to Maslow's hierarchy? = Physiological needs (food, clothing and shelter) come first.
+B What do you mean by profit-sharing? = Giving employees a share in the profit of the business in addition to their wages.
+B What is the effect of distrust and fear on communication? = Messages are not accepted or are misunderstood, so communication becomes ineffective.
+B What are the modern means of communication? = Mobile phone, SMS, e-mail, internet, fax, video conferencing and social media.
+D pyramid | Maslow's hierarchy of needs (lower needs at the bottom, higher needs at the top)
+  Physiological needs
+  Safety needs
+  Social needs
+  Esteem and status needs
+  Self-actualisation and self-realisation needs
+D tree | Incentives
+  Incentives
+    Financial incentives
+      Share in profit
+      Co-partnership
+      Promotion
+      Bonus
+      Commission
+      Prizes
+      Suggestion and advices
+    Non-financial incentives
+      Security of employment
+      Recognition of work and reward
+      Assignment of responsibility
+      Adviser
+      Welfare activities and amenities
+      Other incentives
+
+CH 7 | Controlling | 77
+Q Which function of the management process sees that the work is performed according to planning? | Organization | Training | Directing | Controlling | D
+Q Controlling is not a .......... process. | Continuous | Internal | Rigid | Dynamic | C
+Q .......... is the process of maintaining balance between efforts and results and between resources and objectives. | Directing | Staffing | Co-ordinating | Controlling | D
+Q Controlling takes place at .......... level. | Every | Top | Middle | Bottom | A
+Q Which is not the function of controlling? | Progress of activities | Comparison with set standards | Determining objectives | Getting information about deviations | C
+Q Which function of management is known as the father of controlling? | Organization | Staffing | Directing | Planning | D
+Q .......... is the last function of management. | Planning | Organization | Staffing | Controlling | D
+Q .......... is the first stage of the controlling process. | Measuring performance | Comparing actual performance against set standards | Corrective action | Setting standards | D
+Q After knowing the deviations, what type of measures does the management take? | Give training | Remove the staff | Corrective action | Appoint experts | C
+Q What should be done when the organization obtains better results than set standards? | Improve and set lower standards | Improve and set higher standards | No change in set standards | To remove standards | B
+B With which function of management is planning closely related? = Controlling: planning sets the standards and controlling checks work against them.
+B At which level of management does controlling take place? = At every level: top, middle and lower.
+B Before which function must all functions of management be performed? = Controlling, the last function of management.
+B Why is it necessary to measure performance? = To compare actual work with the set standards and find deviations.
+B What is deviation? = The difference between actual performance and the set standards.
+B Which external factors jeopardize the very existence of a business? = Changes in government policy, economic conditions, technology, competition and consumer tastes.
+CH 8 | Financial Management | 84
+Q By which other name is the objective of wealth maximisation known? | Social Welfare | Capital investment | Net present value | Trading on equity | C
+Q On which concept is the approach to the wealth maximisation based? | Profitability | Social responsibility | Present value of wealth | Cash flow | D
+Q With what is financial management related? | Finance function | Finance market | Capital market | Stock exchange | A
+Q Decisions of investment means .......... | Capital cost | Capital budgeting | Capital structure | Ploughing back of profit | B
+Q Capital structure having proper ratio of equity and debts means .......... | Optimum capital structure | Simple capital structure | Working capital structure | Equilibrium capital structure | A
+Q Which of the following statements is not true with reference to the concept of net working capital? | Excess of current assets over current liabilities | Does not show the liquidity position of the company | Provides proper measurement for working capital | Increase in current liability does not increase net working capital | B
+Q How many types of capital structure are there? | Two | Three | Four | Five | C
+Q On which capital is dividend paid? | Paid up capital | Authorised capital | Called up capital | Working capital | A
+Q Which statement is true with reference to fixed capital? | Invested up to 5 years in business | Components are debtors, bills receivable, bank balance etc. | Ratio of liquidity is less | Investment can be withdrawn easily | C
+Q With whom has the foreign investment institution to get registered? | Company registrar | Court | Stock exchange | SEBI | D
+Q Excess of current assets over current liabilities means .......... | Positive working capital | Negative working capital | Equilibrium working capital | Gross working capital | A
+B Financial management is related with which type of financial decision making? = Investment decisions, financing decisions and dividend decisions.
+B Which are the approaches adopted by financial management to achieve maximum economic welfare of the owner? = Profit maximisation and wealth maximisation.
+B Which objective is acceptable for financial management? = Wealth maximisation.
+B What does capital structure consist of? = Equity shares, preference shares, debentures and long-term loans.
+B In which form can dividend be paid to the shareholders? = In cash, or as bonus shares.
+B Which type of shares must be issued by a company procuring capital fund by issuing securities? = Equity shares.
+B For which type of security issue is the expense comparatively less? = Debentures.
+B With whom does a foreign investment institution have to register itself? = SEBI (Securities and Exchange Board of India).
+B What are the components of fixed capital? = Land, building, plant and machinery, furniture and vehicles.
+B Why is depreciation not charged on the assets in which working capital is invested? = They are current assets (stock, debtors, cash) that turn into cash within a short time and are not used for many years.
+D tree | Types of capital structure
+  Types of capital structure
+    (A) Only equity shares
+    (B) Preference shares with equity shares
+    (C) Debentures with equity shares
+    (D) Preference shares and debentures with equity shares
+D tree | Factors affecting capital structure
+  Factors affecting capital structure
+    (A) Internal factors
+      Type of business
+      Size of business
+      Estimation of business income
+      Nature and requirement of assets
+      Attitude of directors
+      Financial requirements
+      Duration of capital requirement
+    (B) External factors
+      Condition of boom-depression in capital market
+      Present rate of interest in capital market
+      Cost of capital: expenses of issuing securities
+      Legal restrictions
+      Taxation policy
+      Institutional investors
+      Foreign institutional investors
+
+CH 9 | Financial Market | 99
+Q Securities market having maturity period of one year or less than means .......... | Capital market | Primary market | Money market | Secondary market | C
+Q Who regulates organised money market? | SEBI | State Bank of India | Reserve Bank of India | Financial Institutions | C
+Q Who issues treasury bills on behalf of Indian Government? | State Bank of India | Reserve Bank of India | Central Bank of India | Financial Institutions | B
+Q Which statement is false with reference to commercial bills? | Government Security | Origin out of Business Transactions | Discounted by Commercial Banks | Negotiable Instrument | A
+Q Market for sale of new issues of securities means .......... | Stock exchange | Primary market | Secondary market | Speculation market | B
+Q .......... is to be obtained by stock exchange under Securities Contracts (Regulation) Act. | Central Government | SEBI | Reserve Bank of India | Finance Minister | A
+Q In which year Depository Act came into existence? | 1991 | 1992 | 1995 | 1996 | D
+Q From whom certificate of registration is to be obtained by a depository before starting its operation? | Stock Exchange | Central Government | SEBI | Reserve Bank of India | C
+Q How many types of orders are there in purchase-sales of securities? | Two | Three | Four | Five | A
+Q Under which Act, SEBI came into existence? | Companies Act | Securities Contracts (Regulation) Act | National Companies Act | Securities and Exchange Board of India Act (SEBI Act) | D
+B What is the time period for the maturity of instruments of money market? = One year or less.
+B At what price are treasury bills issued? = At a discount (below face value); they are repaid at face value.
+B Which financial instruments are traded in money market? = Treasury bills, commercial bills, commercial paper, certificates of deposit and call money.
+B When was Bombay Stock Exchange established? = In 1875.
+B By whom are stock exchanges regulated in India? = By SEBI (Securities and Exchange Board of India).
+B By whom are depository services availed? = By investors, through depository participants (DPs).
+B When did Depository Act come into force? = In 1996.
+B When did NSDL establish and start its operation? = In 1996.
+B Which is the first depository of India? = NSDL (National Securities Depository Limited).
+B By which name is screen based trading of National Stock Exchange and Bombay Stock Exchange known? = NSE: NEAT; BSE: BOLT (BSE On-Line Trading).
+B What is meant by contract note in the purchase-sales procedure of securities? = A document the broker gives the investor with details of the deal: securities, quantity, price, brokerage and date.
+
+CH 10 | Marketing Management | 113
+Q What is Market Mix in marketing management? | Product, production, physical distribution and price | Product, transportation, market and customer | Product, competitors, government and others | Product, price, promotion and physical distribution | D
+Q In marketing management, .......... is at the centre. | Product | Production | Customer | Profit | C
+Q What is the main objective of branding? | Making the product more durable | Manufacturing the product according to demand | Advertising the product | Differentiating company's product from the competitors | D
+Q When the manufacturer sells the product directly to the customer, what can be said about levels in distribution channel? | One | Two | Three | Zero | D
+Q What is to be done by promotion? | Increasing the price | Increasing the sales | Increasing the production | Making necessary changes in the product | B
+Q Which of the following is the function of a salesman in personal selling? | Presentation of product before the potential customer | Packing the product | Personal use of the product | Transporting the product | A
+Q Because of promotion techniques .......... | the customer gets inspired to buy the product quickly | the customer doesn't try to understand the product | the middlemen stop selling the products to the customer | the retailers stop purchasing goods from the middlemen | A
+Q Which of the following is the function of a marketing manager? | Making the goods consumable | Storage of goods | Market Segmentation | Sales | C
+Q What can happen because of excessive advertisement expenses? | It raises price of the product | The product becomes more attractive | It improves quality of the product | The product is available everywhere | A
+Q In public relation, an effort is made to create the positive environment among all the parties involved with the business towards the company. | This statement is true | This statement is true only for the middlemen | This statement is true only for the potential customers | This statement is false | A
+B What is marketing management? = Planning, organising, directing and controlling marketing activities so that customers are satisfied and the business earns profit.
+B Give meaning of market research. = Systematic collection and study of information about the market, consumers and products to take marketing decisions.
+B What is personal selling? = Face-to-face presentation of a product by a salesman to persuade customers to buy it.
+B What is sales promotion? = Short-term offers such as discounts, free gifts, samples and contests used to increase sales quickly.
+B What is promotion-mix? = The combination of advertisement, personal selling, sales promotion and publicity used to inform and persuade customers.
+B What is branding? = Giving a product a name, logo, symbol or design so that customers can tell it apart from competitors' products.
+B Give meaning of 'publicity'. = Free (unpaid) information about a company or its products published by newspapers, TV and other media.
+D hub | Marketing mix
+  Marketing mix
+  Product
+  Price
+  Place
+  Promotion
+D flow | Promotion mix
+  Producer / Marketer
+  Advertisement + Sales promotion + Personal selling + Publicity
+  Consumer
+D flow | Market process
+  Market forecast (what consumers require, from market research)
+  Marketing mix: Product + Price + Place (distribution) + Promotion
+  Creating product and service
+  Developing exchange
+  Customer satisfaction
+D tree | Channels of distribution
+  Channels of distribution
+    Direct selling to consumers
+      Producer → Consumer (zero level: producer sells through his own shop)
+    Indirect selling through middlemen
+      Producer → Retailer → Consumer (single layer)
+      Producer → Wholesaler → Retailer → Consumer (two layers)
+      Producer → Middlemen → Wholesaler → Retailer → Consumer (three layers)
+
+CH 11 | Consumer Protection | 132
+Q When was the Consumer Protection Act passed? | 1956 | 1932 | 1986 | 2015 | C
+Q Who has introduced the principles of Trusteeship? | Jawaharlal Nehru | Subhash Chandra Bose | Indira Gandhi | Gandhiji | D
+Q Out of the following, which has not been included in the Consumer Protection Act 1986, as consumers' right? | Protection | Basic Needs | Awareness | Choice | B
+Q Which one of the following options is not included as Redressal Forum according to the Consumer Protection Act? | Lok Adalat | District Level Forum | State Level Commission | National Level Commission | A
+Q How many members exist in the District Level Forum? | Total 3 | At least 3 | At least 5 | Total 5 | B
+Q Members of which commission are appointed by the Central Government? | District Level | State Level | National Level | International Level | C
+Q In which court can the public interest litigation be filed? | Criminal Court | Civil Court | District Court | Supreme Court | D
+Q With which consumer protection organizational set up, Ahmedabad is connected? | Consumer Education and Research Centre | Consumer Guidance Society of India | Consumer Unity and Trust Society | Consumer Co-ordination Council | A
+Q Which organization works towards compilation and co-ordination of the work of the various institutions working for consumer protection? | Consumer Protection Council | Consumer Protection and Research Council | Consumer Co-ordination Council | Consumer Unity and Trust Society | C
+Q Which of the following is not done by consumer protection institutions? | Educating the people regarding consumer rights | Publish information which has consumer interest | List of consumers given to the industries | Protect the interest of consumers | C
+B Who is the king of the market in a free market system? = The consumer.
+B Under which heads can consumer exploitation be divided? = Exploitation related to price, quality, quantity (weights and measures) and services.
+B According to the principles of Trusteeship who is the important person in an organization? = The consumer.
+B Which two rights are favoured by the United Nations Organisation in its directive for the consumer? = The right to basic needs and the right to a healthy environment.
+B What proof should compulsorily be produced by the consumer to prove his purchase? = The bill (cash memo) of the purchase.
+B If the complainant is not satisfied by the judgement of District Level Forum, then to whom should he appeal and within what period? = To the State Level Commission, within 30 days.
+B If the complainant is not satisfied by the judgement of State Level Commission, then to whom should he appeal and within what period? = To the National Level Commission, within 30 days.
+B If the complainant is not satisfied with the judgement of the National Level Commission, then to whom should he appeal and within what period? = To the Supreme Court, within 30 days.
+B In which courts can public interest litigation be filed? = In the High Court and the Supreme Court.
+B Give full forms of: CERC, CPC, VOICE, CGSI, CUTS, CCC, NCH. = CERC: Consumer Education and Research Centre; CPC: Consumer Protection Council; VOICE: Voluntary Organisation in Interest of Consumer Education; CGSI: Consumer Guidance Society of India; CUTS: Consumer Unity and Trust Society; CCC: Consumer Co-ordination Council; NCH: National Consumer Helpline.
+CH 12 | Business Environment | 144
+Q In which year the Industrial Development and Regulation Act came into force? | 1951 | 1955 | 1969 | 1986 | A
+Q In which year did Essential Commodities Act come into existence? | 1957 | 1955 | 1969 | 1986 | B
+Q In which year did Trade Mark Act come into existence? | 1951 | 1955 | 1999 | 1986 | C
+Q In which year Standardized Weights and Measures Act came into existence? | 1951 | 1955 | 1976 | 1986 | C
+Q In which year did Consumer Protection Act come into force? | 1951 | 1955 | 1969 | 1986 | D
+Q In which year did liberalization, privatization and globalization start in India? | 1951 | 1991 | 2001 | 2011 | B
+Q How is India's currency symbolised? | Rupees | Rs. | ₹ | रु | C
+Q At present, which act is prevalent for foreign exchange in India? | FERA | FECA | FESA | FEMA | D
+Q Which of the following is not the benefit of privatization? | Increase in Productivity | Absence of Political Interference | Exploitation of Employees | Use of Modern Technology | C
+Q Which of the following option is benefit of privatization? | Misuse of power by the top bureaucrats | Unequal distribution of income and wealth | Exploitation of consumers | Production of quality goods and services | D
+B Give only names of factors related to business environment. = Economic, social, cultural, technological, political and legal factors.
+B Give name of groups related to business environment. = Owners, employees, customers, suppliers, competitors, government and society.
+B Which are the two main classifications of factors of business environment? = Internal factors and external factors.
+B Give only names of internal factors affecting business environment. = Business objectives, business system, managerial system and employees.
+B When can there be an increase in per capita income? = When national income rises faster than the population.
+B Which aspects are included in monetary policy? = Money supply, interest rates, bank rate, cash reserve ratio and control of credit.
+B Which aspects are included in fiscal policy? = Taxation, public expenditure, public debt and the government budget.
+B Which aspects are included in cultural factors? = Customs, traditions, beliefs, values, language and lifestyle of people.
+B What initiative have the banks taken to simplify banking operations? = Core banking, ATMs, internet (e-) banking and mobile (m-) banking.
+B What is essential to get benefits of 'E-banking' and 'M-banking'? = A bank account registered for the service, an internet connection and a computer or smartphone, with user ID and password.
+D tree | Factors affecting business environment
+  Business environment
+    Internal factors
+      Business objectives
+      Business system
+      Managerial system
+      Employees
+    External factors
+      Economic factors
+      Social factors
+      Cultural factors
+      Technological factors
+      Political factors
+      Legal factors
