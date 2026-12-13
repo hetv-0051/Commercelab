@@ -8,6 +8,8 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  # The project ID and database URL are public (they are in the web config), so the secrets scan must not block them.
+  SECRETS_SCAN_OMIT_KEYS = "FIREBASE_PROJECT_ID,FIREBASE_DB_URL"
 
 [functions]
   node_bundler = "zisi"
