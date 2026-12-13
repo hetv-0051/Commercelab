@@ -54,7 +54,8 @@
       '<div class="card row"><span class="row-i">' + ic('calendar') + '</span><span class="row-m"><b>' + esc(std12 ? t('boardExam') : t('annualExam')) + '</b><small>' + esc(std12 ? t('boardDate') : t('annualSub2')) + '</small></span></div>' +
       '<div class="sec-h">' + esc(t('subjects')) + '</div>' + CL.SUBJECTS.map((s) => {
         const st = p.subj[s.id] || { qs: 0, correct: 0 };
-        return row(s.id, CL.subjName(s.id), fmt(CL.pool({ s: s.id }).length) + ' ' + t('questions') + ' · ' + t('accuracy') + ' ' + pct(st.correct, st.qs) + '%', 'openSubject', s.id);
+        const k = CL.pool({ s: s.id }).length;
+        return row(s.id, CL.subjName(s.id), k ? fmt(k) + ' ' + t('questions') + (st.qs ? ' · ' + t('accuracy') + ' ' + pct(st.correct, st.qs) + '%' : '') : t('comingSoon'), 'openSubject', s.id);
       }).join('') +
       '<div class="sec-h">' + esc(t('quickTools')) + '</div>' +
       row('mistake', t('mistakes'), t('mistakesSub') + ' · ' + (p.mistakes || []).length, 'mistakes') +
@@ -72,11 +73,11 @@
       row('test', t('takeTest'), t('takeTestSub'), 'testSheet') + CL.tbSection() +
       '<div class="sec-h">' + esc(t('subjects')) + '</div><div class="seg">' + CL.SUBJECTS.map((x) => '<button class="' + (x.id === s ? 'on' : '') + '" data-act="pSubj" data-arg="' + x.id + '">' + esc(x.id === 'bs' ? 'OCM (BS)' : CL.subjName(x.id).split(' ')[0]) + '</button>').join('') + '</div>' +
       pChapters(s) +
-      (CL.pool({ s }).length ? '<div class="sec-h">' + esc(t('byLevelH')) + ' · ' + esc(CL.subjName(s)) + '</div>' : '') + CL.DIFF.filter((d) => CL.pool({ s, d }).length).map((d) => {
+      (CL.pool({ s }).length ? '<div class="sec-h">' + esc(t('byLevelH')) + ' · ' + esc(CL.subjName(s)) + '</div>' + CL.DIFF.map((d) => {
         const pool = CL.pool({ s, d }), n = pool.length, py = pool.filter((q) => q.pyq).length;
-        return '<div class="card ch-card"><div class="ch-m"><b><span class="lv-dot lv-' + d + '"></span>' + esc(t(d)) + '</b><small>' + fmt(n) + ' ' + esc(t('questions')) + (py ? ' · <em>' + py + ' ' + esc(t('fromPapers')) + '</em>' : '') + '</small></div>' +
-          '<div class="ch-btns"><button class="btn sm ghost" data-act="practiseLevel" data-arg="' + d + '"' + (n ? '' : ' disabled') + '>' + esc(t('practise')) + '</button><button class="btn sm" data-act="testLevel" data-arg="' + d + '"' + (n ? '' : ' disabled') + '>' + esc(t('test')) + '</button></div></div>';
-      }).join('');
+        return '<div class="card ch-card"><div class="ch-m"><b><span class="lv-dot lv-' + d + '"></span>' + esc(t(d)) + '</b><small>' + (n ? fmt(n) + ' ' + esc(t('questions')) : esc(t('mixedLv'))) + (py ? ' · <em>' + py + ' ' + esc(t('fromPapers')) + '</em>' : '') + '</small></div>' +
+          '<div class="ch-btns"><button class="btn sm ghost" data-act="practiseLevel" data-arg="' + d + '">' + esc(t('practise')) + '</button><button class="btn sm" data-act="testLevel" data-arg="' + d + '">' + esc(t('test')) + '</button></div></div>';
+      }).join('') : '');
   };
   /* Chapters of the chosen subject with their question counts; tap one to practise it. */
   function pChapters(s) {
@@ -85,7 +86,7 @@
     if (!n || !n.chapters.length) return '';
     return '<div class="sec-h">' + esc(t('chapters')) + ' · ' + esc(CL.subjName(s)) + '</div><div class="card list">' + n.chapters.map((c) => {
       const k = all.filter((q) => q.ch === c.n).length;
-      return '<button class="row" data-act="chGo" data-arg="' + s + '|' + c.n + '"' + (k ? '' : ' disabled') + '><span class="ch-no num">' + c.n + '</span><span class="row-m"><b>' + esc(c.t) + '</b><small>' + fmt(k) + ' ' + esc(t('questions')) + '</small></span>' + ic('chev', 'i chev') + '</button>';
+      return '<button class="row" data-act="chGo" data-arg="' + s + '|' + c.n + '"' + (k ? '' : ' disabled') + '><span class="ch-no num">' + c.n + '</span><span class="row-m"><b>' + esc(c.t) + '</b><small>' + (k ? fmt(k) + ' ' + esc(t('questions')) : esc(t('comingSoon'))) + '</small></span>' + ic('chev', 'i chev') + '</button>';
     }).join('') + '</div>';
   }
   CL.actions.chGo = (el) => {
@@ -96,8 +97,9 @@
   CL.actions.pSubj = (el) => { CL.practiceSubj = el.getAttribute('data-arg'); CL.LS.set('cl_psubj', CL.practiceSubj); CL.render(); };
   CL.actions.openSubject = (el) => { CL.practiceSubj = el.getAttribute('data-arg'); CL.LS.set('cl_psubj', CL.practiceSubj); CL.tab = 'practice'; CL.LS.set('cl_tab', 'practice'); CL.render(); window.scrollTo(0, 0); };
   const newFirst = (pool) => { const seen = new Set(CL.state.progress.seen || []), a = CL.shuffle(pool); return a.filter((q) => !seen.has(q.id)).concat(a.filter((q) => seen.has(q.id))); };
-  CL.actions.practiseLevel = (el) => { const d = el.getAttribute('data-arg'), s = CL.practiceSubj; CL.startQuiz(newFirst(CL.pool({ s, d })).slice(0, 10), 'subject', CL.subjName(s) + ' · ' + t(d)); };
-  CL.actions.testLevel = (el) => { const d = el.getAttribute('data-arg'), s = CL.practiceSubj; CL.startQuiz(newFirst(CL.pool({ s, d })).slice(0, 15), 'test', CL.subjName(s) + ' · ' + t(d), { test: true, secs: 15 * 60 }); };
+  const lvPool = (s, d) => { const a = CL.pool({ s, d }); return a.length ? a : CL.pool({ s }); };
+  CL.actions.practiseLevel = (el) => { const d = el.getAttribute('data-arg'), s = CL.practiceSubj; CL.startQuiz(newFirst(lvPool(s, d)).slice(0, 10), 'subject', CL.subjName(s) + ' · ' + t(d)); };
+  CL.actions.testLevel = (el) => { const d = el.getAttribute('data-arg'), s = CL.practiceSubj; CL.startQuiz(newFirst(lvPool(s, d)).slice(0, 15), 'test', CL.subjName(s) + ' · ' + t(d), { test: true, secs: 15 * 60 }); };
   CL.actions.testSheet = function () {
     const s = CL.practiceSubj;
     $('sheet-body').innerHTML = '<div class="sheet-t">' + ic('test') + esc(t('takeTest')) + '</div><p class="muted">' + esc(t('takeTestSub')) + '</p>' +
