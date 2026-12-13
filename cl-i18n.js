@@ -50,7 +50,16 @@ CL.TEXT = {
     f1t: 'Section A practice', f1s: 'Textbook MCQs, chapter-wise, with explanations', f2t: 'Section B answers', f2s: 'Model answers from the textbook, with page numbers',
     f3t: 'Tests and progress', f3s: 'Timed tests, streaks, XP and your weak chapters', f4t: 'English and Gujarati', f4s: 'Accounts, Statistics, Economics, OCM',
     installT: 'Add to Home Screen', installS: 'Open CommerceLab like an app', authFoot: 'Made for GSEB Commerce students',
-    netErr: 'Could not reach the CommerceLab server. Check your internet and try again.'
+    netErr: 'Could not reach the CommerceLab server. Check your internet and try again.',
+    marksN: '{n} marks', insights: 'Insights', insNeed: 'Answer 10 questions to see your insights.', insBest: 'Strongest: {s} ({p}%)', insWeak: 'Needs work: {s} ({p}%)',
+    insNone: 'Not started yet: {s}', insUp: 'Improving: last 3 sessions {a}% vs {b}% before', insDown: 'Dropping: last 3 sessions {a}% vs {b}% before', insWeek: '{n} questions in the last 7 days',
+    activity: 'Last 30 days', activeDays: '{n} active days', bestStreakN: 'Best streak {n} days', trend: 'Accuracy trend', trendNeed: 'Finish 3 practice sessions to see your trend.',
+    lastN: 'Last {n} sessions', lastAcc: 'Latest {p}%', weakCh: 'Weak chapters', weakNone: 'No weak chapters yet. Chapters below 60% (after 5 answers) show here.',
+    strategy: 'Board exam strategy', st1t: 'Read the paper for the first 15 minutes', st1s: 'Mark the questions you know best and start with them.',
+    st2t: 'Section A first, but fast', st2s: 'Do the MCQs and one-mark questions quickly; keep most of the time for long answers.',
+    st3t: 'Accounts: format, then figures', st3s: 'Draw the account or statement format, show working notes, and tally the totals.',
+    st4t: 'Theory: points with headings', st4s: 'Write definitions as in the textbook, then points with short explanations.',
+    st5t: 'Keep 10 minutes to check', st5s: 'Check question numbers, totals, units and that nothing is left unanswered.', highW: 'High weightage', topicsN: '{n} topics', mostN: '{n} most asked'
   },
   gu: {
     back: 'પાછા', sendLink: 'રીસેટ લિંક મોકલો', setupSub: 'GSEB કોમર્સ · 20 સેકન્ડ લાગશે', prev: 'પાછળ', skipped: 'છોડેલા', submit: 'ટેસ્ટ સબમિટ કરો',
@@ -100,7 +109,16 @@ CL.TEXT = {
     f1t: 'વિભાગ A પ્રેક્ટિસ', f1s: 'પાઠ્યપુસ્તકના MCQ, પ્રકરણ પ્રમાણે, સમજૂતી સાથે', f2t: 'વિભાગ B જવાબ', f2s: 'પાઠ્યપુસ્તકમાંથી નમૂનારૂપ જવાબ, પાના નંબર સાથે',
     f3t: 'ટેસ્ટ અને પ્રગતિ', f3s: 'સમયબદ્ધ ટેસ્ટ, સ્ટ્રીક, XP અને નબળા પ્રકરણ', f4t: 'અંગ્રેજી અને ગુજરાતી', f4s: 'નામાના મૂળતત્ત્વો, આંકડાશાસ્ત્ર, અર્થશાસ્ત્ર, વાણિજ્ય વ્યવસ્થા',
     installT: 'હોમ સ્ક્રીન પર ઉમેરો', installS: 'CommerceLab ને ઍપ જેમ ખોલો', authFoot: 'GSEB કોમર્સ વિદ્યાર્થીઓ માટે',
-    netErr: 'CommerceLab સર્વર સુધી પહોંચી શકાયું નહીં. ઇન્ટરનેટ તપાસી ફરી પ્રયત્ન કરો.'
+    netErr: 'CommerceLab સર્વર સુધી પહોંચી શકાયું નહીં. ઇન્ટરનેટ તપાસી ફરી પ્રયત્ન કરો.',
+    marksN: '{n} ગુણ', insights: 'તારણો', insNeed: 'તારણો જોવા 10 પ્રશ્નોના જવાબ આપો.', insBest: 'સૌથી મજબૂત: {s} ({p}%)', insWeak: 'વધુ મહેનત જોઈએ: {s} ({p}%)',
+    insNone: 'હજી શરૂ નથી કર્યું: {s}', insUp: 'સુધારો: છેલ્લા 3 સત્ર {a}%, પહેલાં {b}%', insDown: 'ઘટાડો: છેલ્લા 3 સત્ર {a}%, પહેલાં {b}%', insWeek: 'છેલ્લા 7 દિવસમાં {n} પ્રશ્નો',
+    activity: 'છેલ્લા 30 દિવસ', activeDays: '{n} સક્રિય દિવસ', bestStreakN: 'શ્રેષ્ઠ સ્ટ્રીક {n} દિવસ', trend: 'ચોકસાઈનો વલણ', trendNeed: 'વલણ જોવા 3 પ્રેક્ટિસ સત્ર પૂરા કરો.',
+    lastN: 'છેલ્લા {n} સત્ર', lastAcc: 'છેલ્લું {p}%', weakCh: 'નબળા પ્રકરણ', weakNone: 'હજી કોઈ નબળું પ્રકરણ નથી. 5 જવાબ પછી 60% થી ઓછા પ્રકરણ અહીં દેખાશે.',
+    strategy: 'બોર્ડ પરીક્ષાની રણનીતિ', st1t: 'પહેલી 15 મિનિટ પેપર વાંચો', st1s: 'સૌથી સારા આવડતા પ્રશ્નો નિશાની કરો અને ત્યાંથી શરૂ કરો.',
+    st2t: 'પહેલાં વિભાગ A, પણ ઝડપથી', st2s: 'MCQ અને એક ગુણના પ્રશ્નો ઝડપથી કરો; લાંબા જવાબ માટે વધુ સમય રાખો.',
+    st3t: 'નામું: પહેલાં નમૂનો, પછી આંકડા', st3s: 'ખાતા કે પત્રકનો નમૂનો દોરો, કાર્યનોંધ બતાવો અને સરવાળા મેળવો.',
+    st4t: 'સિદ્ધાંત: શીર્ષક સાથે મુદ્દા', st4s: 'વ્યાખ્યા પાઠ્યપુસ્તક પ્રમાણે લખો, પછી ટૂંકી સમજૂતી સાથે મુદ્દા.',
+    st5t: 'તપાસવા 10 મિનિટ રાખો', st5s: 'પ્રશ્ન નંબર, સરવાળા, એકમ તપાસો અને કંઈ બાકી નથી તે જુઓ.', highW: 'વધુ ભારાંક', topicsN: '{n} મુદ્દા', mostN: '{n} વધુ પુછાયેલા'
   }
 };
 CL.lang = function () { return (CL.state && CL.state.ui && CL.state.ui.lang) || 'en'; };

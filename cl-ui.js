@@ -46,7 +46,7 @@
       '<div class="card"><div class="board"><span class="board-i">' + ic('cap') + '</span><span><b>' + esc(t('yourBoard', { std: prof.std })) + '</b><small>' + esc(t('yourBoardSub', { medium: medName(prof.medium) })) + '</small></span></div>' +
         (has ? '<div class="counts">' + fmt(CL.pool().length) + ' ' + esc(t('practiceQs')) + ' · ' + counts + (pyq ? ' · ' + fmt(pyq) + ' ' + esc(t('fromPapers')) : '') + '</div>' : '') + '</div>' +
       levelCard() +
-      '<div class="card"><div class="streak-k">' + ic('flame') + esc(t('dailyStreak')) + '</div><div class="streak-n num">' + CL.streakNow() + '<small>' + esc(t('days')) + '</small></div>' +
+      '<div class="card streak-card' + (CL.streakNow() ? ' hot' : '') + '"><span class="sk-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><div class="streak-k">' + ic('flame') + esc(t('dailyStreak')) + '</div><div class="streak-n num">' + CL.streakNow() + '<small>' + esc(t('days')) + '</small></div>' +
         '<div class="muted">' + esc(t('bestDays', { n: p.bestStreak })) + '</div>' +
         '<div class="dots">' + dots.map((d, i) => '<span class="dot' + (d ? ' on' : '') + (i === todayIdx ? ' today' : '') + '"><i>' + (d ? ic('check') : '') + '</i>' + letters[i] + '</span>').join('') + '</div>' +
         '<div class="goal"><span>' + esc(t('goal')) + '</span><b class="num">' + esc(t('goalQs', { a: Math.min(todayQs, CL.DAILY_GOAL), b: CL.DAILY_GOAL })) + '</b></div><div class="bar"><i style="width:' + pct(Math.min(todayQs, CL.DAILY_GOAL), CL.DAILY_GOAL) + '%"></i></div></div>' +
@@ -118,13 +118,77 @@
   CL.renderSyllabus = function () {
     const prof = CL.state.profile || {};
     $('tab-syllabus').innerHTML = '<div class="sec-h" style="margin-top:4px">' + esc(t('syllabusH', { std: prof.std })) + '</div>' +
-      CL.SUBJECTS.map((s) => { const ch = CL.syllabusChapters(s.id); return '<div class="card subj-card"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) + '</b><small>' + esc(ch ? t('tbSub', { n: CL.pool({ s: s.id }).filter((q) => q.src === 'textbook').length, c: CL.notesFor(s.id).chapters.length }) : t('chWeight')) + '</small></span><span class="pill-n">' + fmt(CL.pool({ s: s.id }).length) + ' Q</span></div>' + ch; }).join('') +
+      CL.SUBJECTS.map((s) => { const ch = CL.syllabusChapters(s.id); return '<details class="card syl-subj"><summary class="subj-card"><span class="row-i">' + ic(s.id) + '</span><span class="row-m"><b>' + esc(CL.subjName(s.id)) + '</b><small>' + esc(ch ? t('tbSub', { n: CL.pool({ s: s.id }).filter((q) => q.src === 'textbook').length, c: CL.notesFor(s.id).chapters.length }) : t('chWeight')) + '</small></span><span class="pill-n">' + fmt(CL.pool({ s: s.id }).length) + ' Q</span>' + ic('chev', 'i chev') + '</summary><div class="syl">' + ch + '</div></details>'; }).join('') +
       (CL.SUBJECTS.every((s) => CL.notesFor(s.id)) ? '' : '<div class="card soon">' + ic('syllabus') + '<div>' + esc(t('syllabusSoon')) + '</div></div>');
   };
 
   /* Notes: see cl-notes.js */
 
   /* ── PROGRESS ── */
+  const pctOf = (st) => (st && st.qs ? Math.round(st.correct / st.qs * 100) : 0);
+  /* Insights: short sentences from the student's own numbers. */
+  function insights() {
+    const p = CL.state.progress, out = [];
+    if (p.qs < 10) return '<div class="sec-h">' + esc(t('insights')) + '</div><div class="card muted">' + esc(t('insNeed')) + '</div>';
+    const done = CL.SUBJECTS.filter((s) => (p.subj[s.id] || {}).qs >= 5).sort((a, b) => pctOf(p.subj[b.id]) - pctOf(p.subj[a.id]));
+    if (done.length) out.push(['ok', t('insBest', { s: CL.subjName(done[0].id), p: pctOf(p.subj[done[0].id]) })]);
+    if (done.length > 1) out.push(['warn', t('insWeak', { s: CL.subjName(done[done.length - 1].id), p: pctOf(p.subj[done[done.length - 1].id]) })]);
+    const untouched = CL.SUBJECTS.filter((s) => !(p.subj[s.id] || {}).qs);
+    if (untouched.length) out.push(['info', t('insNone', { s: untouched.map((s) => CL.subjName(s.id)).join(', ') })]);
+    const r = (p.recent || []).filter((x) => x.n), acc = (l) => l.reduce((a, x) => a + x.right, 0) / Math.max(1, l.reduce((a, x) => a + x.n, 0)) * 100;
+    if (r.length >= 6) { const a = Math.round(acc(r.slice(-3))), b = Math.round(acc(r.slice(-6, -3))); out.push(a >= b ? ['ok', t('insUp', { a, b })] : ['warn', t('insDown', { a, b })]); }
+    const week = Object.entries(p.days || {}).filter(([d]) => d > CL.dayAdd(CL.today(), -7)).reduce((a, [, v]) => a + v, 0);
+    out.push(['info', t('insWeek', { n: week })]);
+    return '<div class="sec-h">' + esc(t('insights')) + '</div><div class="card ins">' + out.map(([k, x]) => '<div class="ins-r ' + k + '"><i></i><span>' + esc(x) + '</span></div>').join('') + '</div>';
+  }
+  /* Last 30 days: one square per day, darker = more questions. */
+  function activity() {
+    const p = CL.state.progress, today = CL.today(), cells = [];
+    let active = 0;
+    for (let i = 29; i >= 0; i--) {
+      const d = CL.dayAdd(today, -i), v = (p.days || {})[d] || 0; if (v) active++;
+      cells.push('<i class="l' + (v === 0 ? 0 : v < 10 ? 1 : v < 20 ? 2 : v < 40 ? 3 : 4) + (i === 0 ? ' today' : '') + '" title="' + d + ': ' + v + '"></i>');
+    }
+    return '<div class="sec-h">' + esc(t('activity')) + '</div><div class="card"><div class="heat">' + cells.join('') + '</div>' +
+      '<div class="heat-f"><span>' + esc(t('activeDays', { n: active })) + '</span><span>' + esc(t('bestStreakN', { n: p.bestStreak || 0 })) + '</span></div></div>';
+  }
+  /* Accuracy of the last practice sessions as a small line chart. */
+  function trend() {
+    const r = (CL.state.progress.recent || []).filter((x) => x.n).slice(-12);
+    if (r.length < 3) return '<div class="sec-h">' + esc(t('trend')) + '</div><div class="card muted">' + esc(t('trendNeed')) + '</div>';
+    const W = 300, H = 110, L = 26, B = 16, T = 8, R = 8, cw = W - L - R, chh = H - B - T;
+    const pts = r.map((x, i) => [L + i / (r.length - 1) * cw, T + (1 - x.right / x.n) * chh]);
+    const line = pts.map((q) => q[0].toFixed(1) + ',' + q[1].toFixed(1)).join(' ');
+    const grid = [0, 50, 100].map((v) => { const y = T + (1 - v / 100) * chh; return '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"/><text x="' + (L - 4) + '" y="' + (y + 3) + '">' + v + '</text>'; }).join('');
+    const last = Math.round(r[r.length - 1].right / r[r.length - 1].n * 100);
+    return '<div class="sec-h">' + esc(t('trend')) + '</div><div class="card"><svg class="trend" viewBox="0 0 ' + W + ' ' + H + '">' + grid +
+      '<polygon class="ar" points="' + L + ',' + (T + chh) + ' ' + line + ' ' + (W - R) + ',' + (T + chh) + '"/><polyline points="' + line + '"/>' +
+      pts.map((q) => '<circle cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="3"/>').join('') + '</svg>' +
+      '<div class="heat-f"><span>' + esc(t('lastN', { n: r.length })) + '</span><span>' + esc(t('lastAcc', { p: last })) + '</span></div></div>';
+  }
+  /* Weak chapters: below 60% after at least 5 answers in that chapter. Tap to practise that chapter. */
+  function weakCh() {
+    const m = CL.LS.get('cl_chs_' + (CL.state.uid || ''), {}), rows = [];
+    for (const [k, st] of Object.entries(m)) {
+      const [s, ch] = k.split('|'), n = CL.notesFor(s); if (!n || st.qs < 5 || pctOf(st) >= 60) continue;
+      const c = n.chapters.find((x) => x.n === +ch); if (!c) continue;
+      rows.push({ s, ch: +ch, title: c.t, p: pctOf(st), st });
+    }
+    rows.sort((a, b) => a.p - b.p);
+    const body = rows.length ? rows.slice(0, 6).map((x) => '<button class="row wk" data-act="weakGo" data-arg="' + x.s + '|' + x.ch + '"><span class="ch-no num">' + x.ch + '</span><span class="row-m"><b>' + esc(x.title) + '</b><small>' + esc(CL.subjName(x.s)) + ' · ' + x.st.correct + '/' + x.st.qs + '</small></span><b class="num no">' + x.p + '%</b>' + ic('chev', 'i chev') + '</button>').join('')
+      : '<div class="muted">' + esc(t('weakNone')) + '</div>';
+    return '<div class="sec-h">' + esc(t('weakCh')) + '</div><div class="card list">' + body + '</div>';
+  }
+  CL.actions.weakGo = (el) => {
+    const [s, ch] = el.getAttribute('data-arg').split('|'), n = CL.notesFor(s), c = n && n.chapters.find((x) => x.n === +ch);
+    const pool = CL.pool({ s }).filter((q) => q.ch === +ch);
+    if (!pool.length) return CL.toast(t('noQuestions'));
+    CL.startQuiz(CL.shuffle(pool).slice(0, 15), 'weak', CL.subjName(s) + ' · ' + t('chN', { n: ch }) + (c ? '' : ''));
+  };
+  /* Exam strategy for GSEB Commerce board papers. */
+  function strategy() {
+    return '<div class="sec-h">' + esc(t('strategy')) + '</div><div class="card list strat">' + [1, 2, 3, 4, 5].map((i) => '<div class="row"><span class="ch-no num">' + i + '</span><span class="row-m"><b>' + esc(t('st' + i + 't')) + '</b><small>' + esc(t('st' + i + 's')) + '</small></span></div>').join('') + '</div>';
+  }
   CL.renderProgress = function () {
     const p = CL.state.progress;
     const bar = (label, st) => '<div class="mrow"><div class="mrow-h"><span>' + esc(label) + '</span><b class="num">' + pct(st.correct, st.qs) + '% <small>(' + st.correct + '/' + st.qs + ')</small></b></div><div class="bar"><i style="width:' + pct(st.correct, st.qs) + '%"></i></div></div>';
@@ -134,10 +198,15 @@
         '<div class="big-pct num">' + pct(p.correct, p.qs) + '%</div><div class="muted center">' + fmt(p.sessions) + ' ' + esc(t('sessions')) + '</div>' +
         '<div class="stat-row" style="--n:4;margin-top:8px"><div><b>' + fmt(p.qs) + '</b><span>' + esc(t('attempted')) + '</span></div><div><b class="ok">' + fmt(p.correct) + '</b><span>' + esc(t('correct')) + '</span></div>' +
         '<div><b class="no">' + fmt(p.qs - p.correct) + '</b><span>' + esc(t('wrong')) + '</span></div><div><b>' + CL.streakNow() + '</b><span>' + esc(t('streakShort')) + '</span></div></div></div>' +
+      insights() + activity() + trend() +
       '<div class="sec-h">' + esc(t('subjMastery')) + '</div><div class="card">' + CL.SUBJECTS.map((s) => bar(CL.subjName(s.id), p.subj[s.id] || { qs: 0, correct: 0 })).join('') + '</div>' +
+      weakCh() +
       '<div class="sec-h">' + esc(t('levelBreak')) + '</div><div class="card">' + CL.DIFF.map((d) => bar(t(d), p.diff[d] || { qs: 0, correct: 0 })).join('') + '</div>' +
       '<div class="sec-h">' + esc(t('recent')) + '</div><div class="card">' + (rec.length ? rec.map((r) => '<div class="rec"><span>' + esc(r.label) + '<small> · ' + new Date(r.at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' }) + '</small></span><b class="num">' + r.right + '/' + r.n + '</b></div>').join('') : '<div class="muted">' + esc(t('nothingYet')) + '</div>') + '</div>';
   };
+
+  const _rp = CL.renderProgress;
+  CL.renderProgress = function () { _rp(); $('tab-progress').insertAdjacentHTML('beforeend', strategy()); };
 
   /* ── PROFILE ── */
   CL.renderProfile = function () {

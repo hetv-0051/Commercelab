@@ -29,8 +29,10 @@ function parse(file) {
       out.abbr.push([body.slice(0, k).trim(), body.slice(k + 3).trim()]); return;
     }
     if (tag === 'CH') {
-      const [n, title, page, part] = body.split('|').map((x) => x.trim());
+      // CH n | title | page | part | marks   (marks = chapter weightage from the official GSEB blueprint; leave empty if unknown)
+      const [n, title, page, part, marks] = body.split('|').map((x) => x.trim());
       ch = { n: +n, t: title, page: +page || null, part: +part || null, topics: [], formulas: [], mcq: [], secB: [], diagrams: [] };
+      if (+marks) ch.marks = +marks;
       if (!ch.n) throw new Error(at + 'chapter number');
       out.chapters.push(ch); return;
     }

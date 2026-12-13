@@ -118,10 +118,18 @@
   CL.actions.notesBack = () => { const v = CL.state.notesView; if (v && v.ch) delete v.ch; else CL.state.notesView = null; CL.render(); window.scrollTo(0, 0); };
 
   /* ── Syllabus: chapter list per subject (from the textbook index) ── */
+  /* Syllabus: each chapter opens to show its topics. Weightage tags only where the official blueprint marks are entered. */
   CL.syllabusChapters = function (s) {
     const n = CL.notesFor(s);
     if (!n) return '';
-    return '<div class="card syl">' + n.chapters.map((c) => '<div class="syl-r"><span class="ch-no num">' + c.n + '</span><span class="syl-t">' + esc(c.t) + '</span>' +
-      (c.page ? '<small class="num">' + esc((c.part ? t('partN', { n: c.part }) + ' · ' : '') + t('pageShort', { n: c.page })) + '</small>' : '') + '</div>').join('') + '</div>';
+    const marks = n.chapters.map((c) => c.marks || 0).filter(Boolean).sort((a, b) => b - a);
+    const high = marks.length ? marks[Math.min(2, marks.length - 1)] : Infinity;      // top 3 chapters by marks
+    return n.chapters.map((c) => {
+      const tags = (c.marks ? '<span class="tag">' + esc(t('marksN', { n: c.marks })) + '</span>' : '') + (c.marks && c.marks >= high ? '<span class="tag hot">' + esc(t('highW')) + '</span>' : '');
+      const most = c.topics.filter((x) => x[1]).length;
+      return '<details class="syl-ch"><summary><span class="ch-no num">' + c.n + '</span><span class="syl-t">' + esc(c.t) +
+        '<small>' + esc([c.page ? (c.part ? t('partN', { n: c.part }) + ' · ' : '') + t('pageShort', { n: c.page }) : '', t('topicsN', { n: c.topics.length }), most ? t('mostN', { n: most }) : ''].filter(Boolean).join(' · ')) + '</small></span>' + tags + ic('chev', 'i chev') + '</summary>' +
+        '<ul class="syl-tp">' + c.topics.map(([x, m]) => '<li' + (m ? ' class="m"' : '') + '>' + esc(x) + (m ? ' <span class="tag hot">' + esc(t('mostAsked')) + '</span>' : '') + '</li>').join('') + '</ul></details>';
+    }).join('');
   };
 })();

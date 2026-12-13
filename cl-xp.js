@@ -47,6 +47,11 @@
     p.days[day] = (p.days[day] || 0) + 1;
     const s = p.subj[q.s] || (p.subj[q.s] = { qs: 0, correct: 0 }); s.qs++; if (ok) s.correct++;
     const d = p.diff[q.d] || (p.diff[q.d] = { qs: 0, correct: 0 }); d.qs++; if (ok) d.correct++;
+    if (q.ch) {                                     // chapter accuracy: kept on this phone only (for weak chapters in Progress)
+      const k = 'cl_chs_' + (CL.state.uid || ''), m = CL.LS.get(k, {}), key = q.s + '|' + q.ch;
+      const c = m[key] || (m[key] = { qs: 0, correct: 0 }); c.qs++; if (ok) c.correct++;
+      CL.LS.set(k, m);
+    }
     p.seen = (p.seen || []).filter((id) => id !== q.id).concat(q.id).slice(-KEEP_SEEN);
     p.mistakes = (p.mistakes || []).filter((id) => id !== q.id);
     if (!ok) {
